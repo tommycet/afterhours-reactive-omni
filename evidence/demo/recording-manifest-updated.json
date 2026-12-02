@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "recordingType": "captioned production-UI evidence walkthrough; no audio or new transactions",
   "sourceFiles": {
-    "web/src/App.tsx": "2a426d12a0f81fb977f0f3be2941b5cb39e798474b16b847dc70907c3eb12588",
+    "web/src/App.tsx": "9d3586c2fd936f554b3833dff55a9f0d08ffff2fc0245c0fc04fb1b8a2e998a3",
     "web/src/styles.css": "5af6369343321e97e056e56df7fec338fefb9ff9e95504c958a18925613223fb",
-    "web/src/components/FailureLab.tsx": "0902bb7f90e2ef4dc95a0d9842f88c40594bf1c6b21837980c5b32287aa4be3c",
+    "web/src/components/FailureLab.tsx": "f211ad638045ac9fda795324dfc00c164239ead2608717a744eeec4256cb22f7",
     "web/src/components/FailureLab.css": "a677f9171cd1409365c8876133ae86faf37260d35970aa5a67c03616c1ed0b90",
-    "web/src/lib/recoveryProof.ts": "0ad3b28453642ace247300e2c0c6ed83c423a7e814607c745029c82a1f23ee6a",
+    "web/src/lib/recoveryProof.ts": "be74276a321e194beb62e961d77045b2b90f99e6e985c3acf2670216d21bf0f1",
     "web/src/api/traces.ts": "d4dd9a99578d3e59eebe63570d405a2e0ba09b2a52ca32ad3b98128e1636989f",
-    "web/src/components/ContinuityDiagram.tsx": "030c54a5a4c3ae96f973e0efb88367a9f90ff46addc61b17151741277cbc557b",
-    "web/src/components/RecoveryMechanism.tsx": "fa242ef9eade82ca1b51331028d9d4f22b72bb6217ba92df212105ac6e726e1a",
+    "web/src/components/ContinuityDiagram.tsx": "35275ed0c9bd1ec31e6e43f224ae1947cf48d3f891f1c4b0d5ef55e377efb70e",
+    "web/src/components/RecoveryMechanism.tsx": "bb5614841151f121810aef38e914d9387491988c8d6c7e777764594e6a6e7181",
     "web/src/components/RecoveryMechanism.css": "8b5915d2e44200e9530a43e671c07aaa52266e38a19ff05c6df053b016036274",
-    "web/src/components/RecordedReplay.tsx": "2634ac56091de46f7ebc4ed968dbb9ab86b8d44c2d3d2b59b9fa53f0bdac8302",
+    "web/src/components/RecordedReplay.tsx": "5b12873fcbbda2dcbf483474182d3d74a7ba6d30f41bfaf8ba11b9ca933bf4c8",
     "web/src/components/RecordedEvidence.tsx": "74e1d8465dbbfc5bef2696849464cf15fe8d3d56fa6f7854ec460e8d171dacc8",
     "web/src/components/AckReturnEvidence.tsx": "f8e3c3e99fc62b3e6d04d0e952f0e8b63ea74233022adcd6dba515859f774252",
     "web/src/api/recordedEvidence.ts": "1a3587a69a717d4c58790e6030a4d4bd944d698b0086cd9878338c65b5a2610a",
     "web/src/api/publicEvidence.ts": "d2008e05cde4e66c2a453e607f32d29529d6100202edd7ea1627f1769d1f2506",
-    "web/scripts/record-demo.mjs": "ee57acdbb348b9b9805c0f3f13cb536ae0ea082d7050353db6ce3bdfdfe8f3a1"
+    "web/scripts/record-demo.mjs": "2eaaabfde1d267bcf6f541c4fb91a37f9b75b8594ad38c7ca58f788335820e67"
   },
   "sourceArtifacts": {
     "web/public/traces/golden-traces.json": "b38869b2e212450c7e193da3b8b4bcab38e706d1cf1ab7a5639fb62f18e59274",
@@ -29,8 +29,8 @@
   "sourceArtifact": "evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json",
   "sourceSha256": "2a004a477da668652bf8cbc402460c6ec5ac5d637240e772a83eb2a2e50b2dfb",
   "output": "web/public/demo/afterhours-demo-updated.mp4",
-  "outputSha256": "189ed847e8a3ebd33e871fc162a93bec08b1376c37f9e2689369ad08fba3b0d0",
-  "outputBytes": 1998822,
+  "outputSha256": "619d77a4838500a160a400ff21a2a2a2bfee6f8e517476900d804660eeb15067",
+  "outputBytes": 1982289,
   "durationSeconds": 163,
   "targetDurationSeconds": 163,
   "codec": "h264",
@@ -150,9 +150,8 @@
   "publicationStatus": "PUBLISHED_VERIFIED",
   "publicUrl": "https://afterhours-omni.surge.sh/demo/afterhours-demo-updated.mp4",
   "publicVerification": {
-    "sha256": "189ed847e8a3ebd33e871fc162a93bec08b1376c37f9e2689369ad08fba3b0d0",
     "byteForByte": true,
-    "rangeStatus": 206,
-    "verifiedAt": "2026-12-02T12:07:13.463893+00:00"
+    "sha256": "619d77a4838500a160a400ff21a2a2a2bfee6f8e517476900d804660eeb15067",
+    "verifiedAt": "2026-12-02T15:28:32.792087+00:00"
   }
 }

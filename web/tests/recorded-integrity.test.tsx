@@ -36,8 +36,8 @@ describe('immutable recorded narrative integrity', () => {
     vi.stubGlobal('fetch', vi.fn(() => new Promise<Response>(() => {})));
     const { container } = render(<App />);
     const proof = within(container.querySelector('#paired-scheduled-proof') as HTMLElement);
-    expect(proof.queryByRole('heading', { name: 'Six receipts. One linked outcome.' })).not.toBeInTheDocument();
-    expect(screen.queryByText('Session 4 paired before cutoff.')).not.toBeInTheDocument();
+    expect(proof.queryByRole('heading', { name: 'The last round ended. The next one opened.' })).not.toBeInTheDocument();
+    expect(screen.queryByText('Two traders matched in round 4.')).not.toBeInTheDocument();
     expect(screen.queryByTestId('recorded-proof-ready')).not.toBeInTheDocument();
   });
 
@@ -52,7 +52,7 @@ describe('immutable recorded narrative integrity', () => {
     expect(screen.queryByTestId('public-evidence-ready')).not.toBeInTheDocument();
     expect(screen.queryByTestId('recorded-proof-ready')).not.toBeInTheDocument();
     expect(screen.queryByTestId('ack-return-proof')).not.toBeInTheDocument();
-    expect(screen.queryByText('Session 4 paired before cutoff.')).not.toBeInTheDocument();
+    expect(screen.queryByText('Two traders matched in round 4.')).not.toBeInTheDocument();
     expect(fetcher.mock.calls.filter(([url]) => String(url).endsWith('public-testnet.json'))).toHaveLength(1);
   });
 });

@@ -1,0 +1,38 @@
+captured 02-hero.png
+captured overview-diagram.png
+captured recovery-drawing.png
+captured replay-1.png
+captured replay-2.png
+captured replay-3.png
+captured replay-4.png
+captured lab-shortfall.png
+captured lab-partial-debt.png
+captured lab-margin-held.png
+captured lab-ready-request.png
+captured lab-recovered.png
+captured 04-close-receipts.png
+captured 05-open-receipts.png
+captured 09-measurement.png
+captured 10-paired-orders.png
+captured ack-return.png
+captured 07-open5-evidence.png
+captured 11-close4-evidence.png
+captured 12-order-lab.png
+captured 13-payload.png
+captured 15-historical-deficit.png
+captured 16-historical-loop.png
+captured 01-intro.png
+captured 03-six.png
+captured 06-lineage.png
+captured 08-accounting.png
+captured 14-refusal.png
+captured 17-scope.png
+captured 18-limits.png
+captured 19-close.png
+{
+  "output": "/tmp/reactive-omni-buildathon/web/public/demo/afterhours-demo-updated.mp4",
+  "manifestPath": "/tmp/reactive-omni-buildathon/evidence/demo/recording-manifest-updated.json",
+  "duration": 163,
+  "bytes": 1982289,
+  "sha256": "619d77a4838500a160a400ff21a2a2a2bfee6f8e517476900d804660eeb15067"
+}

@@ -75,11 +75,11 @@ async function captureApp(page) {
     await reveal('[data-testid="recovery-guide"]', 'start');
     await shot(file);
   };
-  await checkpointShot('1 · Settlement shortfall', 'lab-shortfall.png');
+  await checkpointShot('1 · Money is missing', 'lab-shortfall.png');
   await checkpointShot('2 · Partial payment', 'lab-partial-debt.png');
   await checkpointShot('3 · Debt cleared', 'lab-margin-held.png');
   await checkpointShot('6 · Open requested', 'lab-ready-request.png');
-  await checkpointShot('7 · Destination accepted', 'lab-recovered.png');
+  await checkpointShot('7 · Trading resumes', 'lab-recovered.png');
   await page.locator('#paired-scheduled-proof details > summary').click();
   await reveal('[data-testid="paired-scheduled-stage-2"]');
   await shot('04-close-receipts.png');
@@ -130,14 +130,14 @@ async function captureCard(page, file, kicker, title, lines) {
 }
 
 const cards = [
-  ['01-intro.png', 'CROSS-CHAIN SESSION HANDOFF', 'A close request is not a settled book.', ['A close receipt preserves history; fresh readiness controls the next request.', 'An uncovered deficit or missing fresh margin keeps the next round closed.', 'Inspect the local readiness mechanism, then historical public-testnet proof.']],
-  ['03-six.png', 'ACCEPTED CLOSE-4 → OPEN-5', 'Six receipts. Three chains. One explicit lineage.', ['Close 4: origin → Reactive request → destination acknowledgement.', 'Open 5: origin → Reactive request → destination acknowledgement.', 'Every hash links to a public testnet explorer.']],
-  ['06-lineage.png', 'EXACT PARENT CONTINUITY', 'Origin lineage and destination enforcement are distinct.', ['Historical public proof: the origin names the close; the verifier checks equality.', 'The deployed historical route gates on the prior close ACK and zero deficit.', 'Unichain checks session, round, basis, solvency and margin.']],
-  ['08-accounting.png', 'CONSERVED ACCOUNTING', '50e18 + 50e18 = 100e18 + 0.', ['Long claim 50e18 · short claim 50e18.', 'Accounted escrow and book collateral: 100e18.', 'Fee 0 · outstanding deficit 0 · assertAccounting passed.']],
-  ['14-refusal.png', 'HISTORICAL FAILURE PATH / SESSION 2', 'A deficit pauses the loop instead of being hidden.', ['Early close at 205 left a 5e18 outstanding deficit.', 'The book entered PAUSED_INSOLVENT.', 'Coverage and explicit resume are separate from the accepted proof.']],
-  ['17-scope.png', 'SCOPE / WHAT THIS DEMONSTRATES', 'Reactive performs the cross-chain coordination.', ['Exact emitter, topic and instrument subscription.', 'Bounded callbacks requested inside react().', 'Destination acknowledgement—not request emission—gates continuity.']],
-  ['18-limits.png', 'MEASUREMENT / LIMITATIONS', '382 seconds against an explicit 600-second rehearsal envelope.', ['Includes 376 seconds of operator work; not a latency SLA.', 'Independent-chain block headers at one-second granularity.', 'Post-run RPC-safe observation; no runtime finality gate.']],
-  ['19-close.png', 'AFTERHOURS', 'An inspectable financial handoff, not a new messaging primitive.', ['IBC, Pact and Bell bound generic acknowledgement novelty.', 'A durable keeper could implement the same workflow; demand is unvalidated.', 'Public source and BUIDL publication remain separate submission steps.']],
+  ['01-intro.png', 'FINISH ONE ROUND. THEN START THE NEXT.', 'Asking to close is not the same as finishing.', ['The closing receipt keeps the original result.', 'Pay the debt and check both traders have money for the next round.', 'Then ask to reopen, and wait for the trading book to confirm.']],
+  ['03-six.png', 'RECORDED ROUND 4 → ROUND 5', 'Six transaction records across three test networks.', ['Close 4: Base announcement → Reactive request → Unichain confirmation.', 'Open 5: Base announcement → Reactive request → Unichain confirmation.', 'Each record links to a public transaction explorer.']],
+  ['06-lineage.png', 'LINKING THE TWO ROUNDS', 'Round 5 points to the exact close of round 4.', ['The saved source records link the rounds; our record checker checks that link.', 'The historical public version waits for a closing confirmation and no unpaid debt.', 'Unichain separately checks the round, price, unpaid debt and available funds.']],
+  ['08-accounting.png', 'CHECK THE BALANCES', '50 MockUSD + 50 MockUSD = 100 MockUSD held.', ['Each trader is owed 50 MockUSD.', 'The book holds all 100 MockUSD needed.', 'No fee and no unpaid debt. These are test tokens.']],
+  ['14-refusal.png', 'EARLIER TEST / ROUND 2', 'Unpaid debt pauses trading.', ['An early close at a price of 205 left 5 MockUSD unpaid.', 'Trading paused instead of hiding the missing money.', 'Paying the debt and asking to restart were separate steps.']],
+  ['17-scope.png', 'WHAT REACTIVE DOES', 'Carry the instruction. Wait for the result.', ['Watch the specified contract and event.', 'Ask the trading book on another network to act.', 'Wait for a closing confirmation before the next round can open.']],
+  ['18-limits.png', 'WHAT THE TIMING SHOWS', 'One recorded handoff took 382 seconds.', ['376 seconds were manual work between closing and opening announcements.', 'Times come from the networks’ block timestamps.', 'One run is not a speed guarantee. The recorded confirmations were not yet final.']],
+  ['19-close.png', 'AFTERHOURS', 'Finish the old round. Then start the next.', ['Explore the recovery example, then inspect the recorded tests.', 'Current recovery code is locally tested; public receipts show an earlier version.', 'Source: github.com/tommycet/afterhours-reactive-omni. No hackathon submission sent.']],
 ];
 
 // A captioned evidence walkthrough made from actual production UI captures.

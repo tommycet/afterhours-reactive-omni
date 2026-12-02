@@ -1,0 +1,34 @@
+{
+  "src/destination/SessionBook.sol": {
+    "unchanged": true,
+    "sha256": "7debff347a3996a4b1658372a93b2074c49d1e81dee2ac3c2bc48429af758b9e"
+  },
+  "src/reactive/SessionContinuityReactive.sol": {
+    "unchanged": true,
+    "sha256": "8ddede03b32ffd06fc13733fd101d5be1768f6621f91b12ce217efb4fe081e3c"
+  },
+  "src/shared/AfterhoursTypes.sol": {
+    "unchanged": true,
+    "sha256": "be24e40d602f8c96c648415d9a8267af246212fae49bb7c6943738835f7f0e2c"
+  },
+  "fixtures/golden-traces.json": {
+    "unchanged": true,
+    "sha256": "b38869b2e212450c7e193da3b8b4bcab38e706d1cf1ab7a5639fb62f18e59274"
+  },
+  "web/src/api/publicEvidence.ts": {
+    "unchanged": true,
+    "sha256": "d2008e05cde4e66c2a453e607f32d29529d6100202edd7ea1627f1769d1f2506"
+  },
+  "web/src/api/traces.ts": {
+    "unchanged": true,
+    "sha256": "d4dd9a99578d3e59eebe63570d405a2e0ba09b2a52ca32ad3b98128e1636989f"
+  },
+  "web/public/traces/golden-traces.json": {
+    "unchanged": true,
+    "sha256": "b38869b2e212450c7e193da3b8b4bcab38e706d1cf1ab7a5639fb62f18e59274"
+  },
+  "web/public/evidence/public-testnet.json": {
+    "unchanged": true,
+    "sha256": "06e6204663a29c4399f30b85cac6b44fc6002e517fe3423a30c88fa967cdd888"
+  }
+}

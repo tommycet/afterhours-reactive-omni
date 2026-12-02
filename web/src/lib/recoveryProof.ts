@@ -23,14 +23,14 @@ const unchanged = (step: RecordedStep) => !!step.before && !!step.after && JSON.
 
 const RULES: Rule[] = [
   {
-    id: 'deficit', label: '1 · Settlement shortfall', title: 'The close leaves a deficit.',
-    explanation: 'The destination acknowledged settlement, but claims exceed escrow. An acknowledgement alone does not make the next round eligible.',
+    id: 'deficit', label: '1 · Money is missing', title: 'The round closes with money still owed.',
+    explanation: 'The book confirms the close, but it owes more than it holds. Trading must wait until the missing money is paid.',
     matches: (step) => step.action.startsWith('SessionBook.onClose(') && step.status === 'acknowledged'
       && step.after?.phase === 'PAUSED_INSOLVENT' && BigInt(step.after.outstandingDeficit) > 0n,
   },
   {
     id: 'partial', label: '2 · Partial payment', title: 'Part paid. Still blocked.',
-    explanation: 'Coverage reduces the destination deficit. It does not create a payer claim or restore either party’s margin.',
+    explanation: 'A payment reduces the debt. That payment is used to cover what is missing; it does not add trading funds for either trader.',
     matches: (step) => step.action.startsWith('SessionBook.coverDeficit(') && step.status === 'reconciled'
       && !!step.before && !!step.after && step.after.phase === 'PAUSED_INSOLVENT'
       && BigInt(step.after.outstandingDeficit) > 0n
@@ -38,32 +38,32 @@ const RULES: Rule[] = [
   },
   {
     id: 'covered', label: '3 · Debt cleared', title: 'Debt cleared. Still closed.',
-    explanation: 'The deficit is zero, but recorded margin is still insufficient. Coverage did not refresh the coordinator’s old deficit acknowledgement or activate the next session.',
+    explanation: 'Nothing is left unpaid, but a trader still needs more money to trade. The old closing receipt stays unchanged and the next round stays closed.',
     matches: (step) => step.action.startsWith('SessionBook.coverDeficit(') && step.status === 'reconciled'
       && !!step.before && BigInt(step.before.outstandingDeficit) > 0n && isClosed(step) && !hasMargin(step),
   },
   {
     id: 'margin-rejection', label: '4 · Open rejected', title: 'Zero debt is not enough.',
-    explanation: 'The recorded destination open fails with zero deficit and insufficient margin. Its before and after snapshots are identical.',
+    explanation: 'The book refuses to open. The debt is paid, but a trader still has too little money for the next round. The failed attempt changes no balances.',
     matches: (step) => step.action.startsWith('SessionBook.onOpen(') && step.status === 'unresolved'
       && isClosed(step) && !hasMargin(step) && unchanged(step),
   },
   {
-    id: 'margin-restored', label: '5 · Margin restored', title: 'Margin restored. Still closed.',
-    explanation: 'The recorded top-up restores the missing short-side margin readiness; long-side readiness was already true. A top-up is not an open acknowledgement; the coordinator must still request delivery.',
+    id: 'margin-restored', label: '5 · Funds added', title: 'Funds added. Still closed.',
+    explanation: 'The seller adds the missing funds; the buyer already has enough. Both are now funded, but adding money does not open trading. Reactive must still send the opening request.',
     matches: (step) => step.action.startsWith('SessionBook.depositMarginFor(') && step.status === 'reconciled'
       && !!step.before && step.before.nextLongMarginReady && !step.before.nextShortMarginReady
       && isClosed(step) && !!hasMargin(step),
   },
   {
     id: 'resume-request', label: '6 · Resume requested', title: 'Resume requested. Not yet open.',
-    explanation: 'The authorized owner requests recovery. The destination must still accept the callback and recheck its actual deficit and margin.',
+    explanation: 'The owner asks to restart trading. The book must still accept the request and check the unpaid debt and available funds again.',
     matches: (step) => requestMode(step) !== null
       && step.status === 'requested' && isClosed(step) && !!hasMargin(step) && unchanged(step),
   },
   {
-    id: 'activated', label: '7 · Destination accepted', title: 'The next session is active.',
-    explanation: 'Only the destination open acknowledgement records the new active session. These are local Solidity fixture outcomes, not a new public transaction.',
+    id: 'activated', label: '7 · Trading resumes', title: 'The next round is open.',
+    explanation: 'The book accepts the request and confirms that the next round is open. This is a saved code-test result, not a new public transaction.',
     matches: (step) => step.action.startsWith('SessionBook.onOpen(') && step.status === 'acknowledged'
       && !!step.before && step.before.phase === 'CLOSED' && !!step.after
       && step.after.phase === 'ACTIVE' && step.after.outstandingDeficit === '0'
@@ -93,8 +93,8 @@ export function recoveryCheckpoints(trace: Trace): RecoveryCheckpoint[] | null {
     if (index < 0) return null;
     if (copy.id === 'resume-request') resumeRequest = trace.steps[index];
     const requestCopy = copy.id === 'resume-request' && requestMode(trace.steps[index]) === 'readiness'
-      ? { label: '6 · Open requested', title: 'Ready evidence requested the open.',
-        explanation: 'The coordinator joined the exact close acknowledgement, next-open evidence and close-bound destination readiness. It requested the first callback automatically. The destination still rechecks its actual deficit, margin and cutoff before opening.' }
+      ? { label: '6 · Open requested', title: 'Reactive asks to open the next round.',
+        explanation: 'Reactive has matching records for the close, the planned next round and both traders’ funds. It automatically asks the book to open. The book still has to check the debt, available funds and deadline.' }
       : {};
     checkpoints.push({ ...copy, ...requestCopy, cursor: index + 1 });
     previousIndex = index;

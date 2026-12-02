@@ -42,9 +42,9 @@ function SectionHead({ eyebrow, title, lead, index, level = 2 }: { eyebrow: stri
 const NAV_ITEMS = [
   { id: 'top', label: 'Overview' },
   { id: 'demo', label: 'Demo' },
-  { id: 'failure-lab', label: 'Failure lab' },
+  { id: 'failure-lab', label: 'What can go wrong' },
   { id: 'paired-scheduled-proof', label: 'Evidence' },
-  { id: 'evidence', label: 'Sessions' },
+  { id: 'evidence', label: 'Past rounds' },
   { id: 'deployments', label: 'Networks' },
 ] as const;
 
@@ -150,22 +150,22 @@ function Hero() {
     <section className="hero" id="top">
       <div className="wrap hero__grid">
         <div className="hero__copy">
-          <p className="eyebrow">Reactive Omni · Public testnet prototype</p>
-          <h1>Settle the old round.<br /><span>Then open the next.</span></h1>
-          <p className="hero__lead">For builders of cross-chain trading books: sending a close request does not mean the money has settled. AFTERHOURS keeps the next round waiting until the book confirms the close, with no unpaid deficit and enough margin.</p>
+          <p className="eyebrow">Built with Reactive · Demo on test networks</p>
+          <h1>Finish the old round.<br /><span>Then start the next.</span></h1>
+          <p className="hero__lead">When trading runs across different blockchains, one side can finish before the other. AFTERHOURS waits for the last round to finish and all money owed to be paid before the next round can start.</p>
           <div className="hero__cta">
             <a className="btn btn--primary btn--xl" href="#demo">Walk through the demo <Arrow /></a>
-            <a className="btn btn--secondary" href="#paired-scheduled-proof">Inspect six receipts</a>
-            <a className="hero-recovery-link" href="#failure-lab">Test the recovery gate <Arrow /></a>
+            <a className="btn btn--secondary" href="#paired-scheduled-proof">See the transaction proof</a>
+            <a className="hero-recovery-link" href="#failure-lab">See how it recovers <Arrow /></a>
           </div>
-          <p className="hero__scope">Read-only evidence explorer + recorded failure lab · Authorized reference fixture<br />No live price feed, wallet, or transaction submission.</p>
+          <p className="hero__scope">Explore recorded results from a controlled test<br />No real trading or wallet needed. These controls send no transactions.</p>
         </div>
         <ContinuityDiagram />
       </div>
       <div className="wrap overview-context">
-        <div><span>The risk</span><p>The next round starts while the last round’s balances are still unresolved.</p></div>
-        <div><span>The rule</span><p>Confirm the close. Clear the deficit. Check margin. Only then reopen.</p></div>
-        <div><span>The proof</span><p>Recorded close 4 → open 5. Six receipts across three testnets.</p></div>
+        <div><span>The risk</span><p>Starting a new round before everyone has been paid.</p></div>
+        <div><span>The rule</span><p>Finish the old round. Pay what is owed. Check both traders have enough money. Then reopen.</p></div>
+        <div><span>The proof</span><p>See six transaction records showing round 4 closing and round 5 opening across three test networks.</p></div>
       </div>
       <div className="wrap"><RecoveryMechanism /></div>
     </section>
@@ -212,17 +212,17 @@ function PairedScheduledProof() {
   return (
     <section className="section proof-section" id="paired-scheduled-proof" data-testid="paired-scheduled-proof">
       <div className="wrap">
-        <SectionHead index="02" eyebrow="RECORDED EVIDENCE" title={state.status === 'ready' ? "Six receipts. One linked outcome." : "Inspect the recorded route."} lead={state.status === 'ready' ? "The validated November 25 close acknowledgement and next open preserve the same accounting. Order/pairing facts are separately sourced below. This is not a live feed." : "Recorded outcomes are shown only after the canonical artifact passes validation."} />
+        <SectionHead index="02" eyebrow="RECORDED EVIDENCE" title={state.status === 'ready' ? "The last round ended. The next one opened." : "Inspect the recorded route."} lead={state.status === 'ready' ? "Six recorded transactions show the handoff on November 25. The balances stayed the same when the next round opened. Open the details to check the records yourself." : "Results appear only after the saved records pass our checks."} />
         {state.status === 'loading' ? <p role="status">Loading the recorded proof…</p> : null}
-        {state.status === 'error' ? <div className="replay-feedback evidence-error" role="alert"><h3>Recorded proof is unavailable.</h3><p>{state.message}</p><p>Receipts, accounting and budget verdict are withheld until the artifact validates.</p><button className="btn btn--secondary" type="button" onClick={retry}>Retry recorded proof</button></div> : null}
+        {state.status === 'error' ? <div className="replay-feedback evidence-error" role="alert"><h3>Recorded proof is unavailable.</h3><p>{state.message}</p><p>We cannot show transaction results or balances until the saved records pass our checks.</p><button className="btn btn--secondary" type="button" onClick={retry}>Retry recorded proof</button></div> : null}
         {state.status === 'ready' ? <div data-testid="recorded-proof-ready">
         <div className="proof-summary">
-          <article><span className="proof-summary__number">04</span><div><small>BASE → UNICHAIN</small><h3>Session 4 closed</h3><p>The validated acknowledgement records covered claims and zero deficit. The separately linked operator report describes the paired zero-PnL case.</p></div><span className="status-pill"><i /> Paired</span></article>
-          <div className="proof-continuity" aria-hidden="true"><span />Origin parent link<span /></div>
-          <article><span className="proof-summary__number">05</span><div><small>REACTIVE → UNICHAIN</small><h3>Session 5 opened</h3><p>The next-open acknowledgement preserved escrow, claims and zero deficit. Parent lineage is origin/verifier evidence.</p></div><span className="status-pill"><i /> Open</span></article>
+          <article><span className="proof-summary__number">04</span><div><small>BASE → UNICHAIN</small><h3>Round 4 closed</h3><p>The closing record shows no money left unpaid. The linked test report describes the two matched traders and their balances.</p></div><span className="status-pill"><i /> Paired</span></article>
+          <div className="proof-continuity" aria-hidden="true"><span />Linked to the previous round<span /></div>
+          <article><span className="proof-summary__number">05</span><div><small>REACTIVE → UNICHAIN</small><h3>Round 5 opened</h3><p>The opening record shows the same trader balances and no unpaid debt. The saved records also link this opening to the previous close.</p></div><span className="status-pill"><i /> Open</span></article>
         </div>
         <details className="technical-disclosure">
-          <summary><span>Inspect six receipts and accounting</span><small>382 seconds · 376s operator interval</small></summary>
+          <summary><span>See all six transactions and balances</span><small>382 seconds, including 376s of manual work</small></summary>
           <div className="disclosure-content">
             <div className="measured-loop" data-testid="paired-scheduled-measurement">
               <ol className="lifecycle-list rail-route">
@@ -261,8 +261,8 @@ const tx = (label: string, role: PublicSession['receipts'][number]['role'], hash
 
 const SESSIONS: PublicSession[] = [
   {
-    id: '1', label: 'Session 1', status: 'CLOSED UNPAIRED', title: 'Closed unpaired.',
-    copy: 'The cutoff passed with no submitted orders. The session closed at basis with zero deficit.',
+    id: '1', label: 'Round 1', status: 'Closed · no matched trade', title: 'The round ended with no matched trade.',
+    copy: 'No orders were placed before the deadline. The round closed at its starting price, with no unpaid debt.',
     facts: [['Outcome', 'TIMEOUT_CLOSED_UNPAIRED'], ['Orders', '0 submitted'], ['Long / short claims', '100e18 / 100e18'], ['Accounted escrow', '200e18'], ['Outstanding deficit', '0']],
     note: 'The historical close-1/open-2 route remains separate from the accepted close-4/open-5 paired scheduled proof.',
     receipts: [
@@ -277,8 +277,8 @@ const SESSIONS: PublicSession[] = [
     ],
   },
   {
-    id: '2', label: 'Session 2', status: 'COVERED', title: 'Insolvency paused the loop.',
-    copy: 'A valid unscheduled close at 205 left a 5e18 outstanding deficit. The book entered PAUSED_INSOLVENT; coverage and withdrawal followed.',
+    id: '2', label: 'Round 2', status: 'Debt paid', title: 'Unpaid debt paused trading.',
+    copy: 'An early close at a price of 205 left 5 MockUSD unpaid. Trading paused until that debt was paid. The winning trader then withdrew their money.',
     facts: [['Phase at close', 'PAUSED_INSOLVENT'], ['Long claim', '205e18'], ['Short claim', '0'], ['Accounted escrow', '200e18'], ['Outstanding deficit', '5e18']],
     note: 'Early close, not a scheduled cutoff. The deficit was subsequently covered and the long claim withdrawn.',
     receipts: [
@@ -297,8 +297,8 @@ const SESSIONS: PublicSession[] = [
     ],
   },
   {
-    id: '3', label: 'Session 3', status: 'CLOSED UNPAIRED', title: 'Closed unpaired at its scheduled cutoff.',
-    copy: 'After fresh margin and the explicit owner-gated resume, historical session 3 closed unpaired at scheduled cutoff/effective time 1795464725. Close 3 used reason 1 in round 6; session 4 followed separately.',
+    id: '3', label: 'Round 3', status: 'Closed · no matched trade', title: 'Round 3 ended on time without a matched trade.',
+    copy: 'After the traders added funds and the owner requested a restart, round 3 opened. It later closed on schedule without a matched trade. Round 4 followed.',
     facts: [['Phase at close', 'CLOSED_UNPAIRED'], ['Close round', '6'], ['Cutoff / effective time', '1795464725'], ['Long / short claims', '50e18 / 50e18'], ['Outstanding deficit', '0']],
     note: 'This is historical, not a current ACTIVE session. Open 3 began at basis 205e18 after deficit coverage; scheduled close 3 later completed unpaired.',
     receipts: [
@@ -314,8 +314,8 @@ const SESSIONS: PublicSession[] = [
     ],
   },
   {
-    id: '4', label: 'Session 4', status: 'CLOSED PAIRED', title: 'Session 4 paired before cutoff.',
-    copy: 'Long and short 1e18 orders paired in session 4 / round 7 before cutoff 1795598548. Scheduled close 4 then used reason 1 in round 8 and acknowledged 50e18 claims to each party with zero deficit.',
+    id: '4', label: 'Round 4', status: 'Closed · traders matched', title: 'Two traders matched in round 4.',
+    copy: 'A buyer and seller matched before the deadline. Round 4 closed on schedule, with 50 MockUSD owed to each trader and no unpaid debt.',
     facts: [['Close outcome', 'CLOSED_PAIRED'], ['Close round / reason', '8 / 1'], ['Cutoff', '1795598548'], ['Long / short claims', '50e18 / 50e18'], ['Accounted escrow', '100e18'], ['Fee / deficit', '0 / 0']],
     note: 'Both order receipts succeeded strictly before the cutoff and paired(slot) returned true. The origin open-5 record names close-4 as parent; the verifier checks equality.',
     receipts: [
@@ -330,8 +330,8 @@ const SESSIONS: PublicSession[] = [
     ],
   },
   {
-    id: '5', label: 'Session 5', status: 'OPEN ACKNOWLEDGED', title: 'Open-5 followed the acknowledged close.',
-    copy: 'The origin open-5 / round-9 record names close-4’s digest as parent; the evidence verifier checks that link. Its destination acknowledgement preserved 50e18 / 50e18 claims, 100e18 accounted escrow, zero fee and zero outstanding deficit.',
+    id: '5', label: 'Round 5', status: 'Opening confirmed', title: 'Round 5 opened after round 4 was confirmed closed.',
+    copy: 'The opening record links round 5 to the exact close of round 4. The saved confirmation shows 50 MockUSD for each trader, 100 MockUSD held in total, no fee and no unpaid debt.',
     facts: [['Acknowledgement', 'SESSION 5 / ROUND 9'], ['Long / short claims', '50e18 / 50e18'], ['Accounted escrow', '100e18'], ['Fee claim', '0'], ['Outstanding deficit', '0']],
     note: 'This is an acknowledged open, not a finalized claim. The accepted observation required safe checks and measured 382 seconds against its separate 600-second budget.',
     receipts: [
@@ -369,7 +369,7 @@ function Sessions() {
       <div className="session-panel" role="tabpanel" id="session-panel" aria-labelledby={`session-tab-${session.id}`}>
         {state.status === 'ready' ? <article className="session-detail" aria-live="polite">
           <div className="session-detail__copy"><span className="session-status">SESSION {session.id} / {session.status}</span><h3>{session.title}</h3><p>{session.copy}</p></div>
-          <p className="evidence-source-note">Operator report history, not a fresh RPC reading. <a href="./docs/public-testnet-20261123.md">Read historical session sources ↗</a></p>
+          <p className="evidence-source-note">Saved test history, not a live balance check. <a href="./docs/public-testnet-20261123.md">Read historical session sources ↗</a></p>
         </article> : null}
         <RecordedPublicEvidencePanel session={session} />
       </div>
@@ -381,7 +381,7 @@ function Evidence() {
   return (
     <section className="section evidence-section" id="evidence">
       <div className="wrap">
-        <SectionHead index="03" eyebrow="SESSION HISTORY" title="Five sessions. Five distinct outcomes." lead="Select a session to understand what happened. Open its evidence only when you want the underlying receipts and accounting." />
+        <SectionHead index="03" eyebrow="SESSION HISTORY" title="Five rounds. Five different results." lead="Choose a round to see what happened. Open its details to inspect transactions and balances." />
         <Sessions />
         <Rail />
       </div>
@@ -413,16 +413,16 @@ const RULES = [
 ];
 
 const HOW_IT_WORKS = [
-  { number: '01', title: 'Commit the reference event', copy: 'An authorized reporter publishes the session event on Base Sepolia. The fixture is explicit; no live exchange feed is implied.' },
-  { number: '02', title: 'Request, then acknowledge', copy: 'Reactive observes the event and requests a callback. Unichain settles the book and emits a separate acknowledgement.' },
-  { number: '03', title: 'Gate the next open', copy: 'The coordinator waits for the close acknowledgement. Unichain enforces the next session and round, prior close price, solvency and margin. Missing or disputed evidence withholds the handoff.' },
+  { number: '01', title: 'Announce the change', copy: 'A test operator announces that a round should open or close on Base Sepolia. The prices are controlled test inputs, not a live market feed.' },
+  { number: '02', title: 'Ask, then wait for confirmation', copy: 'Reactive sees the announcement and asks Unichain to act. Unichain updates the trading balances and sends a confirmation.' },
+  { number: '03', title: 'Check before starting again', copy: 'The next round waits for the previous close to be confirmed. Unichain also checks the round number, price, unpaid debt and both traders’ funds. Missing or conflicting records keep it closed.' },
 ];
 
 function Protocol() {
   return (
     <section className="section protocol-section" id="protocol">
       <div className="wrap">
-        <SectionHead eyebrow="UNDER THE HOOD" title="Different chains. One ordered handoff." lead="A destination clock cannot observe an unscheduled reference event on Base. Reactive supplies event-driven coordination; the destination contract still enforces callback authentication and economic state." />
+        <SectionHead eyebrow="UNDER THE HOOD" title="Three networks working in order." lead="Base announces a change. Reactive passes the instruction along. Unichain checks the money and confirms the result before the next round can start." />
         <div className="how-grid">{HOW_IT_WORKS.map((rule) => <article key={rule.number}><span>{rule.number}</span><h3>{rule.title}</h3><p>{rule.copy}</p></article>)}</div>
         <div className="developer-tools">
           <OrderSection />
@@ -470,11 +470,11 @@ function Deployments() {
   return (
     <section className="section deployments-section" id="deployments">
       <div className="wrap">
-        <SectionHead index="04" eyebrow="PUBLIC NETWORKS" title="Three networks. Clear boundaries." lead="Every claim links to a public explorer. Production deployment, asset bridging, and latency promises remain outside scope." />
+        <SectionHead index="04" eyebrow="PUBLIC NETWORKS" title="Three networks. Clear boundaries." lead="See where the test ran and open the public transaction records. These are test networks; this is not a live trading service." />
         <div className="deployment-records">
           {NETWORKS.map((network, index) => <article key={network.chain} data-testid={`public-deployment-${network.role}`}><span className="deployment-index">0{index + 1}</span><small>{network.job}</small><h3>{network.chain}</h3><p>{network.contract}</p><a className="text-link" href={explorerAddress(network.role, network.address)} target="_blank" rel="noreferrer noopener">View contract <span aria-hidden="true">↗</span></a></article>)}
         </div>
-        <div className="scope-facts"><span>Authorized fixture · no live oracle</span><span>Safe, not finalized</span><span>No latency SLA</span></div>
+        <div className="scope-facts"><span>Authorized fixture · no live oracle</span><span>Records not yet final</span><span>No latency SLA</span></div>
         <details className="technical-disclosure">
           <summary><span>Contract addresses and execution readings</span><small>Deployments, chain IDs, and gas</small></summary>
           <div className="disclosure-content deployment-details">
@@ -516,12 +516,12 @@ function Footer() {
   return (
     <footer className="footer closing">
       <div className="wrap">
-        <div className="footer-top"><a href="#top" className="footer-brand"><Brand /></a><p>Cross-chain settlement,<br />with evidence attached.</p><a className="btn btn--primary" href="#demo">Replay the recorded run <Arrow /></a></div>
+        <div className="footer-top"><a href="#top" className="footer-brand"><Brand /></a><p>Finish one round,<br />then start the next.</p><a className="btn btn--primary" href="#demo">Replay the recorded run <Arrow /></a></div>
         <div className="footer-columns">
-          <div><h3>Explore</h3><a href="#demo">Guided replay</a><a href="#protocol">How it works</a><a href="#evidence">Sessions</a><a href="#order-lab">Order builder</a><a href="#deployments">Networks</a></div>
+          <div><h3>Explore</h3><a href="#demo">Guided replay</a><a href="#protocol">How it works</a><a href="#evidence">Past rounds</a><a href="#order-lab">Order builder</a><a href="#deployments">Networks</a></div>
           <div><h3>Evidence</h3><a href="#limits">Claim limits</a><a href="./docs/public-testnet-20261123.md" target="_blank" rel="noreferrer noopener">Documentation ↗</a><a href="./evidence/public-testnet.json" target="_blank" rel="noreferrer noopener">Evidence JSON ↗</a></div>
         </div>
-        <div className="footer-bottom"><span>AFTERHOURS · BUILT ON REACTIVE</span><p>Public testnet evidence only. No production or latency promises.</p></div>
+        <div className="footer-bottom"><span>AFTERHOURS · BUILT ON REACTIVE</span><p>Recorded test results. No real-money trading or guaranteed speed.</p></div>
       </div>
     </footer>
   );

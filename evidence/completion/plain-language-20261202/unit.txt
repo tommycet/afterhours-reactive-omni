@@ -1,0 +1,49 @@
+$ vitest run
+
+ RUN  v3.2.7 /tmp/reactive-omni-buildathon/web
+
+(node:2294088) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/explorer.test.tsx (8 tests) 2556ms
+   ✓ public AFTERHOURS overview > puts accepted public proof before local failures and makes the recovery path reachable  558ms
+   ✓ public AFTERHOURS overview > explains the acknowledgement gate with clear fixture and read-only boundaries  321ms
+   ✓ public AFTERHOURS overview > binds the accepted rail to six close-4/open-5 receipts and the operator-inclusive 382s/600s budget  422ms
+   ✓ public AFTERHOURS overview > defaults to Session 4 and switching sessions preserves accepted and historical accounting and receipt links  480ms
+   ✓ public AFTERHOURS overview > uses roving focus and selection for arrow, Home and End keys  414ms
+(node:2294200) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/failure-lab.test.tsx (10 tests) 1234ms
+(node:2294279) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recovery-mechanism.test.tsx (2 tests) 400ms
+(node:2294301) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recorded-integrity.test.tsx (12 tests) 747ms
+(node:2294348) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recorded-replay.test.tsx (3 tests) 583ms
+   ✓ recorded public replay > walks the recorded close, request, acknowledgement and next-open without sending transactions  484ms
+(node:2294393) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/order-lab.test.tsx (4 tests) 487ms
+(node:2294413) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/public-evidence.test.tsx (24 tests) 358ms
+(node:2294454) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/trace-server.test.ts (16 tests) 198ms
+(node:2294527) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recovery-proof.test.ts (41 tests) 276ms
+(node:2294553) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/ack-returns.test.ts (17 tests) 88ms
+(node:2294606) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/trace-manifest-integrity.test.ts (7 tests) 75ms
+
+ Test Files  11 passed (11)
+      Tests  144 passed (144)
+   Start at  15:24:38
+   Duration  20.35s (transform 932ms, setup 2.14s, collect 2.61s, tests 7.00s, environment 5.33s, prepare 1.03s)
+

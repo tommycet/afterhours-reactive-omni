@@ -18,7 +18,7 @@ describe('recorded recovery proof', () => {
       'deficit', 'partial', 'covered', 'margin-rejection', 'margin-restored', 'resume-request', 'activated',
     ]);
     expect(checkpoints?.find((item) => item.id === 'covered')?.title).toBe('Debt cleared. Still closed.');
-    expect(checkpoints?.find((item) => item.id === 'resume-request')?.title).toBe('Ready evidence requested the open.');
+    expect(checkpoints?.find((item) => item.id === 'resume-request')?.title).toBe('Reactive asks to open the next round.');
   });
 
   it('recognizes a readiness-triggered first request without describing it as an owner resume', () => {
@@ -26,9 +26,9 @@ describe('recorded recovery proof', () => {
     trace.steps[20].action = 'SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]';
     const request = recoveryCheckpoints(trace)?.find((item) => item.id === 'resume-request');
     expect(request?.label).toBe('6 · Open requested');
-    expect(request?.title).toBe('Ready evidence requested the open.');
-    expect(request?.explanation).toContain('exact close acknowledgement');
-    expect(request?.explanation).not.toContain('authorized owner');
+    expect(request?.title).toBe('Reactive asks to open the next round.');
+    expect(request?.explanation).toContain('matching records for the close');
+    expect(request?.explanation).not.toContain('owner');
   });
 
   it('keeps a legacy owner-request recording explicit about who requests recovery', () => {
@@ -37,7 +37,7 @@ describe('recorded recovery proof', () => {
     const request = recoveryCheckpoints(trace)?.find((item) => item.id === 'resume-request');
     expect(request?.label).toBe('6 · Resume requested');
     expect(request?.title).toBe('Resume requested. Not yet open.');
-    expect(request?.explanation).toContain('authorized owner');
+    expect(request?.explanation).toContain('owner');
   });
 
   it.each(['transitionKey', 'payloadDigest', 'callbackRequestOrdinal'] as const)('rejects an unrelated readiness request binding: %s', (field) => {
@@ -97,8 +97,8 @@ describe('recorded recovery proof', () => {
 
   it('describes the top-up as restoring only the missing short-side readiness', () => {
     const checkpoint = recoveryCheckpoints(fixture())?.find((item) => item.id === 'margin-restored');
-    expect(checkpoint?.explanation).toContain('restores the missing short-side margin readiness');
-    expect(checkpoint?.explanation).toContain('long-side readiness was already true');
+    expect(checkpoint?.explanation).toContain('seller adds the missing funds');
+    expect(checkpoint?.explanation).toContain('buyer already has enough');
     expect(checkpoint?.explanation).not.toContain('restores both');
   });
 

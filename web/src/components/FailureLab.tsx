@@ -9,12 +9,13 @@ import {
 } from '../api/traces';
 import { conservationCheck } from '../lib/outcome';
 import { recoveryCheckpoints } from '../lib/recoveryProof';
+import { ACTION_LABELS, SCENARIO_DESCRIPTIONS } from '../lib/plainLanguage';
 import './FailureLab.css';
 
 const SCENARIOS = [
   { id: 'early-open', label: 'Next open arrives too soon' },
   { id: 'partial-coverage', label: 'Only part of the debt is paid' },
-  { id: 'under-margined-reopen', label: 'Not enough margin' },
+  { id: 'under-margined-reopen', label: 'Not enough money to trade' },
   { id: 'conflicting-close', label: 'Two closes disagree' },
   { id: 'replay', label: 'Same close arrives twice' },
 ] as const;
@@ -28,22 +29,22 @@ type LabState =
   | { status: 'ready'; library: TraceLibrary & { manifest: NonNullable<TraceLibrary['manifest']> }; traces: Trace[] };
 
 const STATUS_COPY: Record<Trace['steps'][number]['status'], string> = {
-  observed: 'Observed — no result',
-  requested: 'Requested — no result',
-  acknowledged: 'Acknowledged',
-  reconciled: 'Reconciled',
-  unresolved: 'Unresolved — failed',
-  disputed: 'Disputed',
+  observed: 'Message seen — waiting',
+  requested: 'Request sent — waiting',
+  acknowledged: 'Confirmed',
+  reconciled: 'Recorded',
+  unresolved: 'Blocked',
+  disputed: 'Conflicting records',
 };
 
 const PHASE_COPY: Record<Snapshot['phase'], string> = {
   UNOPENED: 'Unopened',
   ACTIVE: 'Active',
-  CUTOFF: 'Cutoff',
+  CUTOFF: 'Order deadline passed',
   CLOSED: 'Closed',
-  PAUSED_INSOLVENT: 'Paused · insolvent',
+  PAUSED_INSOLVENT: 'Paused · money still owed',
   DISPUTED: 'Disputed',
-  DIVERGED: 'Diverged',
+  DIVERGED: 'Records do not match',
 };
 
 function formatTokenAmount(value: string): string {
@@ -77,11 +78,11 @@ function SnapshotSide({ title, snapshot }: { title: string; snapshot: Snapshot |
       <span>{title}</span>
       {facts ? (
         <dl>
-          <div><dt>Phase</dt><dd>{facts.phase}</dd></div>
-          <div><dt>Session</dt><dd>{facts.session}</dd></div>
-          <div><dt>Deficit</dt><dd>{facts.deficit}</dd></div>
-          <div><dt>Long margin</dt><dd>{facts.longReady ? 'Ready' : 'Not ready'}</dd></div>
-          <div><dt>Short margin</dt><dd>{facts.shortReady ? 'Ready' : 'Not ready'}</dd></div>
+          <div><dt>Status</dt><dd>{facts.phase}</dd></div>
+          <div><dt>Round</dt><dd>{facts.session}</dd></div>
+          <div><dt>Money still owed</dt><dd>{facts.deficit}</dd></div>
+          <div><dt>Buyer’s funds</dt><dd>{facts.longReady ? 'Ready' : 'Not ready'}</dd></div>
+          <div><dt>Seller’s funds</dt><dd>{facts.shortReady ? 'Ready' : 'Not ready'}</dd></div>
         </dl>
       ) : <p>Not recorded in this trace step.</p>}
     </div>
@@ -96,38 +97,38 @@ function StatePanel({ snapshot }: { snapshot: Snapshot }) {
   return (
     <aside className="failure-state" aria-labelledby="failure-state-title">
       <div className="failure-panel-heading">
-        <h3 id="failure-state-title">State at cursor</h3>
+        <h3 id="failure-state-title">At this step</h3>
         <span className={`failure-led ${hasDeficit ? 'failure-led--warning' : ''}`}>
-          {hasDeficit ? 'Deficit remains' : 'No deficit recorded'}
+          {hasDeficit ? 'Money is still owed' : 'No unpaid debt recorded'}
         </span>
       </div>
       <dl className="failure-state-grid">
-        <div><dt>Phase</dt><dd><span data-testid="failure-lab-phase">{snapshot.phase}</span> · {PHASE_COPY[snapshot.phase]}</dd></div>
-        <div><dt>Session</dt><dd data-testid="failure-lab-session">{snapshot.currentSession}</dd></div>
-        <div><dt>Long claim</dt><dd>{formatTokenAmount(snapshot.longClaim)}</dd></div>
-        <div><dt>Short claim</dt><dd>{formatTokenAmount(snapshot.shortClaim)}</dd></div>
-        <div><dt>Fee claim</dt><dd>{formatTokenAmount(snapshot.feeClaim)}</dd></div>
-        <div><dt>Total claims</dt><dd>{formatTokenAmount(total.toString())}</dd></div>
-        <div><dt>Accounted escrow</dt><dd>{formatTokenAmount(snapshot.accountedEscrow)}</dd></div>
-        <div className={hasDeficit ? 'failure-state-grid__warning' : ''}><dt>Outstanding deficit</dt><dd data-testid="failure-lab-deficit">{formatTokenAmount(snapshot.outstandingDeficit)}</dd></div>
+        <div><dt>Status</dt><dd><span data-testid="failure-lab-phase" className="failure-announcement">{snapshot.phase}</span>{PHASE_COPY[snapshot.phase]}</dd></div>
+        <div><dt>Round</dt><dd data-testid="failure-lab-session">{snapshot.currentSession}</dd></div>
+        <div><dt>Buyer’s balance</dt><dd>{formatTokenAmount(snapshot.longClaim)}</dd></div>
+        <div><dt>Seller’s balance</dt><dd>{formatTokenAmount(snapshot.shortClaim)}</dd></div>
+        <div><dt>Fees owed</dt><dd>{formatTokenAmount(snapshot.feeClaim)}</dd></div>
+        <div><dt>Total owed to traders + fees</dt><dd>{formatTokenAmount(total.toString())}</dd></div>
+        <div><dt>Money held by the book</dt><dd>{formatTokenAmount(snapshot.accountedEscrow)}</dd></div>
+        <div className={hasDeficit ? 'failure-state-grid__warning' : ''}><dt>Unpaid debt</dt><dd data-testid="failure-lab-deficit">{formatTokenAmount(snapshot.outstandingDeficit)}</dd></div>
       </dl>
-      <div className="failure-margin" aria-label="Next margin readiness">
+      <div className="failure-margin" aria-label="Enough money for the next round">
         <div>
-          <span>Next long margin</span>
+          <span>Buyer has enough to trade</span>
           <strong className={snapshot.nextLongMarginReady ? 'is-ready' : 'is-blocked'}>{snapshot.nextLongMarginReady ? 'Ready' : 'Not ready'}</strong>
         </div>
         <div>
-          <span>Next short margin</span>
+          <span>Seller has enough to trade</span>
           <strong className={snapshot.nextShortMarginReady ? 'is-ready' : 'is-blocked'}>{snapshot.nextShortMarginReady ? 'Ready' : 'Not ready'}</strong>
         </div>
       </div>
       <div className={`failure-invariant failure-invariant--${conservation.status}`} data-testid="failure-invariant">
-        <span>Accounting invariant</span>
-        <strong>{conservation.status === 'holds' ? 'Claims = escrow + deficit' : conservation.status === 'breach' ? 'Accounting equality breached' : 'Accounting equality unavailable'}</strong>
+        <span>Do the numbers add up?</span>
+        <strong>{conservation.status === 'holds' ? 'Total owed = money held + unpaid debt' : conservation.status === 'breach' ? 'The numbers do not add up' : 'Balance check unavailable'}</strong>
         <code>{formatTokenAmount(total.toString())} = {formatTokenAmount(snapshot.accountedEscrow)} + {formatTokenAmount(snapshot.outstandingDeficit)}</code>
         <p>{hasDeficit
-          ? 'The accounting equality holds, but the deficit is still outstanding. Equality alone does not mean solvent or ready to reopen.'
-          : 'The accounting equality holds. It does not, by itself, establish that either side has enough margin to reopen.'}</p>
+          ? 'The numbers add up, but some money is still owed. Trading cannot restart just because the totals match.'
+          : 'The numbers add up. Both traders still need enough money for the next round.'}</p>
       </div>
     </aside>
   );
@@ -183,10 +184,10 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
       <section className="section failure-lab" id="failure-lab" aria-labelledby="failure-lab-title">
         <div className="wrap">
           <header className="section-head">
-            <div className="section-head__title"><p className="eyebrow">02 / Failure lab</p><h2 id="failure-lab-title">Watch the guardrail hold.</h2></div>
-            <p className="section-lead">Loading and validating the recorded Solidity failure traces.</p>
+            <div className="section-head__title"><p className="eyebrow">02 / What can go wrong</p><h2 id="failure-lab-title">See why trading waits.</h2></div>
+            <p className="section-lead">Checking the saved failure tests.</p>
           </header>
-          <p className="failure-feedback" role="status">Validating source bytes, SHA-256 and trace schema…</p>
+          <p className="failure-feedback" role="status">Checking that the saved test records are complete and unchanged…</p>
         </div>
       </section>
     );
@@ -197,7 +198,7 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
       <section className="section failure-lab" id="failure-lab" aria-labelledby="failure-lab-title">
         <div className="wrap">
           <header className="section-head">
-            <div className="section-head__title"><p className="eyebrow">02 / Failure lab</p><h2 id="failure-lab-title">Watch the guardrail hold.</h2></div>
+            <div className="section-head__title"><p className="eyebrow">02 / What can go wrong</p><h2 id="failure-lab-title">See why trading waits.</h2></div>
             <p className="section-lead">The recorded failure evidence could not be accepted.</p>
           </header>
           <div className="failure-feedback failure-feedback--error" role="alert">
@@ -229,20 +230,20 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
     <section className="section failure-lab" id="failure-lab" aria-labelledby="failure-lab-title">
       <div className="wrap">
         <header className="section-head">
-          <div className="section-head__title"><p className="eyebrow">02 / Failure lab</p><h2 id="failure-lab-title">Watch the guardrail hold.</h2></div>
-          <p className="section-lead">A request asks for work. A result is a recorded callback outcome. This explorer advances through recorded actions only; it never executes a scenario, calls an RPC, or posts a transaction.</p>
+          <div className="section-head__title"><p className="eyebrow">02 / What can go wrong</p><h2 id="failure-lab-title">See why trading waits.</h2></div>
+          <p className="section-lead">Choose a problem, then step through what happened. You will see when trading stays closed and what lets it restart. These controls only show saved test results.</p>
         </header>
 
         <div className="failure-boundary">
-          <strong>Contract-level failure evidence, separate from public chain evidence.</strong>
-          <span>These are authorized Solidity fixture traces. They explain rejection and recovery mechanics; they are not public receipts, finality, or a live settlement.</span>
+          <strong>Recorded code tests, not live trading.</strong>
+          <span>These controlled tests show what the contracts did when something went wrong. Public test-network transactions are shown separately above.</span>
         </div>
 
         <div className="failure-lab-shell" data-testid="failure-lab-ready">
-          <p className="failure-announcement" role="status" aria-atomic="true">{positionLabel}: {activeCheckpoint?.title ?? selectedStep?.label ?? 'Initial state'}</p>
+          <p className="failure-announcement" role="status" aria-atomic="true">{positionLabel}: {activeCheckpoint?.title ?? (selectedStep ? ACTION_LABELS[selectedStep.label] ?? selectedStep.label : 'Initial state')}</p>
           {checkpoints ? <section className="recovery-guide" data-testid="recovery-guide" aria-label="Recorded debt and margin recovery">
             <div className="recovery-guide__intro">
-              <div><p className="eyebrow">Local Solidity recording · no transactions sent</p><h3>Debt paid. Still blocked?</h3><p>Follow seven recorded contract outcomes. Debt, fresh margin and a destination acknowledgement are separate conditions.</p></div>
+              <div><p className="eyebrow">Recorded code test · nothing is sent</p><h3>Debt paid. Still blocked?</h3><p>Follow seven saved results. Paying the debt, adding trading funds and confirming the next round are separate steps.</p></div>
               <button className="btn btn--primary" type="button" onClick={() => { setScenarioId('partial-coverage'); setCursor(checkpoints[0].cursor); }}>View the recovery proof</button>
             </div>
             <div className="recovery-checkpoints" role="group" aria-label="Recorded recovery checkpoints">
@@ -250,11 +251,11 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
             </div>
             {activeCheckpoint ? <div className="recovery-verdict">
               <div><span>Recorded outcome · action {cursor}</span><h4>{activeCheckpoint.title}</h4><p>{activeCheckpoint.explanation}</p></div>
-              <dl><div><dt>Destination deficit</dt><dd>{formatTokenAmount(currentSnapshot.outstandingDeficit)}</dd></div><div><dt>Long margin</dt><dd>{currentSnapshot.nextLongMarginReady ? 'Recorded ready' : 'Not ready'}</dd></div><div><dt>Short margin</dt><dd>{currentSnapshot.nextShortMarginReady ? 'Recorded ready' : 'Not ready'}</dd></div><div><dt>Session {currentSnapshot.currentSession}</dt><dd>{PHASE_COPY[currentSnapshot.phase]}</dd></div></dl>
-              {activeCheckpoint.id === 'covered' ? <strong>Coverage did not activate the next session.</strong> : null}
+              <dl><div><dt>Unpaid debt</dt><dd>{formatTokenAmount(currentSnapshot.outstandingDeficit)}</dd></div><div><dt>Buyer’s funds</dt><dd>{currentSnapshot.nextLongMarginReady ? 'Recorded ready' : 'Not ready'}</dd></div><div><dt>Seller’s funds</dt><dd>{currentSnapshot.nextShortMarginReady ? 'Recorded ready' : 'Not ready'}</dd></div><div><dt>Round {currentSnapshot.currentSession}</dt><dd>{PHASE_COPY[currentSnapshot.phase]}</dd></div></dl>
+              {activeCheckpoint.id === 'covered' ? <strong>Paying the debt did not start the next round.</strong> : null}
             </div> : null}
-            <details className="recovery-mechanism"><summary>Why wait for readiness?</summary><p>A close receipt preserves settlement history. Separate destination readiness records whether that exact close has no deficit, both margins meet the minimum and the book is still closed. Only the full evidence join schedules a first open request. After a deficit close, premature recovery attempts spend no callback budget; later retries retain the eight-request cap. Readiness can be revoked, and the destination checks live state again.</p><p>The local Solidity experiment checks the budget boundary; it does not establish public delivery, finality or reopening after cutoff.</p><a href="docs/recovery-mechanism.md" target="_blank" rel="noreferrer noopener">Read the mechanism and test sources ↗</a></details>
-            <p className="recovery-guide__boundary">Local Solidity recording, not the public close-4/open-5 run. Buttons only select evidence. A callback request is separate from destination acceptance; no payment or callback is executed.</p>
+            <details className="recovery-mechanism"><summary>Why doesn’t paying the debt restart trading?</summary><p>The closing receipt keeps the original result. A separate message says when the debt is paid and both traders have enough money. Reactive waits for that message before asking to open the next round. The book checks the funds again when the request arrives. Later retries are limited to eight requests in total.</p><p>These code tests check the retry limit. They do not prove live delivery or allow trading to restart after the deadline.</p><a href="docs/recovery-mechanism.md" target="_blank" rel="noreferrer noopener">Read the technical details and tests ↗</a></details>
+            <p className="recovery-guide__boundary">This recording comes from a local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.</p>
           </section> : null}
           <div className="failure-toolbar">
             <label className="failure-scenario-field" htmlFor="failure-scenario">
@@ -271,8 +272,8 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
               </select>
             </label>
             <div className="failure-toolbar-copy">
-              <span>Recorded Solidity test · authorized fixture · not a live transaction</span>
-              <p>{selectedTrace.scenario.narrative}</p>
+              <span>Saved code test · controlled inputs · no live transaction</span>
+              <p>{SCENARIO_DESCRIPTIONS[scenarioId]}</p>
             </div>
           </div>
 
@@ -282,10 +283,10 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
                 <span>{positionLabel}</span>
                 <span>{selectedStep?.chain ?? 'Initial snapshot'}</span>
               </div>
-              <h3 id="failure-action-title">{selectedStep?.label ?? 'Initial state'}</h3>
+              <h3 id="failure-action-title">{selectedStep ? ACTION_LABELS[selectedStep.label] ?? selectedStep.label : 'Initial state'}</h3>
               {selectedStep ? (
                 <>
-                  <code className="failure-action-call">{selectedStep.action}</code>
+                  <details><summary>Technical action</summary><p>{selectedStep.label}</p><code className="failure-action-call">{selectedStep.action}</code></details>
                   <span className={`failure-status failure-status--${selectedStep.status}`} data-testid="failure-step-status">{STATUS_COPY[selectedStep.status]}</span>
                   <div className="failure-before-after">
                     <SnapshotSide title="Before action" snapshot={selectedStep.before} />
@@ -294,7 +295,7 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
                   </div>
                 </>
               ) : (
-                <p className="failure-initial-copy">The book starts before the first recorded action. Use Next action to walk the exact trace; no state changes until a recorded after-snapshot exists.</p>
+                <p className="failure-initial-copy">Start before the first action. Choose Next action to see each saved result. Nothing runs when you click.</p>
               )}
             </section>
 
@@ -330,13 +331,13 @@ export function FailureLab({ loader = loadTraceLibrary }: { loader?: FailureLabL
 
           <section className="failure-proof" aria-labelledby="failure-proof-title">
             <div>
-              <span>Assertion summary</span>
+              <span>Test checks</span>
               <strong id="failure-proof-title" data-testid="failure-assertion-summary">
                 {allAssertionsPassed
-                  ? `All ${selectedTrace.assertions.length} recorded assertions passed.`
-                  : `${selectedTrace.assertions.length - passedAssertions} of ${selectedTrace.assertions.length} recorded assertions failed; this trace is not successful.`}
+                  ? `All ${selectedTrace.assertions.length} recorded checks passed.`
+                  : `${selectedTrace.assertions.length - passedAssertions} of ${selectedTrace.assertions.length} recorded checks failed; this test did not pass.`}
               </strong>
-              <p>Assertion status is recorded by the canonical Solidity test. It is never inferred from a button press.</p>
+              <p>These results come from running the contract tests. Clicking through the recording cannot change them.</p>
             </div>
             <div>
               <span>Canonical test</span>

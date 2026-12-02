@@ -7,7 +7,7 @@
 - Prepared organizer responses: [organizer answers](organizer-answers.md)
 
 The updated demo is 163 seconds, 1280×720 H.264. Its complete decode passed, and the published
-1,998,822 bytes match SHA-256 `189ed847e8a3ebd33e871fc162a93bec08b1376c37f9e2689369ad08fba3b0d0`.
+1,982,289 bytes match SHA-256 `619d77a4838500a160a400ff21a2a2a2bfee6f8e517476900d804660eeb15067`.
 The application, static trace manifest, trace bundle, mechanism document and video were fetched
 back from Surge and compared byte for byte. Video range requests return HTTP 206.
 
@@ -44,3 +44,7 @@ of operator work and must not be advertised as a six-second full loop.
 A read-only reserve preflight did not meet the configured minimum reserves. No top-up or new chain
 deployment was performed in this continuation. The project also has no validated user-demand study;
 passing code checks alone does not establish usefulness or a winning probability.
+
+## Plain-language update
+
+The overview, diagram, recovery examples, guided replay and past-round summaries now use everyday language. Exact contract actions and original records remain available in technical details. The 163-second recording was refreshed to match. See `evidence/completion/plain-language-20261202/` for the copy review, unchanged evidence hashes and frontend checks.

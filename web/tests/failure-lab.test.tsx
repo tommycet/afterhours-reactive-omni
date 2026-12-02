@@ -35,10 +35,10 @@ describe('failure lab', () => {
     const range = screen.getByLabelText('Recorded action');
     fireEvent.change(range, { target: { value: '10' } });
     expect(state().getByTestId('failure-lab-session')).toHaveTextContent('1');
-    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Observed — no result');
+    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Message seen — waiting');
     fireEvent.change(range, { target: { value: '14' } });
     expect(state().getByTestId('failure-lab-session')).toHaveTextContent('2');
-    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Acknowledged');
+    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Confirmed');
   });
 
   it('retains a positive deficit and keeps reopening blocked after partial coverage', async () => {
@@ -54,21 +54,21 @@ describe('failure lab', () => {
     fireEvent.change(range, { target: { value: '19' } });
     expect(state().getByTestId('failure-lab-deficit')).toHaveTextContent(/^0 MockUSD$/);
     expect(state().getByTestId('failure-lab-session')).toHaveTextContent('1');
-    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Unresolved — failed');
+    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Blocked');
   });
 
   it('keeps the under-margined callback closed and does not infer acknowledgement', async () => {
     const user = userEvent.setup();
     render(<FailureLab loader={loader} />);
     await screen.findByTestId('failure-lab-ready');
-    await choose(user, 'Not enough margin');
+    await choose(user, 'Not enough money to trade');
     const range = screen.getByLabelText('Recorded action');
     await user.click(range);
     fireEvent.change(range, { target: { value: '15' } });
     expect(state().getByTestId('failure-lab-phase')).toHaveTextContent('CLOSED');
     expect(state().getByTestId('failure-lab-session')).toHaveTextContent('1');
-    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Unresolved — failed');
-    expect(screen.queryByText('Acknowledged')).not.toBeInTheDocument();
+    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Blocked');
+    expect(screen.queryByText('Confirmed')).not.toBeInTheDocument();
   });
 
   it('never opens a conflicting close', async () => {
@@ -79,7 +79,7 @@ describe('failure lab', () => {
     await user.click(screen.getByRole('button', { name: 'Jump to next problem' }));
     expect(state().getByTestId('failure-lab-phase')).toHaveTextContent('CLOSED');
     expect(state().getByTestId('failure-lab-session')).toHaveTextContent('1');
-    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Disputed');
+    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Conflicting records');
   });
 
   it('does not settle twice or regress the session on replay', async () => {
@@ -91,7 +91,7 @@ describe('failure lab', () => {
     fireEvent.change(range, { target: { value: '15' } });
     expect(state().getByTestId('failure-lab-session')).toHaveTextContent('2');
     expect(state().getByTestId('failure-lab-phase')).toHaveTextContent('ACTIVE');
-    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Reconciled');
+    expect(screen.getByTestId('failure-step-status')).toHaveTextContent('Recorded');
   });
 
   it('resets the cursor on scenario change and on reset scenario', async () => {
@@ -114,17 +114,17 @@ describe('failure lab', () => {
     await user.click(screen.getByRole('button', { name: 'View the recovery proof' }));
     expect(screen.getByLabelText('Choose a failure case')).toHaveValue('partial-coverage');
     const guide = within(screen.getByTestId('recovery-guide'));
-    expect(guide.getByRole('heading', { name: 'The close leaves a deficit.' })).toBeInTheDocument();
+    expect(guide.getByRole('heading', { name: 'The round closes with money still owed.' })).toBeInTheDocument();
     expect(state().getByTestId('failure-lab-deficit')).toHaveTextContent(/^5 MockUSD$/);
     await user.click(guide.getByRole('button', { name: '3 · Debt cleared' }));
     expect(guide.getByRole('heading', { name: 'Debt cleared. Still closed.' })).toBeInTheDocument();
     expect(state().getByTestId('failure-lab-phase')).toHaveTextContent('CLOSED');
-    expect(guide.getByText('Coverage did not activate the next session.', { exact: true })).toBeInTheDocument();
+    expect(guide.getByText('Paying the debt did not start the next round.', { exact: true })).toBeInTheDocument();
     await user.click(guide.getByRole('button', { name: '6 · Open requested' }));
-    expect(guide.getByRole('heading', { name: 'Ready evidence requested the open.' })).toBeInTheDocument();
+    expect(guide.getByRole('heading', { name: 'Reactive asks to open the next round.' })).toBeInTheDocument();
     expect(state().getByTestId('failure-lab-phase')).toHaveTextContent('CLOSED');
-    await user.click(guide.getByRole('button', { name: '7 · Destination accepted' }));
-    expect(guide.getByRole('heading', { name: 'The next session is active.' })).toBeInTheDocument();
+    await user.click(guide.getByRole('button', { name: '7 · Trading resumes' }));
+    expect(guide.getByRole('heading', { name: 'The next round is open.' })).toBeInTheDocument();
     expect(state().getByTestId('failure-lab-phase')).toHaveTextContent('ACTIVE');
   });
 
@@ -135,7 +135,7 @@ describe('failure lab', () => {
     await user.click(screen.getByRole('button', { name: 'View the recovery proof' }));
     const lab = document.getElementById('failure-lab')!;
     expect(lab.querySelectorAll('[aria-live], [role="status"]')).toHaveLength(1);
-    expect(within(lab).getByRole('status')).toHaveTextContent('The close leaves a deficit.');
+    expect(within(lab).getByRole('status')).toHaveTextContent('The round closes with money still owed.');
     expect(within(lab).getByRole('status')).not.toHaveTextContent('Long margin');
   });
 

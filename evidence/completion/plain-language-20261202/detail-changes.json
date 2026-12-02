@@ -1,0 +1,405 @@
+{
+  "web/src/components/FailureLab.tsx": [
+    {
+      "old": "label: 'Not enough margin'",
+      "new": "label: 'Not enough money to trade'",
+      "count": 1
+    },
+    {
+      "old": "observed: 'Observed \u2014 no result'",
+      "new": "observed: 'Message seen \u2014 waiting'",
+      "count": 1
+    },
+    {
+      "old": "requested: 'Requested \u2014 no result'",
+      "new": "requested: 'Request sent \u2014 waiting'",
+      "count": 1
+    },
+    {
+      "old": "acknowledged: 'Acknowledged'",
+      "new": "acknowledged: 'Confirmed'",
+      "count": 1
+    },
+    {
+      "old": "reconciled: 'Reconciled'",
+      "new": "reconciled: 'Recorded'",
+      "count": 1
+    },
+    {
+      "old": "unresolved: 'Unresolved \u2014 failed'",
+      "new": "unresolved: 'Blocked'",
+      "count": 1
+    },
+    {
+      "old": "disputed: 'Disputed'",
+      "new": "disputed: 'Conflicting records'",
+      "count": 1
+    },
+    {
+      "old": "PAUSED_INSOLVENT: 'Paused \u00b7 insolvent'",
+      "new": "PAUSED_INSOLVENT: 'Paused \u00b7 money still owed'",
+      "count": 1
+    },
+    {
+      "old": "CUTOFF: 'Cutoff'",
+      "new": "CUTOFF: 'Order deadline passed'",
+      "count": 1
+    },
+    {
+      "old": "DIVERGED: 'Diverged'",
+      "new": "DIVERGED: 'Records do not match'",
+      "count": 1
+    },
+    {
+      "old": "State at cursor",
+      "new": "At this step",
+      "count": 1
+    },
+    {
+      "old": "Deficit remains",
+      "new": "Money is still owed",
+      "count": 1
+    },
+    {
+      "old": "No deficit recorded",
+      "new": "No unpaid debt recorded",
+      "count": 1
+    },
+    {
+      "old": "<dt>Phase</dt>",
+      "new": "<dt>Status</dt>",
+      "count": 2
+    },
+    {
+      "old": "<dt>Session</dt>",
+      "new": "<dt>Round</dt>",
+      "count": 2
+    },
+    {
+      "old": "<dt>Deficit</dt>",
+      "new": "<dt>Money still owed</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Long claim</dt>",
+      "new": "<dt>Buyer\u2019s balance</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Short claim</dt>",
+      "new": "<dt>Seller\u2019s balance</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Fee claim</dt>",
+      "new": "<dt>Fees owed</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Total claims</dt>",
+      "new": "<dt>Total owed to traders + fees</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Accounted escrow</dt>",
+      "new": "<dt>Money held by the book</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Outstanding deficit</dt>",
+      "new": "<dt>Unpaid debt</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Long margin</dt>",
+      "new": "<dt>Buyer\u2019s funds</dt>",
+      "count": 2
+    },
+    {
+      "old": "<dt>Short margin</dt>",
+      "new": "<dt>Seller\u2019s funds</dt>",
+      "count": 2
+    },
+    {
+      "old": "<dt>Destination deficit</dt>",
+      "new": "<dt>Unpaid debt</dt>",
+      "count": 1
+    },
+    {
+      "old": "Next margin readiness",
+      "new": "Enough money for the next round",
+      "count": 1
+    },
+    {
+      "old": "Next long margin",
+      "new": "Buyer has enough to trade",
+      "count": 1
+    },
+    {
+      "old": "Next short margin",
+      "new": "Seller has enough to trade",
+      "count": 1
+    },
+    {
+      "old": "Accounting invariant",
+      "new": "Do the numbers add up?",
+      "count": 1
+    },
+    {
+      "old": "Claims = escrow + deficit",
+      "new": "Total owed = money held + unpaid debt",
+      "count": 1
+    },
+    {
+      "old": "Accounting equality breached",
+      "new": "The numbers do not add up",
+      "count": 1
+    },
+    {
+      "old": "Accounting equality unavailable",
+      "new": "Balance check unavailable",
+      "count": 1
+    },
+    {
+      "old": "The accounting equality holds, but the deficit is still outstanding. Equality alone does not mean solvent or ready to reopen.",
+      "new": "The numbers add up, but some money is still owed. Trading cannot restart just because the totals match.",
+      "count": 1
+    },
+    {
+      "old": "The accounting equality holds. It does not, by itself, establish that either side has enough margin to reopen.",
+      "new": "The numbers add up. Both traders still need enough money for the next round.",
+      "count": 1
+    },
+    {
+      "old": "Watch the guardrail hold.",
+      "new": "See why trading waits.",
+      "count": 3
+    },
+    {
+      "old": "02 / Failure lab",
+      "new": "02 / What can go wrong",
+      "count": 3
+    },
+    {
+      "old": "Loading and validating the recorded Solidity failure traces.",
+      "new": "Checking the saved failure tests.",
+      "count": 1
+    },
+    {
+      "old": "Validating source bytes, SHA-256 and trace schema\u2026",
+      "new": "Checking that the saved test records are complete and unchanged\u2026",
+      "count": 1
+    },
+    {
+      "old": "A request asks for work. A result is a recorded callback outcome. This explorer advances through recorded actions only; it never executes a scenario, calls an RPC, or posts a transaction.",
+      "new": "Choose a problem, then step through what happened. You will see when trading stays closed and what lets it restart. These controls only show saved test results.",
+      "count": 1
+    },
+    {
+      "old": "Contract-level failure evidence, separate from public chain evidence.",
+      "new": "Recorded code tests, not live trading.",
+      "count": 1
+    },
+    {
+      "old": "These are authorized Solidity fixture traces. They explain rejection and recovery mechanics; they are not public receipts, finality, or a live settlement.",
+      "new": "These controlled tests show what the contracts did when something went wrong. Public test-network transactions are shown separately above.",
+      "count": 1
+    },
+    {
+      "old": "Local Solidity recording \u00b7 no transactions sent",
+      "new": "Recorded code test \u00b7 nothing is sent",
+      "count": 1
+    },
+    {
+      "old": "Follow seven recorded contract outcomes. Debt, fresh margin and a destination acknowledgement are separate conditions.",
+      "new": "Follow seven saved results. Paying the debt, adding trading funds and confirming the next round are separate steps.",
+      "count": 1
+    },
+    {
+      "old": "Coverage did not activate the next session.",
+      "new": "Paying the debt did not start the next round.",
+      "count": 1
+    },
+    {
+      "old": "Why wait for readiness?",
+      "new": "Why doesn\u2019t paying the debt restart trading?",
+      "count": 1
+    },
+    {
+      "old": "A close receipt preserves settlement history. Separate destination readiness records whether that exact close has no deficit, both margins meet the minimum and the book is still closed. Only the full evidence join schedules a first open request. After a deficit close, premature recovery attempts spend no callback budget; later retries retain the eight-request cap. Readiness can be revoked, and the destination checks live state again.",
+      "new": "The closing receipt keeps the original result. A separate message says when the debt is paid and both traders have enough money. Reactive waits for that message before asking to open the next round. The book checks the funds again when the request arrives. Later retries are limited to eight requests in total.",
+      "count": 1
+    },
+    {
+      "old": "The local Solidity experiment checks the budget boundary; it does not establish public delivery, finality or reopening after cutoff.",
+      "new": "These code tests check the retry limit. They do not prove live delivery or allow trading to restart after the deadline.",
+      "count": 1
+    },
+    {
+      "old": "Read the mechanism and test sources",
+      "new": "Read the technical details and tests",
+      "count": 1
+    },
+    {
+      "old": "Local Solidity recording, not the public close-4/open-5 run. Buttons only select evidence. A callback request is separate from destination acceptance; no payment or callback is executed.",
+      "new": "This recording comes from a local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.",
+      "count": 1
+    },
+    {
+      "old": "Recorded Solidity test \u00b7 authorized fixture \u00b7 not a live transaction",
+      "new": "Saved code test \u00b7 controlled inputs \u00b7 no live transaction",
+      "count": 1
+    },
+    {
+      "old": "The book starts before the first recorded action. Use Next action to walk the exact trace; no state changes until a recorded after-snapshot exists.",
+      "new": "Start before the first action. Choose Next action to see each saved result. Nothing runs when you click.",
+      "count": 1
+    },
+    {
+      "old": "Assertion summary",
+      "new": "Test checks",
+      "count": 1
+    },
+    {
+      "old": "recorded assertions passed.",
+      "new": "recorded checks passed.",
+      "count": 1
+    },
+    {
+      "old": "recorded assertions failed; this trace is not successful.",
+      "new": "recorded checks failed; this test did not pass.",
+      "count": 1
+    },
+    {
+      "old": "Assertion status is recorded by the canonical Solidity test. It is never inferred from a button press.",
+      "new": "These results come from running the contract tests. Clicking through the recording cannot change them.",
+      "count": 1
+    }
+  ],
+  "web/src/lib/recoveryProof.ts": [
+    {
+      "old": "1 \u00b7 Settlement shortfall",
+      "new": "1 \u00b7 Money is missing",
+      "count": 1
+    },
+    {
+      "old": "The close leaves a deficit.",
+      "new": "The round closes with money still owed.",
+      "count": 1
+    },
+    {
+      "old": "The destination acknowledged settlement, but claims exceed escrow. An acknowledgement alone does not make the next round eligible.",
+      "new": "The book confirms the close, but it owes more than it holds. Trading must wait until the missing money is paid.",
+      "count": 1
+    },
+    {
+      "old": "Coverage reduces the destination deficit. It does not create a payer claim or restore either party\u2019s margin.",
+      "new": "A payment reduces the debt. That payment is used to cover what is missing; it does not add trading funds for either trader.",
+      "count": 1
+    },
+    {
+      "old": "The deficit is zero, but recorded margin is still insufficient. Coverage did not refresh the coordinator\u2019s old deficit acknowledgement or activate the next session.",
+      "new": "Nothing is left unpaid, but a trader still needs more money to trade. The old closing receipt stays unchanged and the next round stays closed.",
+      "count": 1
+    },
+    {
+      "old": "The recorded destination open fails with zero deficit and insufficient margin. Its before and after snapshots are identical.",
+      "new": "The book refuses to open. The debt is paid, but a trader still has too little money for the next round. The failed attempt changes no balances.",
+      "count": 1
+    },
+    {
+      "old": "5 \u00b7 Margin restored",
+      "new": "5 \u00b7 Funds added",
+      "count": 1
+    },
+    {
+      "old": "Margin restored. Still closed.",
+      "new": "Funds added. Still closed.",
+      "count": 1
+    },
+    {
+      "old": "The recorded top-up restores the missing short-side margin readiness; long-side readiness was already true. A top-up is not an open acknowledgement; the coordinator must still request delivery.",
+      "new": "The seller adds the missing funds; the buyer already has enough. Both are now funded, but adding money does not open trading. Reactive must still send the opening request.",
+      "count": 1
+    },
+    {
+      "old": "The authorized owner requests recovery. The destination must still accept the callback and recheck its actual deficit and margin.",
+      "new": "The owner asks to restart trading. The book must still accept the request and check the unpaid debt and available funds again.",
+      "count": 1
+    },
+    {
+      "old": "7 \u00b7 Destination accepted",
+      "new": "7 \u00b7 Trading resumes",
+      "count": 1
+    },
+    {
+      "old": "The next session is active.",
+      "new": "The next round is open.",
+      "count": 1
+    },
+    {
+      "old": "Only the destination open acknowledgement records the new active session. These are local Solidity fixture outcomes, not a new public transaction.",
+      "new": "The book accepts the request and confirms that the next round is open. This is a saved code-test result, not a new public transaction.",
+      "count": 1
+    },
+    {
+      "old": "Ready evidence requested the open.",
+      "new": "Reactive asks to open the next round.",
+      "count": 1
+    },
+    {
+      "old": "The coordinator joined the exact close acknowledgement, next-open evidence and close-bound destination readiness. It requested the first callback automatically. The destination still rechecks its actual deficit, margin and cutoff before opening.",
+      "new": "Reactive has matching records for the close, the planned next round and both traders\u2019 funds. It automatically asks the book to open. The book still has to check the debt, available funds and deadline.",
+      "count": 1
+    }
+  ],
+  "web/src/components/PublicEvidence.tsx": [
+    {
+      "old": "The browser checks the recorded artifact, not fresh RPC or publisher authenticity. Session-4/5 route receipts and accounting belong to that envelope. Order/pairing and other historical session entries are separately sourced operator-report records; they are not independently established by the six-receipt envelope. See the linked report and raw records.",
+      "new": "These are saved records, not live balance checks. The six transactions support the round-4/round-5 handoff and balances. The test report separately describes the orders and other rounds. Open the original records to check the details.",
+      "count": 1
+    },
+    {
+      "old": "View receipts, accounting and raw readings",
+      "new": "View transactions, balances and technical details",
+      "count": 1
+    },
+    {
+      "old": "Open evidence JSON",
+      "new": "Open the data file",
+      "count": 1
+    },
+    {
+      "old": "ACK / RESERVE / DEFICIT",
+      "new": "CONFIRMATIONS / FUNDS / DEBT",
+      "count": 1
+    },
+    {
+      "old": "Loading the public evidence envelope\u2026",
+      "new": "Loading the saved transaction records\u2026",
+      "count": 1
+    },
+    {
+      "old": "Validating the recorded route before showing session evidence\u2026",
+      "new": "Checking the saved records before showing round details\u2026",
+      "count": 1
+    }
+  ],
+  "web/index.html": [
+    {
+      "old": "Inspect AFTERHOURS cross-chain settlement evidence: six accepted close-4/open-5 receipts, five public sessions and exact claim boundaries.",
+      "new": "AFTERHOURS helps trading rounds finish in order across blockchains. Explore the demo, see why trading pauses, and check recorded test results.",
+      "count": 1
+    },
+    {
+      "old": "AFTERHOURS \u2014 Cross-chain settlement evidence",
+      "new": "AFTERHOURS \u2014 Finish one round. Then start the next.",
+      "count": 2
+    },
+    {
+      "old": "Inspect six accepted close-4/open-5 receipts, five public sessions and exact claim boundaries.",
+      "new": "See how AFTERHOURS waits for payments and enough trading funds before starting the next round.",
+      "count": 1
+    }
+  ]
+}

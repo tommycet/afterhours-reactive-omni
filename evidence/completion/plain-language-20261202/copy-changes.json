@@ -1,0 +1,610 @@
+{
+  "web/src/App.tsx": [
+    {
+      "old": "label: 'Failure lab'",
+      "new": "label: 'What can go wrong'",
+      "count": 0
+    },
+    {
+      "old": "Reactive Omni \u00b7 Public testnet prototype",
+      "new": "Built with Reactive \u00b7 Demo on test networks",
+      "count": 0
+    },
+    {
+      "old": "For builders of cross-chain trading books: sending a close request does not mean the money has settled. AFTERHOURS keeps the next round waiting until the book confirms the close, with no unpaid deficit and enough margin.",
+      "new": "When trading runs across different blockchains, one side can finish before the other. AFTERHOURS waits for the last round to finish and all money owed to be paid before the next round can start.",
+      "count": 0
+    },
+    {
+      "old": "Inspect six receipts",
+      "new": "See the transaction proof",
+      "count": 0
+    },
+    {
+      "old": "Test the recovery gate",
+      "new": "See how it recovers",
+      "count": 0
+    },
+    {
+      "old": "Read-only evidence explorer + recorded failure lab \u00b7 Authorized reference fixture",
+      "new": "Explore recorded results from a controlled test",
+      "count": 0
+    },
+    {
+      "old": "No live price feed, wallet, or transaction submission.",
+      "new": "No real trading or wallet needed. These controls send no transactions.",
+      "count": 0
+    },
+    {
+      "old": "The next round starts while the last round\u2019s balances are still unresolved.",
+      "new": "Starting a new round before everyone has been paid.",
+      "count": 0
+    },
+    {
+      "old": "Confirm the close. Clear the deficit. Check margin. Only then reopen.",
+      "new": "Finish the old round. Pay what is owed. Check both traders have enough money. Then reopen.",
+      "count": 0
+    },
+    {
+      "old": "Recorded close 4 \u2192 open 5. Six receipts across three testnets.",
+      "new": "See six transaction records showing round 4 closing and round 5 opening across three test networks.",
+      "count": 0
+    },
+    {
+      "old": "Six receipts. One linked outcome.",
+      "new": "The last round ended. The next one opened.",
+      "count": 0
+    },
+    {
+      "old": "The validated November 25 close acknowledgement and next open preserve the same accounting. Order/pairing facts are separately sourced below. This is not a live feed.",
+      "new": "Six recorded transactions show the handoff on November 25. The balances stayed the same when the next round opened. Open the details to check the records yourself.",
+      "count": 0
+    },
+    {
+      "old": "Recorded outcomes are shown only after the canonical artifact passes validation.",
+      "new": "Results appear only after the saved records pass our checks.",
+      "count": 0
+    },
+    {
+      "old": "The validated acknowledgement records covered claims and zero deficit. The separately linked operator report describes the paired zero-PnL case.",
+      "new": "The closing record shows no money left unpaid. The linked test report describes the two matched traders and their balances.",
+      "count": 0
+    },
+    {
+      "old": "The next-open acknowledgement preserved escrow, claims and zero deficit. Parent lineage is origin/verifier evidence.",
+      "new": "The opening record shows the same trader balances and no unpaid debt. The saved records also link this opening to the previous close.",
+      "count": 0
+    },
+    {
+      "old": "Origin parent link",
+      "new": "Linked to the previous round",
+      "count": 0
+    },
+    {
+      "old": "See the transaction proof and accounting",
+      "new": "See all six transactions and balances",
+      "count": 1
+    },
+    {
+      "old": "382 seconds \u00b7 376s operator interval",
+      "new": "382 seconds, including 376s of manual work",
+      "count": 1
+    },
+    {
+      "old": "Receipts, accounting and budget verdict are withheld until the artifact validates.",
+      "new": "We cannot show transaction results or balances until the saved records pass our checks.",
+      "count": 1
+    },
+    {
+      "old": "A destination clock cannot observe an unscheduled reference event on Base. Reactive supplies event-driven coordination; the destination contract still enforces callback authentication and economic state.",
+      "new": "Base announces a change. Reactive passes the instruction along. Unichain checks the money and confirms the result before the next round can start.",
+      "count": 1
+    },
+    {
+      "old": "Different chains. One ordered handoff.",
+      "new": "Three networks working in order.",
+      "count": 1
+    },
+    {
+      "old": "Commit the reference event",
+      "new": "Announce the change",
+      "count": 1
+    },
+    {
+      "old": "An authorized reporter publishes the session event on Base Sepolia. The fixture is explicit; no live exchange feed is implied.",
+      "new": "A test operator announces that a round should open or close on Base Sepolia. The prices are controlled test inputs, not a live market feed.",
+      "count": 1
+    },
+    {
+      "old": "Request, then acknowledge",
+      "new": "Ask, then wait for confirmation",
+      "count": 1
+    },
+    {
+      "old": "Reactive observes the event and requests a callback. Unichain settles the book and emits a separate acknowledgement.",
+      "new": "Reactive sees the announcement and asks Unichain to act. Unichain updates the trading balances and sends a confirmation.",
+      "count": 1
+    },
+    {
+      "old": "Gate the next open",
+      "new": "Check before starting again",
+      "count": 1
+    },
+    {
+      "old": "The coordinator waits for the close acknowledgement. Unichain enforces the next session and round, prior close price, solvency and margin. Missing or disputed evidence withholds the handoff.",
+      "new": "The next round waits for the previous close to be confirmed. Unichain also checks the round number, price, unpaid debt and both traders\u2019 funds. Missing or conflicting records keep it closed.",
+      "count": 1
+    },
+    {
+      "old": "Select a session to understand what happened. Open its evidence only when you want the underlying receipts and accounting.",
+      "new": "Choose a round to see what happened. Open its details to inspect transactions and balances.",
+      "count": 1
+    },
+    {
+      "old": "Five sessions. Five distinct outcomes.",
+      "new": "Five rounds. Five different results.",
+      "count": 1
+    },
+    {
+      "old": "Insolvency paused the loop.",
+      "new": "Unpaid debt paused trading.",
+      "count": 1
+    },
+    {
+      "old": "A valid unscheduled close at 205 left a 5e18 outstanding deficit. The book entered PAUSED_INSOLVENT; coverage and withdrawal followed.",
+      "new": "An early close at a price of 205 left 5 MockUSD unpaid. Trading paused until that debt was paid. The winning trader then withdrew their money.",
+      "count": 1
+    },
+    {
+      "old": "Session 4 paired before cutoff.",
+      "new": "Two traders matched in round 4.",
+      "count": 1
+    },
+    {
+      "old": "Long and short 1e18 orders paired in session 4 / round 7 before cutoff 1795598548. Scheduled close 4 then used reason 1 in round 8 and acknowledged 50e18 claims to each party with zero deficit.",
+      "new": "A buyer and seller matched before the deadline. Round 4 closed on schedule, with 50 MockUSD owed to each trader and no unpaid debt.",
+      "count": 1
+    },
+    {
+      "old": "Open-5 followed the acknowledged close.",
+      "new": "Round 5 opened after round 4 was confirmed closed.",
+      "count": 1
+    },
+    {
+      "old": "The origin open-5 / round-9 record names close-4\u2019s digest as parent; the evidence verifier checks that link. Its destination acknowledgement preserved 50e18 / 50e18 claims, 100e18 accounted escrow, zero fee and zero outstanding deficit.",
+      "new": "The opening record links round 5 to the exact close of round 4. The saved confirmation shows 50 MockUSD for each trader, 100 MockUSD held in total, no fee and no unpaid debt.",
+      "count": 1
+    },
+    {
+      "old": "Operator report history, not a fresh RPC reading.",
+      "new": "Saved test history, not a live balance check.",
+      "count": 1
+    },
+    {
+      "old": "Every claim links to a public explorer. Production deployment, asset bridging, and latency promises remain outside scope.",
+      "new": "See where the test ran and open the public transaction records. These are test networks; this is not a live trading service.",
+      "count": 1
+    },
+    {
+      "old": "Cross-chain settlement,",
+      "new": "Finish one round,",
+      "count": 1
+    },
+    {
+      "old": "with evidence attached.",
+      "new": "then start the next.",
+      "count": 1
+    },
+    {
+      "old": "Public testnet evidence only. No production or latency promises.",
+      "new": "Recorded test results. No real-money trading or guaranteed speed.",
+      "count": 1
+    }
+  ],
+  "web/src/components/ContinuityDiagram.tsx": [
+    {
+      "old": "The acknowledgement gate",
+      "new": "How the handoff works",
+      "count": 1
+    },
+    {
+      "old": "System overview",
+      "new": "Three test networks",
+      "count": 1
+    },
+    {
+      "old": "Publish close",
+      "new": "Announce the close",
+      "count": 1
+    },
+    {
+      "old": "Authorized reference fixture",
+      "new": "Controlled test input",
+      "count": 1
+    },
+    {
+      "old": "Request callback",
+      "new": "Ask the book to close",
+      "count": 1
+    },
+    {
+      "old": "Observe, validate, coordinate",
+      "new": "Pass the instruction along",
+      "count": 1
+    },
+    {
+      "old": "Settle & acknowledge",
+      "new": "Update balances & confirm",
+      "count": 1
+    },
+    {
+      "old": "The destination owns the result",
+      "new": "The trading book confirms the result",
+      "count": 1
+    },
+    {
+      "old": "Destination acknowledgement returns to Reactive",
+      "new": "Confirmation goes back to Reactive",
+      "count": 1
+    },
+    {
+      "old": "Then, and only then: the next open.",
+      "new": "Wait for confirmation. Then check the funds.",
+      "count": 1
+    },
+    {
+      "old": "Match the prior close ACK. Clear the deficit. Satisfy live margin checks.",
+      "new": "The next round needs a confirmed close, no unpaid debt and enough money from both traders.",
+      "count": 1
+    },
+    {
+      "old": "A callback request is not a settlement receipt. Origin records commit parent lineage; the verifier checks it. Unichain independently checks session, round, basis, solvency and margin.",
+      "new": "Asking the book to close does not mean it has finished. The saved records link the two rounds; Unichain checks the round, price, unpaid debt and available funds before opening.",
+      "count": 1
+    }
+  ],
+  "web/src/components/RecoveryMechanism.tsx": [
+    {
+      "old": "label: 'Close acknowledged'",
+      "new": "label: 'Round closed'",
+      "count": 1
+    },
+    {
+      "old": "title: 'A receipt records what happened.'",
+      "new": "title: 'The round ends, but money is still owed.'",
+      "count": 1
+    },
+    {
+      "old": "The book has closed with an unpaid deficit. Its acknowledgement is permanent. Replaying it must preserve the original result, even after balances change.",
+      "new": "Trading stops because there is not enough money to pay everyone. The closing receipt keeps that original result, even after someone pays the debt.",
+      "count": 1
+    },
+    {
+      "old": "Zero debt is only one gate.",
+      "new": "Paying the debt is only the first step.",
+      "count": 1
+    },
+    {
+      "old": "Coverage clears the deficit, but the next round still waits when margin is too low. The old receipt stays unchanged. No premature recovery request spends a callback attempt.",
+      "new": "The unpaid debt is gone. But a trader still needs to add money before trading again. The round stays closed, and the system waits instead of using up another attempt.",
+      "count": 1
+    },
+    {
+      "old": "label: 'Margin restored'",
+      "new": "label: 'Funds added'",
+      "count": 1
+    },
+    {
+      "old": "The book emits fresh readiness.",
+      "new": "Both traders now have enough money.",
+      "count": 1
+    },
+    {
+      "old": "The destination now has zero deficit and enough margin for both parties. It emits a versioned readiness event tied to this exact close. Reactive has not received that event yet.",
+      "new": "Both traders have added enough money and no debt remains. The trading book sends a new \u201cready\u201d message linked to this close. It has not reached Reactive yet.",
+      "count": 1
+    },
+    {
+      "old": "label: 'Ready delivered'",
+      "new": "label: 'Message received'",
+      "count": 1
+    },
+    {
+      "old": "Three matching records permit a request.",
+      "new": "Reactive asks for the next round to open.",
+      "count": 1
+    },
+    {
+      "old": "Reactive joins the prior close acknowledgement, the exact next origin open and fresh, unconflicted readiness. Delivery of the final missing record automatically requests the first recovery callback.",
+      "new": "Reactive now has three matching records: the old round is closed, the next one is planned, and the traders have enough money. It automatically asks the book to open. Trading has not started yet.",
+      "count": 1
+    },
+    {
+      "old": "label: 'Callback accepted'",
+      "new": "label: 'Trading resumes'",
+      "count": 1
+    },
+    {
+      "old": "The destination has the final say.",
+      "new": "One final check, then trading resumes.",
+      "count": 1
+    },
+    {
+      "old": "A request alone cannot open the book. At execution, the destination checks the session, round, cutoff, solvency and live margin again. This illustrated callback passes those checks.",
+      "new": "Before opening, the trading book checks the round, deadline, unpaid debt and both traders\u2019 funds again. In this example, everything passes and the next round starts.",
+      "count": 1
+    },
+    {
+      "old": "const SHORT_LABELS = ['Close', 'Debt', 'Margin', 'Ready', 'Open'];",
+      "new": "const SHORT_LABELS = ['Close', 'Pay', 'Add funds', 'Ask', 'Open'];",
+      "count": 1
+    },
+    {
+      "old": "Inside the recovery gate",
+      "new": "Getting trading started again",
+      "count": 1
+    },
+    {
+      "old": "Debt paid. Why is the book still closed?",
+      "new": "The debt is paid. Why can\u2019t trading restart?",
+      "count": 1
+    },
+    {
+      "old": "Follow the receipt, the changing balances and the callback. Each has a different job.",
+      "new": "Paying what is owed is not enough. Both traders also need money for the next round. Follow the five steps.",
+      "count": 1
+    },
+    {
+      "old": "Illustrative recovery",
+      "new": "Step-by-step example",
+      "count": 1
+    },
+    {
+      "old": "Not live state",
+      "new": "Example, not live trading",
+      "count": 1
+    },
+    {
+      "old": "An immutable close receipt, a readiness gate and the destination book",
+      "new": "A closing receipt, a funds check and the trading book",
+      "count": 1
+    },
+    {
+      "old": "Original receipt unchanged. Debt:",
+      "new": "Original closing receipt unchanged. Debt:",
+      "count": 1
+    },
+    {
+      "old": "Margin: {phase.margin}. Readiness: {phase.readiness}. Callback: {phase.request}. Book: {phase.book}.",
+      "new": "Trading funds: {phase.margin}. Ready message: {phase.readiness}. Open request: {phase.request}. Trading: {phase.book}.",
+      "count": 1
+    },
+    {
+      "old": "Fixed receipt",
+      "new": "Closing receipt",
+      "count": 1
+    },
+    {
+      "old": "Fresh readiness",
+      "new": "Funds check",
+      "count": 1
+    },
+    {
+      "old": "Live checks",
+      "new": "Final check",
+      "count": 1
+    },
+    {
+      "old": "History stays fixed",
+      "new": "Original result saved",
+      "count": 1
+    },
+    {
+      "old": "Balances can change",
+      "new": "Check both traders\u2019 money",
+      "count": 1
+    },
+    {
+      "old": "Execution decides",
+      "new": "Check again before opening",
+      "count": 1
+    },
+    {
+      "old": "<dt>Deficit</dt>",
+      "new": "<dt>Money still owed</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Margin</dt>",
+      "new": "<dt>Funds for next round</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Readiness</dt>",
+      "new": "<dt>Ready message</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Callback</dt>",
+      "new": "<dt>Open request</dt>",
+      "count": 1
+    },
+    {
+      "old": "<dt>Book</dt>",
+      "new": "<dt>Trading</dt>",
+      "count": 1
+    },
+    {
+      "old": "request: 'Withheld'",
+      "new": "request: 'Waiting'",
+      "count": 3
+    },
+    {
+      "old": "readiness: 'Emitted'",
+      "new": "readiness: 'Sent'",
+      "count": 1
+    },
+    {
+      "old": "Readiness can go stale before execution. A later withdrawal can still make a callback fail.",
+      "new": "Money can be withdrawn after the ready message is sent. If funds are too low when the request arrives, trading stays closed.",
+      "count": 1
+    },
+    {
+      "old": "Inspect the recorded recovery",
+      "new": "See the recorded test",
+      "count": 1
+    },
+    {
+      "old": "read the mechanism",
+      "new": "read the technical details",
+      "count": 1
+    }
+  ],
+  "web/src/components/RecordedReplay.tsx": [
+    {
+      "old": "label: 'Reference close'",
+      "new": "label: 'Announce the close'",
+      "count": 1
+    },
+    {
+      "old": "label: 'Callback request'",
+      "new": "label: 'Ask the book to close'",
+      "count": 1
+    },
+    {
+      "old": "label: 'Destination receipt'",
+      "new": "label: 'Confirm the balances'",
+      "count": 1
+    },
+    {
+      "old": "The reference publishes a close.",
+      "new": "Base announces the end of round 4.",
+      "count": 1
+    },
+    {
+      "old": "Session 4 has a matched long and short pair. The authorized reporter publishes its scheduled close on Base; the book is on a different chain.",
+      "new": "Two traders are matched in round 4. The test operator announces its scheduled close on Base. The trading balances are held on another network, Unichain.",
+      "count": 1
+    },
+    {
+      "old": "Authorized fixture, not a live exchange feed. Pairing is separately sourced from the operator execution report linked in the evidence section.",
+      "new": "This uses controlled test prices, not a live market feed. The linked test report shows how the two traders were matched.",
+      "count": 1
+    },
+    {
+      "old": "Reactive requests the transition.",
+      "new": "Reactive asks Unichain to close the round.",
+      "count": 1
+    },
+    {
+      "old": "The coordinator observes the exact source event and requests a bounded callback to Unichain. A request is not delivery: there is no destination settlement receipt yet.",
+      "new": "Reactive sees the announcement and sends an instruction to Unichain. Sending the instruction does not mean the round has closed. We still need confirmation.",
+      "count": 1
+    },
+    {
+      "old": "The next open stays gated while the close acknowledgement is missing.",
+      "new": "The next round must wait until the close is confirmed.",
+      "count": 1
+    },
+    {
+      "old": "The destination settles and acknowledges.",
+      "new": "Unichain updates the balances and confirms.",
+      "count": 1
+    },
+    {
+      "old": "The destination authenticates the callback and settles the matched pair. Its acknowledgement records the resulting claims, escrow and deficit.",
+      "new": "Unichain checks the instruction, closes the trade and records how much each trader is owed. It sends a confirmation with the balances and any unpaid debt.",
+      "count": 1
+    },
+    {
+      "old": "Long and short claims are 50 MockUSD each; escrow is 100 MockUSD and deficit is zero.",
+      "new": "Each trader is owed 50 MockUSD. The book holds all 100 MockUSD needed, so no debt remains.",
+      "count": 1
+    },
+    {
+      "old": "The next open names the exact close.",
+      "new": "Round 5 opens after round 4 closes.",
+      "count": 1
+    },
+    {
+      "old": "After the close acknowledgement, the operator publishes open 5. Its parent digest names the exact close-4 record. Reactive coordinates the open, and Unichain acknowledges it.",
+      "new": "After round 4 is confirmed closed, the operator announces round 5. The new record links to the exact close-4 record. Reactive passes the request along and Unichain confirms the opening.",
+      "count": 1
+    },
+    {
+      "old": "The origin commits the parent link; the evidence verifier checks it. Unichain checks session, round, basis, solvency and margin\u2014not parent-digest bytes.",
+      "new": "The saved records link the two rounds. Unichain separately checks the round, price, unpaid debt and both traders\u2019 funds before opening.",
+      "count": 1
+    },
+    {
+      "old": "Four steps through the recorded public-testnet run from November 25, 2026. This is a walkthrough, not a live transaction or a simulated trade.",
+      "new": "Follow four steps from a real test-network run on November 25, 2026. You are viewing saved results, not making a live trade.",
+      "count": 1
+    },
+    {
+      "old": "Loading and validating the recorded evidence\u2026",
+      "new": "Checking the saved test records\u2026",
+      "count": 1
+    },
+    {
+      "old": "Reference close receipt",
+      "new": "Base close announcement",
+      "count": 1
+    },
+    {
+      "old": "Callback request receipt",
+      "new": "Reactive close request",
+      "count": 1
+    },
+    {
+      "old": "Close acknowledgement receipt",
+      "new": "Unichain close confirmation",
+      "count": 1
+    },
+    {
+      "old": "Next-open origin receipt",
+      "new": "Base opening announcement",
+      "count": 1
+    },
+    {
+      "old": "Next-open request receipt",
+      "new": "Reactive opening request",
+      "count": 1
+    },
+    {
+      "old": "Open acknowledgement receipt",
+      "new": "Unichain opening confirmation",
+      "count": 1
+    },
+    {
+      "old": "One 382s observation",
+      "new": "One run took 382 seconds",
+      "count": 1
+    },
+    {
+      "old": "Includes a 376s operator interval. Independent-chain block headers, not a latency SLA.",
+      "new": "Includes 376 seconds of manual work. Times come from the networks\u2019 block timestamps. This is one observation, not a speed guarantee.",
+      "count": 1
+    },
+    {
+      "old": "Safe, not finalized",
+      "new": "Confirmations can still change",
+      "count": 1
+    },
+    {
+      "old": "Post-run RPC-safe observations, not a contract finality gate. The destination acknowledgements were not finalized.",
+      "new": "The networks marked these records as \u201csafe,\u201d but they were not yet final. These checks were made after the test, not enforced by the contracts.",
+      "count": 1
+    },
+    {
+      "old": "Evidence, not an oracle",
+      "new": "A controlled test",
+      "count": 1
+    },
+    {
+      "old": "Read-only browser. Authorized reference fixture. One matched pair. Testnet tokens only. A new live run requires operator reserve preflight.",
+      "new": "One buyer, one seller and test tokens. The prices are controlled inputs. Running it again requires checking there is enough funding to deliver the requests.",
+      "count": 1
+    }
+  ]
+}

@@ -157,7 +157,7 @@ test('static assets and the production hero expose accepted and historical recei
   await page.goto('/');
   await expect(page.getByRole('heading', {
     level: 1,
-    name: 'Settle the old round. Then open the next.',
+    name: 'Finish the old round. Then start the next.',
     exact: true,
   })).toBeVisible();
   await expectStableHeroReceipt(page, 'hero-close-4');
@@ -202,12 +202,12 @@ test('session tabs correlate distinct requests and acknowledgements with exact a
   const artifact = await readPublicArtifact(page);
   await page.goto('/');
 
-  const session4 = page.getByRole('tab', { name: /Session 4/ });
+  const session4 = page.getByRole('tab', { name: /Round 4/ });
   await expect(session4).toHaveAttribute('aria-selected', 'true');
   await expect(page.getByTestId('public-evidence-ready')).toBeVisible();
-  await expect(page.getByTestId('public-evidence-status')).toHaveText('COMPLETE · SCHEMA V1');
+  await expect(page.getByTestId('public-evidence-status')).toHaveText('Saved records checked');
   await page.locator('#public-evidence .evidence-technical > summary').click();
-  await expect(page.getByRole('tabpanel', { name: /Session 4/ }).getByText('CLOSED_PAIRED', { exact: true })).toBeVisible();
+  await expect(page.getByRole('tabpanel', { name: /Round 4/ }).getByText('CLOSED_PAIRED', { exact: true })).toBeVisible();
   await expectReceipt(page, 4, 6, 'origin', artifact.loop.events.close.origin.txHash);
   await expectReceipt(page, 4, 7, 'reactive', artifact.loop.events.close.reactive.txHash);
   await expectReceipt(page, 4, 8, 'destination', artifact.loop.events.close.callback.txHash);
@@ -222,11 +222,11 @@ test('session tabs correlate distinct requests and acknowledgements with exact a
   await expect(providerDisclosure).not.toHaveAttribute('open', '');
   await expectProviderReadings(page, artifact);
 
-  const session2 = page.getByRole('tab', { name: /Session 2/ });
+  const session2 = page.getByRole('tab', { name: /Round 2/ });
   await session2.click();
   await expect(session2).toHaveAttribute('aria-selected', 'true');
   await expect(session4).toHaveAttribute('aria-selected', 'false');
-  await expect(page.getByRole('tabpanel', { name: /Session 2/ }).getByText('5e18', { exact: true })).toBeVisible();
+  await expect(page.getByRole('tabpanel', { name: /Round 2/ }).getByText('5e18', { exact: true })).toBeVisible();
   await expectReceipt(page, 2, 1, 'origin', historicalArtifact.events.open.origin.txHash);
   await expectReceipt(page, 2, 2, 'reactive', historicalArtifact.events.open.reactive.txHash);
   await expectReceipt(page, 2, 3, 'destination', historicalArtifact.events.open.callback.txHash);
@@ -237,7 +237,7 @@ test('session tabs correlate distinct requests and acknowledgements with exact a
   expect(await openRequest.getAttribute('href')).not.toBe(await openAcknowledgement.getAttribute('href'));
   await expectProviderReadings(page, artifact);
 
-  const session1 = page.getByRole('tab', { name: /Session 1/ });
+  const session1 = page.getByRole('tab', { name: /Round 1/ });
   await session1.click();
   await expect(session1).toHaveAttribute('aria-selected', 'true');
   await expect(session2).toHaveAttribute('aria-selected', 'false');
@@ -259,7 +259,7 @@ test('390px mobile keeps the reading path and order lab usable with an accessibl
   await expect(page.getByTestId('public-evidence-ready')).toBeVisible();
   await expect(page.getByRole('heading', {
     level: 1,
-    name: 'Settle the old round. Then open the next.',
+    name: 'Finish the old round. Then start the next.',
     exact: true,
   })).toBeVisible();
   await expect(page.locator('main')).toBeVisible();
@@ -345,17 +345,17 @@ test('tampered measured evidence fails closed and a clean reload restores exact 
   await page.reload();
   await expect(page.getByTestId('public-evidence-error')).toHaveCount(0);
   await expect(page.getByTestId('public-evidence-ready')).toBeVisible();
-  await expect(page.getByTestId('public-evidence-status')).toHaveText('COMPLETE · SCHEMA V1');
-  const restoredSession4 = page.getByRole('tab', { name: /Session 4/ });
+  await expect(page.getByTestId('public-evidence-status')).toHaveText('Saved records checked');
+  const restoredSession4 = page.getByRole('tab', { name: /Round 4/ });
   await expect(restoredSession4).toHaveAttribute('aria-selected', 'true');
   await page.locator('#public-evidence .evidence-technical > summary').click();
   await expectReceipt(page, 4, 8, 'destination', artifact.loop.events.close.callback.txHash);
 
-  const restoredSession2 = page.getByRole('tab', { name: /Session 2/ });
+  const restoredSession2 = page.getByRole('tab', { name: /Round 2/ });
   await restoredSession2.click();
   await expect(restoredSession2).toHaveAttribute('aria-selected', 'true');
   await expect(restoredSession4).toHaveAttribute('aria-selected', 'false');
-  await expect(page.getByRole('tabpanel', { name: /Session 2/ }).getByText('5e18', { exact: true })).toBeVisible();
+  await expect(page.getByRole('tabpanel', { name: /Round 2/ }).getByText('5e18', { exact: true })).toBeVisible();
   await expectReceipt(page, 2, 1, 'origin', historicalArtifact.events.open.origin.txHash);
   await expectReceipt(page, 2, 2, 'reactive', historicalArtifact.events.open.reactive.txHash);
   await expectReceipt(page, 2, 3, 'destination', historicalArtifact.events.open.callback.txHash);
@@ -369,18 +369,18 @@ test('guided replay explains each recorded stage, keeps receipts exact, and retr
   const previous = page.getByRole('button', { name: 'Previous step', exact: true });
   const stage = page.getByTestId('replay-stage');
   await expect(previous).toBeDisabled();
-  await expect(stage.getByRole('heading')).toHaveText('The reference publishes a close.');
+  await expect(stage.getByRole('heading')).toHaveText('Base announces the end of round 4.');
   await next.focus();
   await page.keyboard.press('Enter');
-  await expect(stage).toContainText('A request is not delivery');
+  await expect(stage).toContainText('Sending the instruction does not mean the round has closed');
   await next.click();
-  await expect(stage.getByRole('link', { name: /Close acknowledgement receipt/ })).toHaveAttribute('href', `${EXPLORERS.destination}/tx/${artifact.loop.events.close.callback.txHash}`);
+  await expect(stage.getByRole('link', { name: /Unichain close confirmation/ })).toHaveAttribute('href', `${EXPLORERS.destination}/tx/${artifact.loop.events.close.callback.txHash}`);
   await next.click();
   await expect(stage).toContainText('exact close-4 record');
-  await expect(stage.getByRole('link', { name: /Open acknowledgement receipt/ })).toHaveAttribute('href', `${EXPLORERS.destination}/tx/${artifact.loop.events.open.callback.txHash}`);
+  await expect(stage.getByRole('link', { name: /Unichain opening confirmation/ })).toHaveAttribute('href', `${EXPLORERS.destination}/tx/${artifact.loop.events.open.callback.txHash}`);
   await expect(next).toBeDisabled();
   await page.getByRole('button', { name: 'Restart walkthrough' }).click();
-  await expect(page.getByRole('button', { name: /1 Reference close/ })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: /1 Announce the close/ })).toHaveAttribute('aria-pressed', 'true');
   for (const width of [1440, 1024, 820, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     await expectNoHorizontalOverflow(page);
@@ -420,8 +420,8 @@ test('canonical drift withholds every accepted surface and shared retry restores
   for (const id of ['recorded-proof-ready', 'recorded-replay-ready', 'public-evidence-ready', 'ack-return-proof']) {
     await expect(page.getByTestId(id)).toHaveCount(0);
   }
-  await expect(page.getByText('Session 4 paired before cutoff.', { exact: true })).toHaveCount(0);
-  await expect(page.getByRole('heading', { name: 'Six receipts. One linked outcome.' })).toHaveCount(0);
+  await expect(page.getByText('Two traders matched in round 4.', { exact: true })).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: 'The last round ended. The next one opened.' })).toHaveCount(0);
   expect(requests).toBe(1);
   await page.unroute('**/evidence/public-testnet.json');
   await page.locator('#paired-scheduled-proof').getByRole('button', { name: 'Retry recorded proof' }).click();
@@ -485,7 +485,7 @@ test('recovery drawing distinguishes permission, request and acceptance on keybo
   await expect(slider).toHaveAttribute('aria-valuetext', 'Debt paid');
   await expect(mechanism.getByTestId('mechanism-book-state')).toHaveText('Closed');
   await slider.press('ArrowRight');
-  await expect(mechanism.getByText('Withheld', { exact: true })).toBeVisible();
+  await expect(mechanism.locator('.mechanism-readouts').getByText('Waiting', { exact: true })).toBeVisible();
   await slider.press('ArrowRight');
   await expect(mechanism.getByText('Requested', { exact: true })).toBeVisible();
   await expect(mechanism.getByTestId('mechanism-book-state')).toHaveText('Closed');
@@ -494,7 +494,7 @@ test('recovery drawing distinguishes permission, request and acceptance on keybo
   for (const width of [1440, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     await expectNoHorizontalOverflow(page);
-    await expect(mechanism.getByText('Not live state', { exact: true })).toBeVisible();
+    await expect(mechanism.getByText('Example, not live trading', { exact: true })).toBeVisible();
     expect(await mechanism.locator('.mechanism-route path').first().evaluate((node) => Number.parseFloat(getComputedStyle(node).transitionDuration))).toBeLessThanOrEqual(0.00001);
   }
 });
@@ -580,18 +580,18 @@ test('guided recovery keeps debt, margin, readiness request and destination acti
   const lab = page.locator('#failure-lab');
   await expect(lab.getByTestId('failure-lab-ready')).toBeAttached();
   expect(await proof.evaluate((element) => !!(element.compareDocumentPosition(document.getElementById('failure-lab')!) & Node.DOCUMENT_POSITION_FOLLOWING))).toBe(true);
-  await page.locator('#top').getByRole('link', { name: 'Test the recovery gate', exact: true }).click();
+  await page.locator('#top').getByRole('link', { name: 'See how it recovers', exact: true }).click();
   const guide = page.getByTestId('recovery-guide');
   await guide.getByRole('button', { name: 'View the recovery proof', exact: true }).click();
   await expect(lab.getByTestId('failure-lab-deficit')).toHaveText('5 MockUSD');
   await guide.getByRole('button', { name: '3 · Debt cleared', exact: true }).click();
   await expect(guide.getByRole('heading', { name: 'Debt cleared. Still closed.', exact: true })).toBeVisible();
-  await expect(guide).toContainText('Coverage did not activate the next session.');
+  await expect(guide).toContainText('Paying the debt did not start the next round.');
   await expect(lab.getByTestId('failure-lab-phase')).toHaveText('CLOSED');
   await guide.getByRole('button', { name: '6 · Open requested', exact: true }).click();
-  await expect(guide.getByRole('heading', { name: 'Ready evidence requested the open.', exact: true })).toBeVisible();
+  await expect(guide.getByRole('heading', { name: 'Reactive asks to open the next round.', exact: true })).toBeVisible();
   await expect(lab.getByTestId('failure-lab-phase')).toHaveText('CLOSED');
-  await guide.getByRole('button', { name: '7 · Destination accepted', exact: true }).click();
+  await guide.getByRole('button', { name: '7 · Trading resumes', exact: true }).click();
   await expect(lab.getByTestId('failure-lab-phase')).toHaveText('ACTIVE');
   await expect(lab.getByTestId('failure-lab-session')).toHaveText('2');
   for (const width of [1440, 820, 390, 320]) {

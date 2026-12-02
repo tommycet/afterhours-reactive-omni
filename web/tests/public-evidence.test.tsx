@@ -33,7 +33,7 @@ const SESSION_TWO: PublicSession = {
   id: '2',
   label: 'Session 2',
   status: 'COVERED',
-  title: 'Insolvency paused the loop.',
+  title: 'Unpaid debt paused trading.',
   copy: 'A valid unscheduled close left a deficit that was subsequently covered.',
   facts: [['Phase at close', 'PAUSED_INSOLVENT'], ['Long claim', '205e18'], ['Outstanding deficit', '5e18']],
   note: 'Early close, not a scheduled cutoff.',
@@ -58,7 +58,7 @@ const SESSION_ONE: PublicSession = {
   id: '1',
   label: 'Session 1',
   status: 'CLOSED UNPAIRED',
-  title: 'Closed unpaired.',
+  title: 'The round ended with no matched trade.',
   facts: [['Outcome', 'TIMEOUT_CLOSED_UNPAIRED'], ['Outstanding deficit', '0']],
   note: 'The scheduled cutoff had no submitted orders.',
   receipts: [
@@ -583,10 +583,10 @@ describe('optional public-evidence UI state', () => {
     const evidence = parsePublicEvidence(envelope(), SOURCE);
     render(<PublicEvidencePanel url={SOURCE} session={SESSION_TWO} loader={vi.fn().mockResolvedValue(evidence)} />);
     expect(await screen.findByTestId('public-evidence-ready')).toBeInTheDocument();
-    expect(screen.getByTestId('public-evidence-status')).toHaveTextContent('PARTIAL');
-    expect(screen.getByRole('link', { name: /Open evidence JSON/ })).toHaveAttribute('href', SOURCE);
+    expect(screen.getByTestId('public-evidence-status')).toHaveTextContent('Some saved records are missing');
+    expect(screen.getByRole('link', { name: /Open the data file/ })).toHaveAttribute('href', SOURCE);
 
-    const technicalSummary = screen.getByText('View receipts, accounting and raw readings', { exact: true });
+    const technicalSummary = screen.getByText('View transactions, balances and technical details', { exact: true });
     const technicalDisclosure = technicalSummary.closest('details');
     expect(technicalSummary.tagName).toBe('SUMMARY');
     expect(technicalDisclosure).toHaveClass('evidence-technical');
@@ -617,8 +617,8 @@ describe('optional public-evidence UI state', () => {
   it('keeps selected acknowledgement accounting and artifact-bound provider readings attached to receipts', async () => {
     const evidence = evidenceWithArtifactReadings();
     render(<PublicEvidencePanel url={SOURCE} session={SESSION_TWO} loader={vi.fn().mockResolvedValue(evidence)} />);
-    expect(await screen.findByTestId('public-evidence-status')).toHaveTextContent('COMPLETE');
-    expect(screen.getByText('PUBLIC_TESTNET', { exact: true })).toBeInTheDocument();
+    expect(await screen.findByTestId('public-evidence-status')).toHaveTextContent('Saved records checked');
+    expect(screen.getByText('Recorded test-network run', { exact: true })).toBeInTheDocument();
 
     const acknowledgement = screen.getByTestId('session-receipt-2-2');
     expect(acknowledgement).toHaveTextContent('Open destination ACK');

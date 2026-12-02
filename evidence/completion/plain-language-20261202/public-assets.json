@@ -1,0 +1,47 @@
+{
+  "verifiedAt": "2026-12-02T15:28:32.792087+00:00",
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 1915,
+      "sha256": "4a40e4390bd44037d50c1cb4e13c9992799ba59f762d4bd5edd8a3b6d396e6de",
+      "matchesLocal": true
+    },
+    {
+      "path": "traces/golden-traces.json",
+      "status": 200,
+      "bytes": 394180,
+      "sha256": "b38869b2e212450c7e193da3b8b4bcab38e706d1cf1ab7a5639fb62f18e59274",
+      "matchesLocal": true
+    },
+    {
+      "path": "evidence/public-testnet.json",
+      "status": 200,
+      "bytes": 21913,
+      "sha256": "06e6204663a29c4399f30b85cac6b44fc6002e517fe3423a30c88fa967cdd888",
+      "matchesLocal": true
+    },
+    {
+      "path": "demo/afterhours-demo-updated.mp4",
+      "status": 200,
+      "bytes": 1982289,
+      "sha256": "619d77a4838500a160a400ff21a2a2a2bfee6f8e517476900d804660eeb15067",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/index-DTV69Ca2.css",
+      "status": 200,
+      "bytes": 53878,
+      "sha256": "23433b78d23e6745d69adb0c12f8223b763797961ffa712e6d5e4ffd55951fb6",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/index-DVjLmGXw.js",
+      "status": 200,
+      "bytes": 455215,
+      "sha256": "686d60d891a8d3391033bcf6190094e118af8a9179bce3a1dafe414f8e3d8b97",
+      "matchesLocal": true
+    }
+  ]
+}

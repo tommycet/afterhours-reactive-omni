@@ -15,19 +15,19 @@ describe('recorded public replay', () => {
     render(<RecordedReplay loader={loader} />);
     await screen.findByTestId('recorded-replay-ready');
     const stage = () => within(screen.getByTestId('replay-stage'));
-    expect(stage().getByRole('heading', { name: 'The reference publishes a close.' })).toBeInTheDocument();
+    expect(stage().getByRole('heading', { name: 'Base announces the end of round 4.' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Previous step' })).toBeDisabled();
     await user.click(screen.getByRole('button', { name: 'Next step' }));
-    expect(stage().getByText(/A request is not delivery/)).toBeInTheDocument();
+    expect(stage().getByText(/Sending the instruction does not mean the round has closed/)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Next step' }));
-    expect(stage().getByRole('link', { name: /Close acknowledgement receipt/ })).toHaveAttribute('href', `https://sepolia.uniscan.xyz/tx/${artifact.loop.events.close.callback.txHash}`);
+    expect(stage().getByRole('link', { name: /Unichain close confirmation/ })).toHaveAttribute('href', `https://sepolia.uniscan.xyz/tx/${artifact.loop.events.close.callback.txHash}`);
     await user.click(screen.getByRole('button', { name: 'Next step' }));
     expect(stage().getByText(/exact close-4 record/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Next step' })).toBeDisabled();
-    expect(screen.getByText(/376s operator interval/)).toBeInTheDocument();
-    expect(screen.getByText(/not a live transaction/)).toBeInTheDocument();
+    expect(screen.getByText(/376 seconds of manual work/)).toBeInTheDocument();
+    expect(screen.getByText(/not making a live trade/)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Restart walkthrough' }));
-    expect(screen.getByRole('button', { name: /1.*Reference close/ })).toHaveAttribute('aria-pressed', 'true');
+    expect(screen.getByRole('button', { name: /1.*Announce the close/ })).toHaveAttribute('aria-pressed', 'true');
     expect(loader).toHaveBeenCalledTimes(1);
   });
 

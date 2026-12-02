@@ -1,0 +1,7 @@
+{
+  "headline": "Finish the old round.\nThen start the next.",
+  "beforeAcceptance": "Closed",
+  "afterAcceptance": "Active",
+  "overflow": false,
+  "pageErrors": []
+}

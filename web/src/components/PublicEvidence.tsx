@@ -46,14 +46,14 @@ export function EvidenceView({ evidence, session }: { evidence: PublicEvidence; 
     <div className="evidence-envelope" data-testid="public-evidence-ready">
       <div className="evidence-envelope__bar">
         <div className="evidence-badges">
-          <span className="status-badge"><i aria-hidden="true" />{evidence.provenance}</span>
-          <span className="schema-label" data-testid="public-evidence-status">{evidence.status} · SCHEMA V{evidence.schemaVersion}</span>
+          <span className="status-badge"><i aria-hidden="true" />Recorded test-network run</span>
+          <span className="schema-label" data-testid="public-evidence-status">{evidence.status === 'COMPLETE' ? 'Saved records checked' : 'Some saved records are missing'}</span>
         </div>
-        <a className="text-link" href={evidence.sourceUrl} target="_blank" rel="noreferrer noopener">Open evidence JSON <span aria-hidden="true">↗</span></a>
+        <a className="text-link" href={evidence.sourceUrl} target="_blank" rel="noreferrer noopener">Open the data file <span aria-hidden="true">↗</span></a>
       </div>
-      <p className="evidence-source-note">The browser checks the recorded artifact, not fresh RPC or publisher authenticity. Session-4/5 route receipts and accounting belong to that envelope. Order/pairing and other historical session entries are separately sourced operator-report records; they are not independently established by the six-receipt envelope. See the linked report and raw records.</p>
+      <p className="evidence-source-note">These are saved records, not live balance checks. The six transactions support the round-4/round-5 handoff and balances. The test report separately describes the orders and other rounds. Open the original records to check the details.</p>
       <details className="evidence-technical">
-        <summary>View receipts, accounting and raw readings</summary>
+        <summary>View transactions, balances and technical details</summary>
         <div className="evidence-technical__content">
           <div className="session-console">
             <div className="session-receipts">
@@ -69,7 +69,7 @@ export function EvidenceView({ evidence, session }: { evidence: PublicEvidence; 
               </div>
             </div>
             <aside className="session-accounting">
-              <div className="console-heading"><span>ACK / RESERVE / DEFICIT</span><strong>SESSION {session.id}</strong></div>
+              <div className="console-heading"><span>CONFIRMATIONS / FUNDS / DEBT</span><strong>SESSION {session.id}</strong></div>
               <dl>{session.facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
               <p>{session.note}</p>
             </aside>
@@ -119,7 +119,7 @@ export function PublicEvidencePanel({ url, session, loader = fetchPublicEvidence
 
   return (
     <div className="public-evidence" id="public-evidence" aria-busy={state.status === 'loading'}>
-      {state.status === 'loading' ? <p className="evidence-loading" role="status">Loading the public evidence envelope…</p> : null}
+      {state.status === 'loading' ? <p className="evidence-loading" role="status">Loading the saved transaction records…</p> : null}
       {state.status === 'error' ? (
         <div className="evidence-error" data-testid="public-evidence-error" role="alert">
           <strong>Public evidence is unavailable.</strong>
@@ -135,7 +135,7 @@ export function PublicEvidencePanel({ url, session, loader = fetchPublicEvidence
 export function RecordedPublicEvidencePanel({ session }: { session: PublicSession }) {
   const { state, retry } = useRecordedEvidence();
   return <div className="public-evidence" id="public-evidence" aria-busy={state.status === 'loading'}>
-    {state.status === 'loading' ? <p role="status">Validating the recorded route before showing session evidence…</p> : null}
+    {state.status === 'loading' ? <p role="status">Checking the saved records before showing round details…</p> : null}
     {state.status === 'error' ? <div className="evidence-error" data-testid="public-evidence-error" role="alert"><strong>Public evidence is unavailable.</strong><p>{state.message}</p><p>Session claims are withheld. No fixture or demo substitute is shown.</p><button type="button" className="btn btn--secondary" onClick={retry}>Retry session evidence</button></div> : null}
     {state.status === 'ready' ? <EvidenceView evidence={state.evidence} session={session} /> : null}
   </div>;

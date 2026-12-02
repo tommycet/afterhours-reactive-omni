@@ -47,24 +47,24 @@ describe('public AFTERHOURS overview', () => {
     const accepted = document.getElementById('paired-scheduled-proof')!;
     const failures = document.getElementById('failure-lab')!;
     expect(accepted.compareDocumentPosition(failures) & Node.DOCUMENT_POSITION_FOLLOWING).not.toBe(0);
-    expect(within(document.getElementById('top')!).getByRole('link', { name: 'Test the recovery gate' })).toHaveAttribute('href', '#failure-lab');
+    expect(within(document.getElementById('top')!).getByRole('link', { name: 'See how it recovers' })).toHaveAttribute('href', '#failure-lab');
   });
 
   it('explains the acknowledgement gate with clear fixture and read-only boundaries', () => {
     const { container } = render(<App />);
     const hero = within(container.querySelector('#top') as HTMLElement);
-    expect(hero.getByRole('heading', { level: 1, name: 'Settle the old round. Then open the next.' })).toBeInTheDocument();
+    expect(hero.getByRole('heading', { level: 1, name: 'Finish the old round. Then start the next.' })).toBeInTheDocument();
     expect(hero.getByRole('link', { name: 'Walk through the demo' })).toHaveAttribute('href', '#demo');
-    expect(hero.getByRole('link', { name: 'Inspect six receipts' })).toHaveAttribute('href', '#paired-scheduled-proof');
-    expect(hero.getByText(/Read-only evidence explorer/)).toHaveTextContent('Authorized reference fixture');
-    expect(hero.getByText(/No live price feed, wallet, or transaction submission/)).toBeInTheDocument();
+    expect(hero.getByRole('link', { name: 'See the transaction proof' })).toHaveAttribute('href', '#paired-scheduled-proof');
+    expect(hero.getByText(/Explore recorded results from a controlled test/)).toBeInTheDocument();
+    expect(hero.getByText(/No real trading or wallet needed/)).toBeInTheDocument();
     expect(within(screen.getByTestId('hero-close-4')).getByText('Base Sepolia')).toBeInTheDocument();
     expect(within(screen.getByTestId('hero-open-5')).getByText('Unichain Sepolia')).toBeInTheDocument();
     expect(hero.getByText('Reactive Lasna')).toBeInTheDocument();
-    expect(hero.getByText('Request callback')).toBeInTheDocument();
-    expect(hero.getByText('Settle & acknowledge')).toBeInTheDocument();
-    expect(hero.getByText(/A callback request is not a settlement receipt/)).toBeInTheDocument();
-    expect(hero.getByText(/Destination acknowledgement returns to Reactive/)).toBeInTheDocument();
+    expect(hero.getByText('Ask the book to close')).toBeInTheDocument();
+    expect(hero.getByText('Update balances & confirm')).toBeInTheDocument();
+    expect(hero.getByText(/Asking the book to close does not mean it has finished/)).toBeInTheDocument();
+    expect(hero.getByText(/Confirmation goes back to Reactive/)).toBeInTheDocument();
     expect(screen.queryByText(/Verified source/)).not.toBeInTheDocument();
     expect(screen.queryByText(/three-second relay/i)).not.toBeInTheDocument();
   });
@@ -138,8 +138,8 @@ describe('public AFTERHOURS overview', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    expect(sessionTabs().getByRole('tab', { name: /Session 4/ })).toHaveAttribute('aria-selected', 'true');
-    expect(await screen.findByText('Session 4 paired before cutoff.')).toBeInTheDocument();
+    expect(sessionTabs().getByRole('tab', { name: /Round 4/ })).toHaveAttribute('aria-selected', 'true');
+    expect(await screen.findByText('Two traders matched in round 4.')).toBeInTheDocument();
     const accepted = await screen.findByTestId('public-evidence-ready');
     await screen.findByTestId('ack-return-proof');
     const fetcher = vi.mocked(fetch);
@@ -158,9 +158,9 @@ describe('public AFTERHOURS overview', () => {
       `https://sepolia.uniscan.xyz/tx/${publicEvidence.loop.events.close.callback.txHash}`,
     );
 
-    await user.click(sessionTabs().getByRole('tab', { name: /Session 2/ }));
-    expect(sessionTabs().getByRole('tab', { name: /Session 2/ })).toHaveAttribute('aria-selected', 'true');
-    expect(screen.getByText('Insolvency paused the loop.')).toBeInTheDocument();
+    await user.click(sessionTabs().getByRole('tab', { name: /Round 2/ }));
+    expect(sessionTabs().getByRole('tab', { name: /Round 2/ })).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByText('Unpaid debt paused trading.')).toBeInTheDocument();
     const historicalDeficit = await screen.findByTestId('public-evidence-ready');
     expect(within(historicalDeficit).getByText('PAUSED_INSOLVENT')).toBeInTheDocument();
     expect(within(historicalDeficit).getByText('5e18')).toBeInTheDocument();
@@ -172,10 +172,10 @@ describe('public AFTERHOURS overview', () => {
     );
     expect(screen.queryByTestId('session-receipt-4-8')).not.toBeInTheDocument();
 
-    await user.click(sessionTabs().getByRole('tab', { name: /Session 1/ }));
-    expect(sessionTabs().getByRole('tab', { name: /Session 1/ })).toHaveAttribute('aria-selected', 'true');
+    await user.click(sessionTabs().getByRole('tab', { name: /Round 1/ }));
+    expect(sessionTabs().getByRole('tab', { name: /Round 1/ })).toHaveAttribute('aria-selected', 'true');
     expect(screen.getByRole('tabpanel')).toHaveAttribute('id', 'session-panel');
-    expect(screen.getByText('Closed unpaired.')).toBeInTheDocument();
+    expect(screen.getByText('The round ended with no matched trade.')).toBeInTheDocument();
     expect(await screen.findByText('TIMEOUT_CLOSED_UNPAIRED')).toBeInTheDocument();
     const scheduledClose = await screen.findByTestId('session-receipt-1-5');
     expect(scheduledClose).toHaveTextContent('Scheduled close origin');
@@ -198,7 +198,7 @@ describe('public AFTERHOURS overview', () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify(broken))));
     const { container } = render(<App />);
     const proof = within(container.querySelector('#paired-scheduled-proof') as HTMLElement);
-    expect(await proof.findByRole('alert')).toHaveTextContent('budget verdict are withheld');
+    expect(await proof.findByRole('alert')).toHaveTextContent('cannot show transaction results or balances');
     expect(proof.queryByTestId('recorded-proof-ready')).not.toBeInTheDocument();
     expect(proof.queryByText('PASS')).not.toBeInTheDocument();
     expect(proof.queryByTestId('paired-scheduled-stage-1')).not.toBeInTheDocument();
@@ -210,24 +210,24 @@ describe('public AFTERHOURS overview', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    const session2 = sessionTabs().getByRole('tab', { name: /Session 2/ });
+    const session2 = sessionTabs().getByRole('tab', { name: /Round 2/ });
     session2.focus();
     await user.keyboard('{ArrowRight}');
-    expectFocusedSelection(/Session 3/);
+    expectFocusedSelection(/Round 3/);
     await user.keyboard('{ArrowRight}');
-    expectFocusedSelection(/Session 4/);
+    expectFocusedSelection(/Round 4/);
     await user.keyboard('{ArrowRight}');
-    expectFocusedSelection(/Session 5/);
+    expectFocusedSelection(/Round 5/);
     await user.keyboard('{ArrowRight}');
-    expectFocusedSelection(/Session 1/);
+    expectFocusedSelection(/Round 1/);
     await user.keyboard('{ArrowLeft}');
-    expectFocusedSelection(/Session 5/);
+    expectFocusedSelection(/Round 5/);
     await user.keyboard('{Home}');
-    expectFocusedSelection(/Session 1/);
+    expectFocusedSelection(/Round 1/);
     await user.keyboard('{End}');
-    expectFocusedSelection(/Session 5/);
+    expectFocusedSelection(/Round 5/);
     await user.keyboard('{ArrowLeft}');
-    expectFocusedSelection(/Session 4/);
+    expectFocusedSelection(/Round 4/);
   });
 
   it('exposes the skip target, documentation CTA, two-state lifecycle and gas meter semantics', () => {
