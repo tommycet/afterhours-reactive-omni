@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/tommycet/afterhours-reactive-omni",
+  "commit": "e8a96785fcd03ef71ffab0d4ee0e29cd5621bcf6",
+  "verifiedAt": "2026-12-02T12:11:45.495521+00:00",
+  "archiveSha256": "6578e8bfcc4df884d4b02bdd583a6f052745ed424f4cc1efd2cfd7d0b6aa6fcf",
+  "manifestFiles": 424,
+  "allManifestHashesMatch": true,
+  "workflow": "Manual example at docs/ci/local-verification.yml.example; no hosted CI assertion."
+}

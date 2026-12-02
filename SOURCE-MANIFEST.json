@@ -424,7 +424,9 @@
     "web/tests/setup.ts": "42133738b05f8fcfcd454243ac6c6d563bea9ed339a68072bdfa56164764977e",
     "web/tests/trace-manifest-integrity.test.ts": "b4e2abee9f1691aef4e89d549ed5f729de83ff702b501b4e00322c5dfe892e80",
     "web/tests/trace-server.test.ts": "57dc04d8ccaca6b7f86d40172a0cd7eb78b8ebadbeadef7a182fcd44daa9c326",
-    "web/vite-env.d.ts": "4559428571e9c67b224c0462cfbeb6e410868d3b6887e52a880b545d6e85dd83"
+    "web/vite-env.d.ts": "4559428571e9c67b224c0462cfbeb6e410868d3b6887e52a880b545d6e85dd83",
+    "evidence/completion/hosted-browser.json": "f0646ce7c5af7178b0cd2c85578ce87bdf21a55c1d786229d39e038a97ae7e51",
+    "evidence/completion/public-source-verification.json": "fa9b9c1982b1f5cf8aef55a3dff5307795f989ffef93c8936f99be198a00c20f"
   },
   "dependencies": "make deps; bun install --frozen-lockfile",
   "scope": "Current source and retained evidence; historical public receipts are not readiness deployment proof."
