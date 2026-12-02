@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "phase": "1",
+  "session": "5",
+  "round": "9",
+  "longClaim": "50000000000000000000",
+  "shortClaim": "50000000000000000000",
+  "feeClaim": "0",
+  "accountedEscrow": "100000000000000000000",
+  "outstandingDeficit": "0",
+  "bookCollateral": "100000000000000000000",
+  "minSessionMargin": "50000000000000000000",
+  "assertAccounting": "passed"
+}

@@ -1,0 +1,6 @@
+{
+  "compile_force_framework": "foundry",
+  "filter_paths": "(^|/)(vendor|lib|out|cache|test|script|harness|fixtures)(/|$)",
+  "detectors_to_exclude": "naming-convention,solc-version",
+  "fail_on": "high"
+}

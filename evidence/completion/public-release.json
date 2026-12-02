@@ -1,0 +1,61 @@
+{
+  "verifiedAt": "2026-12-02T12:07:13.463893+00:00",
+  "baseUrl": "https://afterhours-omni.surge.sh/",
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 1897,
+      "sha256": "ef8b851f375bdc9805c5de1441d85de0382f0c5898619533302efd2487010d92",
+      "matchesLocal": true
+    },
+    {
+      "path": "traces/golden-traces.json",
+      "status": 200,
+      "bytes": 394180,
+      "sha256": "b38869b2e212450c7e193da3b8b4bcab38e706d1cf1ab7a5639fb62f18e59274",
+      "matchesLocal": true
+    },
+    {
+      "path": "traces/source.json",
+      "status": 200,
+      "bytes": 145,
+      "sha256": "6c09e7420731ebdead23b4ffeaf08630caae75dfe51731e45e858f93e97d84c5",
+      "matchesLocal": true
+    },
+    {
+      "path": "docs/recovery-mechanism.md",
+      "status": 200,
+      "bytes": 5498,
+      "sha256": "98d29bd0b4d0470a10ddb824b8cef7f9886733a56d2d65453aca7982c362fde7",
+      "matchesLocal": true
+    },
+    {
+      "path": "demo/afterhours-demo-updated.mp4",
+      "status": 200,
+      "bytes": 1998822,
+      "sha256": "189ed847e8a3ebd33e871fc162a93bec08b1376c37f9e2689369ad08fba3b0d0",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/index-DTV69Ca2.css",
+      "status": 200,
+      "bytes": 53878,
+      "sha256": "23433b78d23e6745d69adb0c12f8223b763797961ffa712e6d5e4ffd55951fb6",
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/index-n_QqKcRd.js",
+      "status": 200,
+      "bytes": 450603,
+      "sha256": "b5200fd678a41344ed2029032e0d16d477a28d1e7815f3b6b575dcd051e5e88f",
+      "matchesLocal": true
+    },
+    {
+      "path": "demo/afterhours-demo-updated.mp4",
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/1998822",
+      "bytes": 1024
+    }
+  ]
+}

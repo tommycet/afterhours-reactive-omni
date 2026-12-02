@@ -1,0 +1,17 @@
+{
+  "slot": "0x86c8b52032953dc53ed6c804ee38e7305e900daca9cbdc47d9352aca01e641a2",
+  "paired": "true",
+  "cutoff": "1795598548",
+  "long": {
+    "tx": "0x585f8b8d9353822c9c448273499119681e4beb5d46fccd7452a629d10fd79093",
+    "status": "0x1",
+    "blockNumber": "0x418f8f4",
+    "timestamp": "1795597888"
+  },
+  "short": {
+    "tx": "0x04c55e4753024ec0115b0b77ba5da6c2d9cfd510d6d17db94dd4e517ec1a362c",
+    "status": "0x1",
+    "blockNumber": "0x418f8f6",
+    "timestamp": "1795597890"
+  }
+}

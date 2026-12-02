@@ -1,0 +1,10 @@
+{
+  "sessionId": "4",
+  "expectedRound": "8",
+  "price": "205000000000000000000",
+  "closeTime": "1795598548",
+  "cutoff": "1795598548",
+  "reason": "1",
+  "lasnaFrom": "9206803",
+  "unichainFrom": "68746126"
+}

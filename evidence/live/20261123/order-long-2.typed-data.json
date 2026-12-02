@@ -1,0 +1,43 @@
+{
+  "types": {
+    "EIP712Domain": [
+      {"name": "name", "type": "string"},
+      {"name": "version", "type": "string"},
+      {"name": "chainId", "type": "uint256"},
+      {"name": "verifyingContract", "type": "address"}
+    ],
+    "Order": [
+      {"name": "chainId", "type": "uint256"},
+      {"name": "book", "type": "address"},
+      {"name": "party", "type": "address"},
+      {"name": "instrumentKey", "type": "bytes32"},
+      {"name": "sessionId", "type": "uint64"},
+      {"name": "roundId", "type": "uint64"},
+      {"name": "size", "type": "int256"},
+      {"name": "side", "type": "uint8"},
+      {"name": "limitPrice", "type": "int256"},
+      {"name": "nonce", "type": "uint256"},
+      {"name": "expiry", "type": "uint256"}
+    ]
+  },
+  "primaryType": "Order",
+  "domain": {
+    "name": "AFTERHOURS_BOOK",
+    "version": "1",
+    "chainId": "1301",
+    "verifyingContract": "0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5"
+  },
+  "message": {
+    "chainId": "1301",
+    "book": "0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5",
+    "party": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+    "instrumentKey": "0x4c967d00540ca5cefe565ca0e5f78ba6307e04651ae8009fc0ebdce3a13d9170",
+    "sessionId": "2",
+    "roundId": "3",
+    "size": "1000000000000000000",
+    "side": "0",
+    "limitPrice": "100000000000000000000",
+    "nonce": "1",
+    "expiry": "1795462972"
+  }
+}

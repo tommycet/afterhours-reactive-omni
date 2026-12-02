@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "sourceVideo": "web/public/demo/afterhours-demo.mp4",
+  "sourceVideoSha256": "23139d33308b3e49bba70764e68e2fa55d6c7bee2b8ca54bf83b1e2689f8bd7e",
+  "recordingManifest": "evidence/demo/recording-manifest.json",
+  "extraction": "First decoded frame at each recording-manifest slide offset; PNG output.",
+  "slideCount": 19,
+  "totalDurationSeconds": 160,
+  "screenshots": [
+    {
+      "path": "evidence/demo/screenshots/01-intro.png",
+      "videoOffsetSeconds": 0,
+      "durationSeconds": 8,
+      "width": 1280,
+      "height": 720,
+      "bytes": 211379,
+      "sha256": "c403f51737e585181790affa2df21cf9ec7e8a1fd6736992dc1a88abb836d27c"
+    },
+    {
+      "path": "evidence/demo/screenshots/02-hero.png",
+      "videoOffsetSeconds": 8,
+      "durationSeconds": 10,
+      "width": 1280,
+      "height": 720,
+      "bytes": 243226,
+      "sha256": "b03fee71ce1521cde2a451f7a051970ea15c2d1046a691d76e64384d053494c8"
+    },
+    {
+      "path": "evidence/demo/screenshots/03-six.png",
+      "videoOffsetSeconds": 18,
+      "durationSeconds": 6,
+      "width": 1280,
+      "height": 720,
+      "bytes": 172149,
+      "sha256": "21385120f47a1e5a340b89811dfa24b32715dba5dffd5a709fb2efbfe9e4ade2"
+    },
+    {
+      "path": "evidence/demo/screenshots/04-close-receipts.png",
+      "videoOffsetSeconds": 24,
+      "durationSeconds": 10,
+      "width": 1280,
+      "height": 720,
+      "bytes": 209900,
+      "sha256": "07b36fcb80540673d2bb6052a3cc5e6c694f8c23bce7783179e6449a22db19c1"
+    },
+    {
+      "path": "evidence/demo/screenshots/05-open-receipts.png",
+      "videoOffsetSeconds": 34,
+      "durationSeconds": 10,
+      "width": 1280,
+      "height": 720,
+      "bytes": 213440,
+      "sha256": "195151fc958f546db7335a7818711751683f2f8ac3030d3eb889a9cc9738a78d"
+    },
+    {
+      "path": "evidence/demo/screenshots/06-lineage.png",
+      "videoOffsetSeconds": 44,
+      "durationSeconds": 8,
+      "width": 1280,
+      "height": 720,
+      "bytes": 173418,
+      "sha256": "c17ebf7b6405f8d2778aa4dc5e2ee60c3176237f11f40c774735506839939694"
+    },
+    {
+      "path": "evidence/demo/screenshots/07-open5-evidence.png",
+      "videoOffsetSeconds": 52,
+      "durationSeconds": 11,
+      "width": 1280,
+      "height": 720,
+      "bytes": 133336,
+      "sha256": "85ce31b912a8ea84a9546fd0aadb86eced518d0d1a5b5fd98225fee846e01641"
+    },
+    {
+      "path": "evidence/demo/screenshots/08-accounting.png",
+      "videoOffsetSeconds": 63,
+      "durationSeconds": 7,
+      "width": 1280,
+      "height": 720,
+      "bytes": 141997,
+      "sha256": "fdf606092dae844696dae011f1932a94d4fc58b7513bbb734307c9dd7f08a386"
+    },
+    {
+      "path": "evidence/demo/screenshots/09-measurement.png",
+      "videoOffsetSeconds": 70,
+      "durationSeconds": 11,
+      "width": 1280,
+      "height": 720,
+      "bytes": 179835,
+      "sha256": "c1c4c44a02e2afe10c669d93ef678bd93ccee29d01723dcccfa660cc30812c31"
+    },
+    {
+      "path": "evidence/demo/screenshots/10-paired-orders.png",
+      "videoOffsetSeconds": 81,
+      "durationSeconds": 8,
+      "width": 1280,
+      "height": 720,
+      "bytes": 176380,
+      "sha256": "89ab1b8a4b8bee9f9cef720273ea2c8c6ff3ca74d3c4f4e6b7c75ab3038bbcd4"
+    },
+    {
+      "path": "evidence/demo/screenshots/11-close4-evidence.png",
+      "videoOffsetSeconds": 89,
+      "durationSeconds": 9,
+      "width": 1280,
+      "height": 720,
+      "bytes": 180694,
+      "sha256": "e8c3dc3337a9c055d9efbb567f466cea3a6f9115445e349e2f26d4be3cb1fa19"
+    },
+    {
+      "path": "evidence/demo/screenshots/12-order-lab.png",
+      "videoOffsetSeconds": 98,
+      "durationSeconds": 7,
+      "width": 1280,
+      "height": 720,
+      "bytes": 139574,
+      "sha256": "bd27cd771ac9f20c868bc808598a0b6257c65c2431619ea2aeb8e20ec4b82a4f"
+    },
+    {
+      "path": "evidence/demo/screenshots/13-payload.png",
+      "videoOffsetSeconds": 105,
+      "durationSeconds": 3,
+      "width": 1280,
+      "height": 720,
+      "bytes": 144569,
+      "sha256": "2ecc06a87807faa19c0d29abba85d11069dbc424263b053bbf4bdab1046fb9e7"
+    },
+    {
+      "path": "evidence/demo/screenshots/14-refusal.png",
+      "videoOffsetSeconds": 108,
+      "durationSeconds": 6,
+      "width": 1280,
+      "height": 720,
+      "bytes": 170093,
+      "sha256": "bdc309981279dfe6ffd2b68b6b4075f5dc6c9acd215a4d7613de36cac94efc55"
+    },
+    {
+      "path": "evidence/demo/screenshots/15-historical-deficit.png",
+      "videoOffsetSeconds": 114,
+      "durationSeconds": 11,
+      "width": 1280,
+      "height": 720,
+      "bytes": 187581,
+      "sha256": "39c0125b1146d7a2937ae661c4811c8aac29a0c7ac7b12ccfa38fb68d95b7a15"
+    },
+    {
+      "path": "evidence/demo/screenshots/16-historical-loop.png",
+      "videoOffsetSeconds": 125,
+      "durationSeconds": 9,
+      "width": 1280,
+      "height": 720,
+      "bytes": 141379,
+      "sha256": "0175925f732d5fb9fc7b8b48b99e59ef4af739573bc32789e25e064e1f04beb1"
+    },
+    {
+      "path": "evidence/demo/screenshots/17-scope.png",
+      "videoOffsetSeconds": 134,
+      "durationSeconds": 9,
+      "width": 1280,
+      "height": 720,
+      "bytes": 172227,
+      "sha256": "6350ec30c1aebf705c7e07f2076a52dcb56e554f7a5489ecc6f5725520226862"
+    },
+    {
+      "path": "evidence/demo/screenshots/18-limits.png",
+      "videoOffsetSeconds": 143,
+      "durationSeconds": 9,
+      "width": 1280,
+      "height": 720,
+      "bytes": 210026,
+      "sha256": "8c5a4339213cea12c4a470389de5125cd295139c86e88aaf7a78e39e93ec209e"
+    },
+    {
+      "path": "evidence/demo/screenshots/19-close.png",
+      "videoOffsetSeconds": 152,
+      "durationSeconds": 8,
+      "width": 1280,
+      "height": 720,
+      "bytes": 181625,
+      "sha256": "f7a771de7d23779d1112038245de2f56386626a29f2add16c626032f8f48a4ab"
+    }
+  ],
+  "contactSheet": {
+    "path": "evidence/demo/contact-sheet.png",
+    "width": 1648,
+    "height": 760,
+    "bytes": 436599,
+    "sha256": "3227c7931128f7f8471e73160dbc87064760949d69fe30ab0305e7e3084c5543"
+  }
+}

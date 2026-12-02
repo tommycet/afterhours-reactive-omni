@@ -1,0 +1,18 @@
+{
+  "phase": "open-4",
+  "sessionId": "4",
+  "roundId": "7",
+  "recordDigest": "0x3f15b969b719b652663af7b976c476e917755f08097e55b18926f33351f7fbe6",
+  "payloadDigest": "0x78bc6dc1ff61b39c2df5bcb2b2bd9c7c0f9395cc4fb5a9310bcca0e5c8096be2",
+  "transitionKey": "0x04a7dc399519d67b383c53d0e7b31aa9c09152a9efb4a6b9913b6b133d34b550",
+  "originTx": "0xc0dc8aa1aaa11b0e9e559d54b5e726409f39760ca9b44934858488e4a0ccb4d2",
+  "reactiveRequestTx": "0xd85a7e97a5e5a383189d069558f59befd652711567870709e71bdb41cad7dd85",
+  "destinationAcknowledgementTx": "0x1d4f89a5d16cff9d78d244ee411f8445db0f7f7fa984efef129a3561dca0f3d2",
+  "artifacts": [
+    "evidence/live/20261125/paired-cutoff/base-open-4.json",
+    "evidence/live/20261125/paired-cutoff/lasna-open-4-request.json",
+    "evidence/live/20261125/paired-cutoff/lasna-open-4-request-receipt.json",
+    "evidence/live/20261125/paired-cutoff/unichain-open-4-ack.json",
+    "evidence/live/20261125/paired-cutoff/unichain-open-4-ack-receipt.json"
+  ]
+}

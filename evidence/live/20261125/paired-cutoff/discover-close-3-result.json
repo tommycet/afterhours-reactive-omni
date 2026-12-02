@@ -1,0 +1,18 @@
+{
+  "phase": "close-3",
+  "sessionId": "3",
+  "roundId": "6",
+  "recordDigest": "0x45590afbe359fefa2b51730d9a6d30db9736978cc87237254019f2a0a3101901",
+  "payloadDigest": "0x0911572f8a7d649e4a8cd3b68a6780ff23f99ca10acce2e926e7caf176e04325",
+  "transitionKey": "0x591a47796ab7fc48af591c5fc912ec2c31767be89957b8bdbbd4ccd16f84d09d",
+  "originTx": "0x171976ce3d8b19f0ab22174572ae3da6a31997893cba59d3009bc031c796fbfa",
+  "reactiveRequestTx": "0xcf6d045b90f882724e8a413d01c42aeb6efa674c0b062acc56ed0b57daea3f8e",
+  "destinationAcknowledgementTx": "0x315faaf2e947d9272ee2c49640809234f63c98f1808d6a5adbd8115a431a9bff",
+  "artifacts": [
+    "evidence/live/20261125/paired-cutoff/base-close-3.json",
+    "evidence/live/20261125/paired-cutoff/lasna-close-3-request.json",
+    "evidence/live/20261125/paired-cutoff/lasna-close-3-request-receipt.json",
+    "evidence/live/20261125/paired-cutoff/unichain-close-3-ack.json",
+    "evidence/live/20261125/paired-cutoff/unichain-close-3-ack-receipt.json"
+  ]
+}

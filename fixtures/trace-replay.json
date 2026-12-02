@@ -1,0 +1,1208 @@
+[
+  {
+    "schemaVersion": 1,
+    "scenario": {
+      "id": "replay",
+      "title": "Same-book replay is idempotent; cross-book replay cannot settle twice",
+      "narrative": "After session two opens, replaying session one's exact close produces a replayed acknowledgement and cannot roll back the new session. Reordering original evidence changes no acknowledgement counts. A separately deployed book rejects the original book-bound envelope, and its EIP712 order digest differs.",
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    "canonical": {
+      "testPath": "test/integration/Interleavings.t.sol",
+      "testFunction": "testReplay",
+      "seed": "0xa17e"
+    },
+    "initial": {
+      "phase": "UNOPENED",
+      "currentSession": "0",
+      "currentRound": "0",
+      "orderCutoff": "0",
+      "entryBasis": "0",
+      "longClaim": "100000000000000000000",
+      "shortClaim": "100000000000000000000",
+      "feeClaim": "0",
+      "accountedEscrow": "200000000000000000000",
+      "outstandingDeficit": "0",
+      "tokenBalance": "200000000000000000000",
+      "nextLongMarginReady": true,
+      "nextShortMarginReady": true
+    },
+    "final": {
+      "phase": "ACTIVE",
+      "currentSession": "2",
+      "currentRound": "3",
+      "orderCutoff": "1700007300",
+      "entryBasis": "100000000000000000000",
+      "longClaim": "100000000000000000000",
+      "shortClaim": "100000000000000000000",
+      "feeClaim": "0",
+      "accountedEscrow": "200000000000000000000",
+      "outstandingDeficit": "0",
+      "tokenBalance": "200000000000000000000",
+      "nextLongMarginReady": true,
+      "nextShortMarginReady": true
+    },
+    "steps": [
+      {
+        "id": "1",
+        "label": "commit authorized session 1 open record",
+        "action": "ReferenceSession.submitOpen(uint64,int256,uint256,uint256) [0x0daea4dc]",
+        "status": "observed",
+        "chain": "base-sepolia",
+        "transitionKey": null,
+        "payloadDigest": null,
+        "callbackRequestOrdinal": null,
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "UNOPENED",
+          "currentSession": "0",
+          "currentRound": "0",
+          "orderCutoff": "0",
+          "entryBasis": "0",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "UNOPENED",
+          "currentSession": "0",
+          "currentRound": "0",
+          "orderCutoff": "0",
+          "entryBasis": "0",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "2",
+        "label": "feed session 1 open evidence; request open callback",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "requested",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xf8e4e89ba9a11141a280dd0d0227dfe73e46f2feb46141f0c529542f0580f193",
+        "payloadDigest": "0x3ad8ae96c336c86280aa7e4d758a4f272d052a202ebc1d20a4a3007bfaf2fcfa",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "UNOPENED",
+          "currentSession": "0",
+          "currentRound": "0",
+          "orderCutoff": "0",
+          "entryBasis": "0",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "UNOPENED",
+          "currentSession": "0",
+          "currentRound": "0",
+          "orderCutoff": "0",
+          "entryBasis": "0",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "3",
+        "label": "deliver open callback to destination",
+        "action": "SessionBook.onOpen(address,bytes) [0x60b416d2]",
+        "status": "acknowledged",
+        "chain": "unichain-sepolia",
+        "transitionKey": "0xf8e4e89ba9a11141a280dd0d0227dfe73e46f2feb46141f0c529542f0580f193",
+        "payloadDigest": "0x3ad8ae96c336c86280aa7e4d758a4f272d052a202ebc1d20a4a3007bfaf2fcfa",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "UNOPENED",
+          "currentSession": "0",
+          "currentRound": "0",
+          "orderCutoff": "0",
+          "entryBasis": "0",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "4",
+        "label": "journal open acknowledgement with provenance",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "reconciled",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xf8e4e89ba9a11141a280dd0d0227dfe73e46f2feb46141f0c529542f0580f193",
+        "payloadDigest": "0x3ad8ae96c336c86280aa7e4d758a4f272d052a202ebc1d20a4a3007bfaf2fcfa",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "5",
+        "label": "submit long side order for current pair round",
+        "action": "SessionBook.submitOrder((uint256,address,address,bytes32,uint64,uint64,int256,uint8,int256,uint256,uint256),bytes) [0x849da266]",
+        "status": "reconciled",
+        "chain": "unichain-sepolia",
+        "transitionKey": null,
+        "payloadDigest": null,
+        "callbackRequestOrdinal": null,
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "6",
+        "label": "submit opposite short order; complete matched pair",
+        "action": "SessionBook.submitOrder((uint256,address,address,bytes32,uint64,uint64,int256,uint8,int256,uint256,uint256),bytes) [0x849da266]",
+        "status": "reconciled",
+        "chain": "unichain-sepolia",
+        "transitionKey": null,
+        "payloadDigest": null,
+        "callbackRequestOrdinal": null,
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "7",
+        "label": "commit authorized scheduled close record at order cutoff",
+        "action": "ReferenceSession.submitClose(uint64,int256,uint256,uint256,uint8) [0xec5cc426]",
+        "status": "observed",
+        "chain": "base-sepolia",
+        "transitionKey": null,
+        "payloadDigest": null,
+        "callbackRequestOrdinal": null,
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "8",
+        "label": "feed close evidence to coordinator; request close callback",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "requested",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xf567d05b18b477ec550b0c471dcb5a4242a6af15567e5a18c51ddf7a6fe1418d",
+        "payloadDigest": "0xf7e1c8acace7b920380e432762ad8471db0e4a3011d2799f870f7d32f48f8bda",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "9",
+        "label": "deliver close callback; atomically settle pair",
+        "action": "SessionBook.onClose(address,bytes) [0x415c57b8]",
+        "status": "acknowledged",
+        "chain": "unichain-sepolia",
+        "transitionKey": "0xf567d05b18b477ec550b0c471dcb5a4242a6af15567e5a18c51ddf7a6fe1418d",
+        "payloadDigest": "0xf7e1c8acace7b920380e432762ad8471db0e4a3011d2799f870f7d32f48f8bda",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "1",
+          "currentRound": "1",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "10",
+        "label": "journal destination close acknowledgement",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "reconciled",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xf567d05b18b477ec550b0c471dcb5a4242a6af15567e5a18c51ddf7a6fe1418d",
+        "payloadDigest": "0xf7e1c8acace7b920380e432762ad8471db0e4a3011d2799f870f7d32f48f8bda",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "11",
+        "label": "commit authorized session 2 open record before its acknowledgement turn",
+        "action": "ReferenceSession.submitOpen(uint64,int256,uint256,uint256) [0x0daea4dc]",
+        "status": "observed",
+        "chain": "base-sepolia",
+        "transitionKey": null,
+        "payloadDigest": null,
+        "callbackRequestOrdinal": null,
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "12",
+        "label": "feed second open evidence and request stored callback",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "requested",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xdd3a1a2347336a3a14b13a2da0a874c2ba059508c2684d262d9ec9ff0e0fdaee",
+        "payloadDigest": "0x087d754221d2743dd8b81b92bb12aef9836e2acddf36bcf5b1c7c3e5f8b2f3fb",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "13",
+        "label": "advance to session two before replaying the old close",
+        "action": "SessionBook.onOpen(address,bytes) [0x60b416d2]",
+        "status": "acknowledged",
+        "chain": "unichain-sepolia",
+        "transitionKey": "0xdd3a1a2347336a3a14b13a2da0a874c2ba059508c2684d262d9ec9ff0e0fdaee",
+        "payloadDigest": "0x087d754221d2743dd8b81b92bb12aef9836e2acddf36bcf5b1c7c3e5f8b2f3fb",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "CLOSED",
+          "currentSession": "1",
+          "currentRound": "2",
+          "orderCutoff": "1700003600",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "14",
+        "label": "journal second open acknowledgement",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "reconciled",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xdd3a1a2347336a3a14b13a2da0a874c2ba059508c2684d262d9ec9ff0e0fdaee",
+        "payloadDigest": "0x087d754221d2743dd8b81b92bb12aef9836e2acddf36bcf5b1c7c3e5f8b2f3fb",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "15",
+        "label": "same-book close callback replay does not settle again",
+        "action": "SessionBook.onClose(address,bytes) [0x415c57b8]",
+        "status": "reconciled",
+        "chain": "unichain-sepolia",
+        "transitionKey": "0xf567d05b18b477ec550b0c471dcb5a4242a6af15567e5a18c51ddf7a6fe1418d",
+        "payloadDigest": "0xf7e1c8acace7b920380e432762ad8471db0e4a3011d2799f870f7d32f48f8bda",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "16",
+        "label": "replayed acknowledgement remains idempotent in coordinator",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "reconciled",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xf567d05b18b477ec550b0c471dcb5a4242a6af15567e5a18c51ddf7a6fe1418d",
+        "payloadDigest": "0xf7e1c8acace7b920380e432762ad8471db0e4a3011d2799f870f7d32f48f8bda",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "17",
+        "label": "close evidence delivered after acknowledgement is reordered replay",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "reconciled",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xf567d05b18b477ec550b0c471dcb5a4242a6af15567e5a18c51ddf7a6fe1418d",
+        "payloadDigest": "0xf7e1c8acace7b920380e432762ad8471db0e4a3011d2799f870f7d32f48f8bda",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "18",
+        "label": "initial open evidence replay does not regress the ordering journal",
+        "action": "SessionContinuityReactive.react((uint256,address,uint256,uint256,uint256,uint256,bytes,uint256,uint256,uint256,uint256,uint256)) [0x0d152c2c]",
+        "status": "reconciled",
+        "chain": "reactive-lasna",
+        "transitionKey": "0xf8e4e89ba9a11141a280dd0d0227dfe73e46f2feb46141f0c529542f0580f193",
+        "payloadDigest": "0x3ad8ae96c336c86280aa7e4d758a4f272d052a202ebc1d20a4a3007bfaf2fcfa",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      },
+      {
+        "id": "19",
+        "label": "cross-book replay fails book-bound digest validation",
+        "action": "SessionBook.onClose(address,bytes) [0x415c57b8]",
+        "status": "unresolved",
+        "chain": "unichain-sepolia",
+        "transitionKey": "0xf567d05b18b477ec550b0c471dcb5a4242a6af15567e5a18c51ddf7a6fe1418d",
+        "payloadDigest": "0xf7e1c8acace7b920380e432762ad8471db0e4a3011d2799f870f7d32f48f8bda",
+        "callbackRequestOrdinal": "1",
+        "logRecord": null,
+        "confidence": null,
+        "before": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        },
+        "after": {
+          "phase": "ACTIVE",
+          "currentSession": "2",
+          "currentRound": "3",
+          "orderCutoff": "1700007300",
+          "entryBasis": "100000000000000000000",
+          "longClaim": "100000000000000000000",
+          "shortClaim": "100000000000000000000",
+          "feeClaim": "0",
+          "accountedEscrow": "200000000000000000000",
+          "outstandingDeficit": "0",
+          "tokenBalance": "200000000000000000000",
+          "nextLongMarginReady": true,
+          "nextShortMarginReady": true
+        }
+      }
+    ],
+    "assertions": [
+      {
+        "expression": "session1.opened.active",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "session1.opened.sessionId",
+        "expected": "1",
+        "observed": "1",
+        "passed": true
+      },
+      {
+        "expression": "session1.opened.roundId",
+        "expected": "1",
+        "observed": "1",
+        "passed": true
+      },
+      {
+        "expression": "session1.opened.entryBasis",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "session1.opened.acknowledgedOpenCount",
+        "expected": "1",
+        "observed": "1",
+        "passed": true
+      },
+      {
+        "expression": "session1.opened.sumClaims",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "session1.opened.tokenBacking",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "session1.pair.complete",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "session1.pair.sumClaims",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "session1.pair.tokenBacking",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.reference.longClaim",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.reference.shortClaim",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.reference.feeClaim",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.reference.deficit",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.mathVsReference.longClaim",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.mathVsReference.shortClaim",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.mathVsReference.feeClaim",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.mathVsReference.deficit",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.settled.sumClaims",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.settled.tokenBacking",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.closeAckFeed.acknowledgedCloseCount",
+        "expected": "1",
+        "observed": "1",
+        "passed": true
+      },
+      {
+        "expression": "replay.secondOpen.ack.journalAcknowledged",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.secondOpen.ack.sumClaims",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.secondOpen.ack.tokenBacking",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.reopened.long",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.reopened.short",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.sessionId",
+        "expected": "1",
+        "observed": "1",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.roundId",
+        "expected": "2",
+        "observed": "2",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.longClaim",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.shortClaim",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.feeClaim",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.accountedEscrow",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.outstandingDeficit",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeatAck.replayed",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeat.session",
+        "expected": "2",
+        "observed": "2",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeat.round",
+        "expected": "3",
+        "observed": "3",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeat.long",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.repeat.short",
+        "expected": "100000000000000000000",
+        "observed": "100000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.replayed.sumClaims",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.replayed.tokenBacking",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.closeAckCount",
+        "expected": "1",
+        "observed": "1",
+        "passed": true
+      },
+      {
+        "expression": "replay.openAckCount",
+        "expected": "2",
+        "observed": "2",
+        "passed": true
+      },
+      {
+        "expression": "replay.reordered.callbackCount",
+        "expected": "3",
+        "observed": "3",
+        "passed": true
+      },
+      {
+        "expression": "replay.crossBookDigest.selector.reverted",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.crossBookDigest.selector.selector",
+        "expected": "1048112019",
+        "observed": "1048112019",
+        "passed": true
+      },
+      {
+        "expression": "replay.mirror.currentSession",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.mirror.currentRound",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.mirror.escrow",
+        "expected": "0",
+        "observed": "0",
+        "passed": true
+      },
+      {
+        "expression": "replay.mirror.unopened",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.order.domainDiffersAcrossBooks",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.invalidEmitter.selector.reverted",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.invalidEmitter.selector.selector",
+        "expected": "2169780043",
+        "observed": "2169780043",
+        "passed": true
+      },
+      {
+        "expression": "replay.invalidOpcode.selector.reverted",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.invalidOpcode.selector.selector",
+        "expected": "2169780043",
+        "observed": "2169780043",
+        "passed": true
+      },
+      {
+        "expression": "replay.unknownChain.selector.reverted",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.unknownChain.selector.selector",
+        "expected": "2169780043",
+        "observed": "2169780043",
+        "passed": true
+      },
+      {
+        "expression": "replay.invalidSystemSender.selector.reverted",
+        "expected": "true",
+        "observed": "true",
+        "passed": true
+      },
+      {
+        "expression": "replay.invalidSystemSender.selector.selector",
+        "expected": "3311262871",
+        "observed": "3311262871",
+        "passed": true
+      },
+      {
+        "expression": "replay.final.sumClaims",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      },
+      {
+        "expression": "replay.final.tokenBacking",
+        "expected": "200000000000000000000",
+        "observed": "200000000000000000000",
+        "passed": true
+      }
+    ]
+  }
+]

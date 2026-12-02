@@ -1,0 +1,18 @@
+{
+  "phase": "open-5",
+  "sessionId": "5",
+  "roundId": "9",
+  "recordDigest": "0x26a78632a76dc12416880a12c282c14ec4c226e88ed6dfa3cb6f8db1ed17b60b",
+  "payloadDigest": "0x192ec4142f2eb8f4d09f390135c6038ef7a1cdd5868eeb90df2958318bbff91e",
+  "transitionKey": "0x0a84c19ee0c9364d190c5a11b0ccb5575d43597697c01f04a26c800788f2e1b1",
+  "originTx": "0x70c01d80ca1725ec7127ee31623248af45c8972a47e6186773b9d4edbec4b8b8",
+  "reactiveRequestTx": "0x3134d7b242f11b8aa06ea81b8a9676bb845ec22b2f97859c93fbaf7ec3e1bf2b",
+  "destinationAcknowledgementTx": "0x6b54be055ffc9391656d516b1749ae20d570be3b94c511586538234b53bf5334",
+  "artifacts": [
+    "evidence/live/20261125/paired-cutoff/base-open-5.json",
+    "evidence/live/20261125/paired-cutoff/lasna-open-5-request.json",
+    "evidence/live/20261125/paired-cutoff/lasna-open-5-request-receipt.json",
+    "evidence/live/20261125/paired-cutoff/unichain-open-5-ack.json",
+    "evidence/live/20261125/paired-cutoff/unichain-open-5-ack-receipt.json"
+  ]
+}

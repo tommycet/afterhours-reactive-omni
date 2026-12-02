@@ -1,0 +1,80 @@
+name: local-verification
+
+# Local-only workflow: it has no hosted jobs, checkout/upload actions, RPC URLs,
+# faucets, keys, deployments, or testnet spend. A self-hosted runner must already
+# have this source tree and the pinned tools populated in github.workspace.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  foundry:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: Foundry unit and invariant tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.foundry/bin:$PATH"
+          forge --version
+          forge test --offline
+          node --test tools/correlation.test.mjs tools/timing.test.mjs
+          forge test --offline --match-path 'test/invariant/*.t.sol' -vv
+
+  web:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: Typecheck, UI tests and build when package scripts exist
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f package.json ]]; then
+            echo 'package.json absent; no web checks to run.'
+            exit 0
+          fi
+          command -v bun >/dev/null
+          [[ -d node_modules ]] || { echo 'Run bun install locally first; CI does not fetch packages.'; exit 1; }
+          for script in typecheck test build; do
+            if [[ "$(bun -e "const p=require('./package.json'); console.log(p.scripts?.['$script'] ? 'yes' : 'no')")" == yes ]]; then
+              bun run "$script"
+            fi
+          done
+          if [[ "$(bun -e "const p=require('./package.json'); console.log(p.scripts?.['test:e2e'] ? 'yes' : 'no')")" == yes ]]; then
+            bun run test:e2e
+          fi
+
+  slither:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: Slither source analysis
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.foundry/bin:$PATH"
+          command -v slither >/dev/null || { echo 'Install slither-analyzer locally first.'; exit 1; }
+          slither --version
+          slither . --config-file slither.config.json
+
+  evidence:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: Canonical adversarial traces
+        shell: bash
+        run: |
+          set -euo pipefail
+          command -v bun >/dev/null
+          bun harness/run.ts --all --seed 0xA17E
+
+
+  echidna:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: Echidna accounting properties
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.foundry/bin:$PATH"
+          command -v echidna >/dev/null || { echo 'Install Echidna locally first.'; exit 1; }
+          echidna --version
+          echidna . --contract AccountingInvariant --config echidna.yaml

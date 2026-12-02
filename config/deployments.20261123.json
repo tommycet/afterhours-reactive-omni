@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "provenance": "PUBLIC_TESTNET",
+  "status": "PUBLIC_TESTNET_OBSERVED",
+  "instrument": {
+    "venue": "afterhours-demo",
+    "marketId": "reference-one-pair",
+    "issuerOrWrapperId": "afterhours-origin",
+    "underlyingId": "reference-index",
+    "settlementAssetId": "test-usd",
+    "instrumentKey": "0x4c967d00540ca5cefe565ca0e5f78ba6307e04651ae8009fc0ebdce3a13d9170"
+  },
+  "origin": {
+    "chainId": "84532",
+    "session": "0x6D9ea9E5a932088eceC35F24917Bb21E60c6C9e0",
+    "reporter": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+    "deployer": "0x076f908462543ff08840293115f4FBC6B5Eb6956"
+  },
+  "reactive": {
+    "chainId": "5318007",
+    "coordinator": "0x47ba1994186C66E5Dc291E0078e40a658baAa875",
+    "owner": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+    "reactiveSystem": "0x8888888888888888888888888888888888888888",
+    "closeCallbackGas": "600000",
+    "openCallbackGas": "350000",
+    "maxReactiveDebt": "0",
+    "executionGasGate": {
+      "cap": "900000",
+      "status": "PUBLIC_PASS",
+      "localMaxMeasuredGas": "737555",
+      "localProvenance": "LOCAL_CANONICAL_GASLEFT_0XA17E",
+      "publicFirstOpenReactGas": "395909",
+      "publicMaxObservedReactGas": "451468",
+      "publicEvidence": "evidence/live/20261123/summary.json"
+    }
+  },
+  "destination": {
+    "chainId": "1301",
+    "book": "0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5",
+    "collateral": "0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d",
+    "callbackProxy": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+    "deployer": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+    "longParty": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+    "shortParty": "0x011Bedb42f9dE966cdC192aDB516456a8Fe9fa20",
+    "feeRecipient": null,
+    "positionSize": "1000000000000000000",
+    "minSessionMargin": "50000000000000000000",
+    "holdingFeePerParty": "0"
+  },
+  "transactions": {
+    "originDeployment": "0xb1a8a37aba72e58528e78f20b8e28cf5ac168cb56f195d90c6f3965775c31d15",
+    "reactiveDeployment": "0xd1af0ed15e40e5cbabed9c9b652e9e7743a264223d1e7cfc91fdd3ed0224074c",
+    "destinationDeployment": "0xd585926f6e81774db035ae45ac493f9ca168f8f66d71d2576393f7f4ff03618f",
+    "collateralDeployment": "0x2bec24d44640e437ae449c40fdd7b2fc022921ad8bb8a1b96cb12021e4f7494c",
+    "bindCoordinator": "0xf389f9a1c539ec329481dcb315a0da55cff4152cf37177777593b74e6e84855d",
+    "configureDestination": "0x767f8ac3215e43a1f568459a5f80f96db223e5d8c7c98c9b61526958ca938c14"
+  },
+  "notes": "Three-chain public replay passed with 46 independently verified receipts. Session 1 timed out and closed unpaired; session 2 paired and early-closed at 205 with exact 205/0 claims and a covered 5e18 deficit; session 3 is active at basis 205 after fresh margins and explicit coverage resume. Maximum observed React gas is 451468. See docs/public-testnet-20261123.md."
+}

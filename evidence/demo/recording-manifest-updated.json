@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "recordingType": "captioned production-UI evidence walkthrough; no audio or new transactions",
+  "sourceFiles": {
+    "web/src/App.tsx": "2a426d12a0f81fb977f0f3be2941b5cb39e798474b16b847dc70907c3eb12588",
+    "web/src/styles.css": "5af6369343321e97e056e56df7fec338fefb9ff9e95504c958a18925613223fb",
+    "web/src/components/FailureLab.tsx": "0902bb7f90e2ef4dc95a0d9842f88c40594bf1c6b21837980c5b32287aa4be3c",
+    "web/src/components/FailureLab.css": "a677f9171cd1409365c8876133ae86faf37260d35970aa5a67c03616c1ed0b90",
+    "web/src/lib/recoveryProof.ts": "0ad3b28453642ace247300e2c0c6ed83c423a7e814607c745029c82a1f23ee6a",
+    "web/src/api/traces.ts": "d4dd9a99578d3e59eebe63570d405a2e0ba09b2a52ca32ad3b98128e1636989f",
+    "web/src/components/ContinuityDiagram.tsx": "030c54a5a4c3ae96f973e0efb88367a9f90ff46addc61b17151741277cbc557b",
+    "web/src/components/RecoveryMechanism.tsx": "fa242ef9eade82ca1b51331028d9d4f22b72bb6217ba92df212105ac6e726e1a",
+    "web/src/components/RecoveryMechanism.css": "8b5915d2e44200e9530a43e671c07aaa52266e38a19ff05c6df053b016036274",
+    "web/src/components/RecordedReplay.tsx": "2634ac56091de46f7ebc4ed968dbb9ab86b8d44c2d3d2b59b9fa53f0bdac8302",
+    "web/src/components/RecordedEvidence.tsx": "74e1d8465dbbfc5bef2696849464cf15fe8d3d56fa6f7854ec460e8d171dacc8",
+    "web/src/components/AckReturnEvidence.tsx": "f8e3c3e99fc62b3e6d04d0e952f0e8b63ea74233022adcd6dba515859f774252",
+    "web/src/api/recordedEvidence.ts": "1a3587a69a717d4c58790e6030a4d4bd944d698b0086cd9878338c65b5a2610a",
+    "web/src/api/publicEvidence.ts": "d2008e05cde4e66c2a453e607f32d29529d6100202edd7ea1627f1769d1f2506",
+    "web/scripts/record-demo.mjs": "ee57acdbb348b9b9805c0f3f13cb536ae0ea082d7050353db6ce3bdfdfe8f3a1"
+  },
+  "sourceArtifacts": {
+    "web/public/traces/golden-traces.json": "b38869b2e212450c7e193da3b8b4bcab38e706d1cf1ab7a5639fb62f18e59274",
+    "web/public/traces/source.json": "6c09e7420731ebdead23b4ffeaf08630caae75dfe51731e45e858f93e97d84c5",
+    "web/public/evidence/public-testnet.json": "06e6204663a29c4399f30b85cac6b44fc6002e517fe3423a30c88fa967cdd888",
+    "web/public/evidence/ack-return.json": "e6e9008d4edb32d3234f860428aa7cf2a52f1b47fcb6eedaef63a3243b36dbd9",
+    "web/public/evidence/pair-4-result.json": "d80c173b9b57e8efe0e23c3c417c3f8b88c7527801f362d5149dd85f5601456e",
+    "web/public/evidence/execution-report.md": "837c7ba92cc5a02234bc6ddc3437f0ecd7f6c5a3713459d46dcb64e1ed21fe70"
+  },
+  "sourceArtifact": "evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json",
+  "sourceSha256": "2a004a477da668652bf8cbc402460c6ec5ac5d637240e772a83eb2a2e50b2dfb",
+  "output": "web/public/demo/afterhours-demo-updated.mp4",
+  "outputSha256": "189ed847e8a3ebd33e871fc162a93bec08b1376c37f9e2689369ad08fba3b0d0",
+  "outputBytes": 1998822,
+  "durationSeconds": 163,
+  "targetDurationSeconds": 163,
+  "codec": "h264",
+  "pixelFormat": "yuv420p",
+  "width": 1280,
+  "height": 720,
+  "frameRate": 30,
+  "audio": false,
+  "browser": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "baseUrl": "local static production build",
+  "captureLayout": "Unmodified production layout; content-heavy sections expand intrinsically without viewport overflow.",
+  "slides": [
+    {
+      "file": "01-intro.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "02-hero.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "recovery-drawing.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "lab-shortfall.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "lab-partial-debt.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "lab-margin-held.png",
+      "durationSeconds": 9
+    },
+    {
+      "file": "lab-ready-request.png",
+      "durationSeconds": 9
+    },
+    {
+      "file": "lab-recovered.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "replay-1.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "replay-2.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "replay-3.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "replay-4.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "04-close-receipts.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "05-open-receipts.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "ack-return.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "06-lineage.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "08-accounting.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "09-measurement.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "12-order-lab.png",
+      "durationSeconds": 6
+    },
+    {
+      "file": "13-payload.png",
+      "durationSeconds": 4
+    },
+    {
+      "file": "18-limits.png",
+      "durationSeconds": 9
+    },
+    {
+      "file": "19-close.png",
+      "durationSeconds": 7
+    }
+  ],
+  "verification": {
+    "ffprobe": true,
+    "fullDecode": true,
+    "under180Seconds": true
+  },
+  "reproduce": [
+    "bun run build",
+    "node web/scripts/record-demo.mjs"
+  ],
+  "publishPath": "demo/afterhours-demo-updated.mp4",
+  "publicationStatus": "PUBLISHED_VERIFIED",
+  "publicUrl": "https://afterhours-omni.surge.sh/demo/afterhours-demo-updated.mp4",
+  "publicVerification": {
+    "sha256": "189ed847e8a3ebd33e871fc162a93bec08b1376c37f9e2689369ad08fba3b0d0",
+    "byteForByte": true,
+    "rangeStatus": 206,
+    "verifiedAt": "2026-12-02T12:07:13.463893+00:00"
+  }
+}

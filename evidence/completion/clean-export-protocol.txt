@@ -1,0 +1,938 @@
+forge build
+Compiling 82 files with Solc 0.8.29
+Solc 0.8.29 finished in 131.49s
+Compiler run successful with warnings:
+Warning (2018): Function state mutability can be restricted to view
+   --> src/destination/SessionBook.sol:527:5:
+    |
+527 |     function _validateEnvelope(AfterhoursTypes.CallbackEnvelope memory e, uint8 expectedAction)
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/invariant/SessionBookInvariants.t.sol:43:5:
+   |
+43 |     function invariant_conservationAndBacking() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/invariant/SessionBookInvariants.t.sol:49:5:
+   |
+49 |     function invariant_deficitBlocksWithdrawals() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/invariant/SessionBookInvariants.t.sol:57:5:
+   |
+57 |     function invariant_coverOnlyReconstitutesEscrow() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/invariant/SessionBookInvariants.t.sol:67:5:
+   |
+67 |     function invariant_onlyFixedPartiesAndSignatures() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/invariant/SessionBookInvariants.t.sol:78:5:
+   |
+78 |     function invariant_exactPairEconomicsOnly() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/invariant/SessionBookInvariants.t.sol:87:5:
+   |
+87 |     function invariant_replayIsIdempotent() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/invariant/SessionBookInvariants.t.sol:95:5:
+   |
+95 |     function invariant_callbacksAndPartySurfaceAreAuthorized() public {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/invariant/SessionBookInvariants.t.sol:104:5:
+    |
+104 |     function invariant_openAndFreezeStayConsistent() public {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/AfterhoursLifecycle.t.sol:132:5:
+    |
+132 |     function _entryToRecord(Vm.Log memory entry, uint256 chainId_, bytes32 salt)
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/AfterhoursLifecycle.t.sol:153:5:
+    |
+153 |     function _conflictCloseRecord(
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/AfterhoursLifecycle.t.sol:198:5:
+    |
+198 |     function _captureAck(bytes32 salt) internal returns (IReactive.LogRecord memory record) {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/integration/Interleavings.t.sol:397:5:
+    |
+397 |     function _mark(string memory kind, string memory json) internal {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+    --> test/integration/Interleavings.t.sol:1058:5:
+     |
+1058 |     function _orderSignature(AfterhoursTypes.Order memory o, bool longSide)
+     |     ^ (Relevant source part starts here and spans across multiple lines).
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:45:25
+   │
+45 │         if (magnitude > uint256(type(int256).max)) revert SignedOverflow();
+   │                         ━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'uint256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:46:34
+   │
+46 │         return difference < 0 ? -int256(magnitude) : int256(magnitude);
+   │                                  ━━━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'int256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:46:54
+   │
+46 │         return difference < 0 ? -int256(magnitude) : int256(magnitude);
+   │                                                      ━━━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'int256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:54:17
+   │
+54 │         claim = uint256(equity);
+   │                 ━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'uint256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:60:21
+   │
+60 │         if (value > uint256(type(int256).max)) revert SignedOverflow();
+   │                     ━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'uint256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:61:16
+   │
+61 │         return int256(value);
+   │                ━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'int256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:65:28
+   │
+65 │         return value < 0 ? uint256(-(value + 1)) + 1 : uint256(value);
+   │                            ━━━━━━━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'uint256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/destination/SessionMath.sol:65:56
+   │
+65 │         return value < 0 ? uint256(-(value + 1)) + 1 : uint256(value);
+   │                                                        ━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'uint256' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[missing-events-arithmetic]: `longClaim` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:427:38
+    │
+427 │         if (msg.sender == longParty) longClaim += amount;
+    │                                      ━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `shortClaim` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:428:14
+    │
+428 │         else shortClaim += amount;
+    │              ━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `accountedEscrow` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:429:9
+    │
+429 │         accountedEscrow += amount;
+    │         ━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `longClaim` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:459:13
+    │
+459 │             longClaim -= amount;
+    │             ━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `shortClaim` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:462:13
+    │
+462 │             shortClaim -= amount;
+    │             ━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `accountedEscrow` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:464:9
+    │
+464 │         accountedEscrow -= amount;
+    │         ━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `feeClaim` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:476:9
+    │
+476 │         feeClaim -= amount;
+    │         ━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `accountedEscrow` is changed without an event but is used in arithmetic
+    ╭▸ src/destination/SessionBook.sol:477:9
+    │
+477 │         accountedEscrow -= amount;
+    │         ━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/destination/SessionBook.sol:262:73
+    │
+262 │         if (e.payload.closeReason == AfterhoursTypes.CLOSE_SCHEDULED && block.timestamp < orderCutoff) {
+    │                                                                         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:259:53
+    │
+259 │         if (e.payload.orderCutoff != orderCutoff || uint256(e.payload.basis) != entryBasis) {
+    │                                                     ━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:278:17
+    │
+278 │                 int256(positionSize),
+    │                 ━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'int256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:279:17
+    │
+279 │                 int256(entryBasis),
+    │                 ━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'int256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:339:22
+    │
+339 │         entryBasis = uint256(e.payload.basis);
+    │                      ━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/destination/SessionBook.sol:352:54
+    │
+352 │         if (phase != AfterhoursTypes.Phase.ACTIVE || block.timestamp >= orderCutoff) {
+    │                                                      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/destination/SessionBook.sol:359:81
+    │
+359 │                 || o.size != int256(positionSize) || o.expiry != orderCutoff || o.expiry <= block.timestamp
+    │                                                                                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:359:30
+    │
+359 │                 || o.size != int256(positionSize) || o.expiry != orderCutoff || o.expiry <= block.timestamp
+    │                              ━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'int256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:366:34
+    │
+366 │         if (o.limitPrice <= 0 || uint256(o.limitPrice) > AfterhoursTypes.MAX_PRICE) revert InvalidLimit();
+    │                                  ━━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:367:52
+    │
+367 │         if (o.side == AfterhoursTypes.SIDE_LONG && uint256(o.limitPrice) < entryBasis) revert InvalidLimit();
+    │                                                    ━━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:368:53
+    │
+368 │         if (o.side == AfterhoursTypes.SIDE_SHORT && uint256(o.limitPrice) > entryBasis) {
+    │                                                     ━━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/destination/SessionBook.sol:404:54
+    │
+404 │         if (phase != AfterhoursTypes.Phase.ACTIVE || block.timestamp < orderCutoff) revert InvalidCutoff();
+    │                                                      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/destination/SessionBook.sol:508:38
+    │
+508 │         if (outstandingDeficit == 0) gateMask |= 1;
+    │                                      ━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/destination/SessionBook.sol:556:27
+    │
+556 │         if (price <= 0 || uint256(price) > AfterhoursTypes.MAX_PRICE) revert InvalidPrice();
+    │                           ━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/destination/SessionBook.sol:560:35
+    │
+560 │         if (p.effectiveAt == 0 || p.effectiveAt > block.timestamp + 5 minutes) revert FutureEvidence();
+    │                                   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/destination/SessionBook.sol:571:35
+    │
+571 │         if (p.effectiveAt == 0 || p.effectiveAt > block.timestamp + 5 minutes) revert FutureEvidence();
+    │                                   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/destination/SessionBook.sol:573:13
+    │
+573 │             block.timestamp >= p.orderCutoff || p.orderCutoff <= p.effectiveAt
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[incorrect-strict-equality]: dangerous strict equality check on an externally-influenced value
+    ╭▸ src/destination/SessionBook.sol:630:13
+    │
+630 │         if (collateral.balanceOf(address(this)) - before != amount) revert TokenDeltaMismatch();
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/incorrect-strict-equality
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/reactive/SessionContinuityReactive.sol:15:49
+   │
+15 │     bytes4 private constant ON_CLOSE_SELECTOR = bytes4(keccak256("onClose(address,bytes)"));
+   │                                                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'bytes4' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/reactive/SessionContinuityReactive.sol:16:48
+   │
+16 │     bytes4 private constant ON_OPEN_SELECTOR = bytes4(keccak256("onOpen(address,bytes)"));
+   │                                                ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'bytes4' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[missing-zero-check]: address parameter is used in a state write or value transfer without a zero-address check
+    ╭▸ src/reactive/SessionContinuityReactive.sol:163:9
+    │
+163 │         address reactiveSystem_,
+    │         ━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-zero-check
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/reactive/SessionContinuityReactive.sol:622:9
+    │
+622 │ ┏         emit CallbackRequested(
+623 │ ┃             transition, digest, actionKind, sessionId, roundId,
+624 │ ┃             destinationChainId, book, gasLimit, j.callbackRequests
+625 │ ┃         );
+    │ ┗━━━━━━━━━━┛
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/reactive/SessionContinuityReactive.sol:250:28
+    │
+250 │         uint8 actionKind = uint8(log_.topic3);
+    │                            ━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint8' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/reactive/SessionContinuityReactive.sol:269:24
+    │
+269 │             sessionId: uint64(log_.topic2),
+    │                        ━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint64' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/reactive/SessionContinuityReactive.sol:456:29
+    │
+456 │         if (p.price <= 0 || uint256(p.price) > AfterhoursTypes.MAX_PRICE) revert InvalidEvidence();
+    │                             ━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/reactive/SessionContinuityReactive.sol:467:17
+    │
+467 │                 uint256(p.basis) > AfterhoursTypes.MAX_PRICE ||
+    │                 ━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/reactive/SessionContinuityReactive.sol:590:9
+    │
+590 │ ┏         emit AcknowledgementRecorded(
+591 │ ┃             transition, j.digest, actionKind, ack.sessionId, ack.roundId, ack.replayed || duplicate, j.conflicted,
+592 │ ┃             bytes32(log_.txHash), log_.blockNumber, bytes32(log_.blockHash), log_.logIndex
+593 │ ┃         );
+    │ ┗━━━━━━━━━━┛
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/reactive/SessionContinuityReactive.sol:551:28
+    │
+551 │         uint8 actionKind = uint8(log_.topic3);
+    │                            ━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint8' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[empty-block]: empty function body
+   ╭▸ src/mocks/MockSystem.sol:13:87
+   │
+13 │     function subscribe(uint256, address, uint256, uint256, uint256, uint256) external {}
+   │                                                                                       ━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/empty-block
+
+warning[locked-ether]: contract can receive ETH but has no mechanism to send it out
+  ╭▸ src/mocks/MockSystem.sol:6:10
+  │
+6 │ contract MockSystem {
+  │          ━━━━━━━━━━
+  │
+  ╰ help: https://getfoundry.sh/forge/linting/locked-ether
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/origin/ReferenceSession.sol:87:30
+   │
+87 │         if (openTime == 0 || openTime > block.timestamp + MAX_DRIFT) revert InvalidTime();
+   │                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/origin/ReferenceSession.sol:118:55
+    │
+118 │         if (closeTime <= prior.payload.effectiveAt || closeTime > block.timestamp + MAX_DRIFT) revert InvalidTime();
+    │                                                       ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/origin/ReferenceSession.sol:181:27
+    │
+181 │         if (price <= 0 || uint256(price) > AfterhoursTypes.MAX_PRICE) revert InvalidPrice();
+    │                           ━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint256' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+   ╭▸ src/destination/SessionMath.sol:42:23
+   │
+42 │         if (size < 0) revert NegativePosition();
+   │                       ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+   ╭▸ src/destination/SessionMath.sol:45:52
+   │
+45 │         if (magnitude > uint256(type(int256).max)) revert SignedOverflow();
+   │                                                    ━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+   ╭▸ src/destination/SessionMath.sol:60:48
+   │
+60 │         if (value > uint256(type(int256).max)) revert SignedOverflow();
+   │                                                ━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[environment-read-across-mutation]: `block.chainid` may be reused across `vm.chainId`
+    ╭▸ test/helpers/AfterhoursFixture.sol:415:21
+    │
+414 │         vm.chainId(DEST_CHAIN);
+    │         ────────────────────── `vm.chainId` changes this environment here
+415 │         o.chainId = block.chainid;
+    │                     ━━━━━━━━━━━━━
+    │
+    ├ help: capture it with `vm.getChainId()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.number` may be reused across `vm.revertToState`
+    ╭▸ test/helpers/AfterhoursFixture.sol:243:26
+    │
+243 │             blockNumber: block.number,
+    │                          ━━━━━━━━━━━━
+    │
+    ⸬  test/DestinationReorg.t.sol:44:25
+    │
+ 44 │         bool reverted = vm.revertToState(branchRoot);
+    │                         ──────────────────────────── `vm.revertToState` changes this environment here
+    │
+    ├ help: capture it with `vm.getBlockNumber()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.chainid` may be reused across `vm.chainId`
+    ╭▸ test/helpers/AfterhoursFixture.sol:415:21
+    │
+415 │         o.chainId = block.chainid;
+    │                     ━━━━━━━━━━━━━
+    ‡
+429 │         vm.chainId(DEST_CHAIN);
+    │         ────────────────────── `vm.chainId` changes this environment here
+    │
+    ├ help: capture it with `vm.getChainId()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.number` may be reused across `vm.revertToState`
+    ╭▸ test/helpers/AfterhoursFixture.sol:243:26
+    │
+243 │             blockNumber: block.number,
+    │                          ━━━━━━━━━━━━
+    │
+    ⸬  test/integration/ReceiptSemantics.t.sol:102:20
+    │
+102 │         assertTrue(vm.revertToState(snapshot));
+    │                    ────────────────────────── `vm.revertToState` changes this environment here
+    │
+    ├ help: capture it with `vm.getBlockNumber()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+    ╭▸ test/invariant/AccountingHandler.sol:132:13
+    │
+132 │         if (block.timestamp < advance) vm.warp(advance);
+    │             ━━━━━━━━━━━━━━━            ──────────────── `vm.warp` changes this environment here
+    │
+    ├ help: capture it with `vm.getBlockTimestamp()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+forge test
+No files changed, compilation skipped
+
+Ran 4 tests for test/AfterhoursLifecycle.t.sol:AfterhoursLifecycleTest
+[PASS] testConflictBeforeAckBlocksRetryAndNextOpen() (gas: 3175672)
+[PASS] testDuplicateSourceLogIsIdempotent() (gas: 1078496)
+[PASS] testEntryOrderingAcrossSessions() (gas: 5563295)
+[PASS] testGoldenConservationDeficitCoverWithdrawAndNextOpen() (gas: 5284650)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 16.38ms (10.56ms CPU time)
+
+Ran 2 tests for test/CallbackRecovery.t.sol:CallbackRecoveryTest
+[PASS] testEquivalentOpenCallbackReplayHasNoSecondEffect() (gas: 2068878)
+[PASS] testRetryUsesOnlyStoredPayloadAndStopsAtLimitAndAck() (gas: 3530276)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.93ms (1.91ms CPU time)
+
+Ran 1 test for test/DeploymentBinding.t.sol:DeploymentBindingTest
+[PASS] testCanBindCoordinatorWithoutDestinationBytecode() (gas: 4362350)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 523.08µs (388.68µs CPU time)
+
+Ran 2 tests for test/DestinationReorg.t.sol:DestinationReorgTest
+[PASS] testOrphanedAckDoesNotAdvanceTerminalState() (gas: 1609061)
+[PASS] testReorgBranchRequiresReproof() (gas: 2946879)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.06ms (1.28ms CPU time)
+
+Ran 1 test for test/integration/DivergenceSafeClose.t.sol:DivergenceSafeCloseTest
+[PASS] testOperatorSafeCloseAbortsWithoutReversingOrResuming() (gas: 2677538)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 5.18ms (2.04ms CPU time)
+
+Ran 5 tests for test/integration/ReceiptSemantics.t.sol:ReceiptSemanticsTest
+[PASS] testCloseReplayAfterCoverageKeepsOriginalEconomicResult() (gas: 3629500)
+[PASS] testColdPairedCloseOpenAndReplayFitConservativeProxyModel() (gas: 4551883)
+[PASS] testOldCloseReplayAfterNewCloseCannotRegressEpochPointers() (gas: 5511712)
+[PASS] testOpenReplayAfterDepositKeepsOriginalEconomicResult() (gas: 1561899)
+[PASS] testReplayArrivingBeforeOriginalAckCannotRewriteCoordinatorDeficit() (gas: 4637263)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 28.35ms (23.66ms CPU time)
+
+Ran 9 tests for test/integration/Interleavings.t.sol:InterleavingsTest
+[PASS] testBoundedDeterministicRandom() (gas: 15874283)
+[PASS] testConflictingClose() (gas: 7317040)
+[PASS] testEarlyOpen() (gas: 7162172)
+[PASS] testGapReopen() (gas: 7123039)
+[PASS] testGoldenSettlement() (gas: 6187383)
+[PASS] testPartialCoverage() (gas: 8958081)
+[PASS] testReplay() (gas: 11900680)
+[PASS] testScheduledHalfPair() (gas: 5605574)
+[PASS] testUnderMarginedReopen() (gas: 8454533)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 82.99ms (79.86ms CPU time)
+
+Ran 1 test for test/integration/PairedCutoffWithdrawal.t.sol:PairedCutoffWithdrawalTest
+[PASS] testPairedCutoffCannotWithdrawCommittedMargin() (gas: 3907200)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.82ms (1.81ms CPU time)
+
+Ran 9 tests for test/integration/RecoveryBudgetBoundary.t.sol:RecoveryBudgetBoundaryTest
+[PASS] testRecoveryBudgetN0() (gas: 6503492)
+[PASS] testRecoveryBudgetN1() (gas: 7384768)
+[PASS] testRecoveryBudgetN2() (gas: 8253806)
+[PASS] testRecoveryBudgetN3() (gas: 9124650)
+[PASS] testRecoveryBudgetN4() (gas: 9997615)
+[PASS] testRecoveryBudgetN5() (gas: 10873713)
+[PASS] testRecoveryBudgetN6() (gas: 11751694)
+[PASS] testRecoveryBudgetN7() (gas: 12633358)
+[PASS] testRecoveryBudgetN8() (gas: 13466158)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 147.44ms (137.79ms CPU time)
+
+Ran 9 tests for test/ReferenceSession.t.sol:ReferenceSessionTest
+[PASS] testAuthorizedOpenAndClose() (gas: 643794)
+[PASS] testCannotSkipOrDuplicateSession() (gas: 370979)
+[PASS] testCloseMustUseOriginalCutoff() (gas: 367822)
+[PASS] testDuplicateCloseRejected() (gas: 635151)
+[PASS] testRecoveryIsByteIdenticalAndDoesNotAdvanceState() (gas: 534071)
+[PASS] testScheduledEarlyCloseRejected() (gas: 367273)
+[PASS] testUnscheduledEarlyClose() (gas: 631813)
+[PASS] testWrongReporterRejected() (gas: 31342)
+[PASS] testZeroHugePriceAndInvalidTimesRejected() (gas: 111377)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 5.39ms (4.98ms CPU time)
+
+Ran 6 tests for test/integration/SequencingHardening.t.sol:SequencingHardeningTest
+[PASS] testCloseBindsNextOpenToLastPrice() (gas: 2983877)
+[PASS] testCloseBindsNextOpenToNextRound() (gas: 2979767)
+[PASS] testCrossChainRegistrationDoesNotInspectRemoteBytecode() (gas: 3395836)
+[PASS] testDelayedOpenCannotActivateExpiredSession() (gas: 2974919)
+[PASS] testFirstRequestTimestampMatchesArrival() (gas: 1658086)
+[PASS] testInsolventCloseWithholdsOpenUntilExplicitResume() (gas: 5592314)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 32.48ms (25.23ms CPU time)
+
+Ran 14 tests for test/integration/ReadinessRecovery.t.sol:ReadinessRecoveryTest
+[PASS] testForgedReadinessCannotReleaseOpen() (gas: 5028884)
+[PASS] testNewerNotReadySnapshotInvalidatesOlderReady() (gas: 5305548)
+[PASS] testPreReadyOwnerAttemptsDoNotConsumeBudget() (gas: 4851256)
+[PASS] testReadinessAckOpenPermutationAOR() (gas: 4863156)
+[PASS] testReadinessAckOpenPermutationARO() (gas: 4811906)
+[PASS] testReadinessAckOpenPermutationOAR() (gas: 4866438)
+[PASS] testReadinessAckOpenPermutationORA() (gas: 4863199)
+[PASS] testReadinessAckOpenPermutationRAO() (gas: 4811676)
+[PASS] testReadinessAckOpenPermutationROA() (gas: 4856285)
+[PASS] testReadinessIsNotFinancialLockAndNewerSnapshotDoesNotDuplicateRequest() (gas: 5849849)
+[PASS] testReadinessJoinReleasesPositiveDeficitOpenWithoutOwner() (gas: 5746813)
+[PASS] testReadinessReactFitsReactiveGasCeiling() (gas: 4775653)
+[PASS] testSameVersionConflictBlocksLaterRecovery() (gas: 4880406)
+[PASS] testSuccessfulOpenAndActiveDepositDoNotReviseOldClose() (gas: 5076787)
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 142.27ms (133.13ms CPU time)
+
+Ran 7 tests for test/SessionContinuityReactive.t.sol:SessionContinuityReactiveTest
+[PASS] testAckRetainsSourceProvenance() (gas: 2525753)
+[PASS] testConflictAfterAckRetainsEffectButWithholdsNextOpen() (gas: 4731423)
+[PASS] testConflictBeforeAckDisputesWithoutAdvancingNextOpen() (gas: 4797222)
+[PASS] testConflictedAcknowledgedOpenBlocksCloseNextOpenAndCoveredResume() (gas: 4090822)
+[PASS] testEarlyOpenWithheldUntilCloseAck() (gas: 5430944)
+[PASS] testEquivalentOriginRecoveryDoesNotDuplicateCallback() (gas: 2180218)
+[PASS] testReactExecutionGasBelowReleaseCeiling() (gas: 4070818)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 34.72ms (30.54ms CPU time)
+
+Ran 15 tests for test/SessionBook.t.sol:SessionBookTest
+[PASS] testCallbackGuardsAndReplay() (gas: 5465733)
+[PASS] testCloseWithDeficitAndCoverage() (gas: 4363806)
+[PASS] testDirectDonationIsNotSpendable() (gas: 4062946)
+[PASS] testFeeClaimIsWithdrawableAfterCoverage() (gas: 13952328)
+[PASS] testFeeWithdrawalBlockedWhileSessionActive() (gas: 14416557)
+[PASS] testFreezeCutoffTombstonesExactUnmatchedRecovery() (gas: 3579337)
+[PASS] testInstrumentSubstitutionRejected() (gas: 2791353)
+[PASS] testNativeFundsCanBeSentDirectlyAndRetained() (gas: 62124)
+[PASS] testOnlyProviderCanInvokePay() (gas: 32673)
+[PASS] testOrderAuthorizationRejectsWrongPartySideNonceSignatureAndStaleEpoch() (gas: 5779978)
+[PASS] testOrderCutoffBlocksLateOrder() (gas: 2070285)
+[PASS] testProviderCanPayOneWeiFromDirectFunding() (gas: 72283)
+[PASS] testProviderCanPayZeroWithoutTransfer() (gas: 40984)
+[PASS] testScheduledHalfPairClosesWithoutDebit() (gas: 3341811)
+[PASS] testUnderMarginedOpenRetry() (gas: 5405105)
+Suite result: ok. 15 passed; 0 failed; 0 skipped; finished in 100.11ms (89.46ms CPU time)
+
+Ran 5 tests for test/SessionMath.t.sol:SessionMathTest
+[PASS] testConservationFuzz(uint256,uint256,uint256) (runs: 256, μ: 3259, ~: 3328)
+[PASS] testFeeClaimIsConserved() (gas: 1984)
+[PASS] testGoldenDeficit() (gas: 2197)
+[PASS] testSolventOppositePnl() (gas: 2077)
+[PASS] testSymmetricRounding(uint256,uint256,uint256) (runs: 256, μ: 2351, ~: 2310)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 15.73ms (15.56ms CPU time)
+
+Ran 4 tests for test/invariant/SessionBookInvariants.t.sol:SessionBookInvariantsTest
+[PASS]
+SessionBookInvariantsTest invariants:
+[PASS] invariant_callbacksAndPartySurfaceAreAuthorized
+[PASS] invariant_conservationAndBacking
+[PASS] invariant_coverOnlyReconstitutesEscrow
+[PASS] invariant_deficitBlocksWithdrawals
+[PASS] invariant_exactPairEconomicsOnly
+[PASS] invariant_onlyFixedPartiesAndSignatures
+[PASS] invariant_openAndFreezeStayConsistent
+[PASS] invariant_replayIsIdempotent
+ SessionBookInvariantsTest invariants (runs: 64, calls: 3072, reverts: 0)
+
+╭---------------------------+--------------------+-------+---------+----------╮
+| Contract                  | Selector           | Calls | Reverts | Discards |
++=============================================================================+
+| SessionBookInvariantsTest | closeSessionFuzz   | 233   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | coverFuzz          | 224   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | depositLong        | 226   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | depositShort       | 216   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | freezeCutoffFuzz   | 217   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | openSessionFuzz    | 239   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | orderProbe         | 594   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | outsiderProbe      | 223   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | replayLast         | 206   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | withdrawFeesFuzz   | 213   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | withdrawMarginFuzz | 481   | 0       | 0        |
+╰---------------------------+--------------------+-------+---------+----------╯
+
+[PASS] test_OutsidePartiesCannotReadAccountingSurfaceAsWrite() (gas: 153581)
+[PASS] test_PairedCloseDeficitCoverAndReplay() (gas: 3152875)
+[PASS] test_UnpairedCloseAndReplayConserveClaims() (gas: 1874647)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.67s (1.66s CPU time)
+
+Ran 16 test suites in 2.01s (2.29s CPU time): 94 tests passed, 0 failed, 0 skipped (94 total tests)
+bun harness/run.ts --all --seed 0xA17E
+golden-settlement: canonical Foundry path passed (15 steps, 59 assertions, 4 react measurements)
+scheduled-half-pair: canonical Foundry path passed (14 steps, 39 assertions, 5 react measurements)
+early-open: canonical Foundry path passed (15 steps, 44 assertions, 7 react measurements)
+conflicting-close: canonical Foundry path passed (20 steps, 54 assertions, 6 react measurements)
+under-margined-reopen: canonical Foundry path passed (21 steps, 56 assertions, 7 react measurements)
+partial-coverage: canonical Foundry path passed (23 steps, 70 assertions, 7 react measurements)
+replay: canonical Foundry path passed (19 steps, 60 assertions, 9 react measurements)
+gap-reopen: canonical Foundry path passed (16 steps, 41 assertions, 6 react measurements)
+bounded-random: canonical Foundry path passed (37 steps, 111 assertions, 12 react measurements)
+Wrote 9 traces to /tmp/afterhours-release-final-20261202/fixtures/golden-traces.json
+Wrote separate non-golden react gas measurements to /tmp/afterhours-release-final-20261202/fixtures/reactive-gas-budget.json
+node --test tools/correlation.test.mjs tools/timing.test.mjs
+✔ correlates exact origin payload and callback request (11.723457ms)
+✔ correlates zero-deficit acknowledgement accounting without inventing claims (21.784106ms)
+✔ rejects acknowledgement deficits and broken accounting identities (16.636441ms)
+✔ rejects a changed record digest (2.621172ms)
+✔ rejects unauthorized emitters and removed logs (2.21741ms)
+✔ rejects an oversized callback request or replayed acknowledgement (10.165729ms)
+✔ rejects a receipt with mismatched log transaction identity (2.997175ms)
+✔ reads provider-held reserves and debt at the same block, never account balances (73.052716ms)
+✔ rejects provider values when their observation block hash changes (4.444781ms)
+✔ verifies provider and checksummed deployment bindings onchain (22.236548ms)
+✔ derives exact canonical delta keys and decimal values (2.823214ms)
+✔ uses the inclusive budget boundary and fails above it (0.485843ms)
+✔ returns null timing and budget fields in structural-only mode (0.460842ms)
+✔ rejects negative block-header deltas (2.06121ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 601.265449

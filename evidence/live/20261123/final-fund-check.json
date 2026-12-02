@@ -1,0 +1,168 @@
+{
+  "valid": true,
+  "source": "PUBLIC_RPC_LATEST_READ",
+  "chain": {
+    "origin": "84532",
+    "reactive": "5318007",
+    "destination": "1301"
+  },
+  "checks": [
+    {
+      "role": "origin",
+      "label": "origin deployer native",
+      "address": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+      "balanceWei": "29975431038359657",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "origin",
+      "label": "origin reporter native",
+      "address": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+      "balanceWei": "29975431038359657",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "destination",
+      "label": "destination deployer native",
+      "address": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+      "balanceWei": "24995263300490108",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "reactive",
+      "label": "coordinator owner native",
+      "address": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+      "balanceWei": "261241899994112419",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "destination",
+      "label": "long party native",
+      "address": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+      "balanceWei": "24995263300490108",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "destination",
+      "label": "short party native",
+      "address": "0x011Bedb42f9dE966cdC192aDB516456a8Fe9fa20",
+      "balanceWei": "4999588968176496",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "destination",
+      "label": "Unichain callback reserve",
+      "address": "0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5",
+      "balanceWei": "4998150939050000",
+      "requiredWei": "4000000000000000",
+      "sufficient": true,
+      "pledged": true,
+      "mechanism": "eth_call reserves(address) on protocol provider",
+      "debtProvider": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+      "outstandingDebtWei": "0",
+      "blockNumber": "68611698",
+      "blockHash": "0xefa28f99af0d6a9c266d01aa9611c0d589348e39c7174a26312d90e110744938",
+      "units": "wei",
+      "check": "provider-reserve-and-zero-debt"
+    },
+    {
+      "role": "destination",
+      "label": "callback proxy observation",
+      "address": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+      "balanceWei": "402541659940937874",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "reactive",
+      "label": "Lasna react reserve",
+      "address": "0x47ba1994186C66E5Dc291E0078e40a658baAa875",
+      "balanceWei": "180246600000000000",
+      "requiredWei": "150000000000000000",
+      "sufficient": true,
+      "pledged": true,
+      "mechanism": "eth_call reserves(address) on protocol provider",
+      "debtProvider": "0x8888888888888888888888888888888888888888",
+      "outstandingDebtWei": "0",
+      "blockNumber": "9081115",
+      "blockHash": "0xeae1ba1fe5e3fa68bae52b7e34eaaa2fcb9b212b15b5ed1b04b588011f5300b7",
+      "units": "wei",
+      "check": "provider-reserve-and-zero-debt"
+    },
+    {
+      "role": "reactive",
+      "label": "Lasna system observation",
+      "address": "0x8888888888888888888888888888888888888888",
+      "balanceWei": "723248818880000182396",
+      "requiredWei": null,
+      "sufficient": true,
+      "pledged": false,
+      "mechanism": "eth_getBalance",
+      "block": "latest",
+      "units": "wei"
+    },
+    {
+      "role": "destination",
+      "label": "long party collateral",
+      "address": "0x076f908462543ff08840293115f4FBC6B5Eb6956",
+      "token": "0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d",
+      "balanceAtomic": "205000000000000000000",
+      "requiredAtomic": null,
+      "sufficient": true,
+      "units": "collateral atomic units",
+      "block": "latest",
+      "mechanism": "balanceOf(address)"
+    },
+    {
+      "role": "destination",
+      "label": "short party collateral",
+      "address": "0x011Bedb42f9dE966cdC192aDB516456a8Fe9fa20",
+      "token": "0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d",
+      "balanceAtomic": "0",
+      "requiredAtomic": null,
+      "sufficient": true,
+      "units": "collateral atomic units",
+      "block": "latest",
+      "mechanism": "balanceOf(address)"
+    }
+  ],
+  "debt": {
+    "coordinator": "0",
+    "book": "0"
+  },
+  "finality": null
+}

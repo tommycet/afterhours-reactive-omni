@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "chains": {
+    "origin": {
+      "role": "origin",
+      "name": "Base Sepolia",
+      "chainId": "84532",
+      "chainIdHex": "0x14a34",
+      "rpcEnv": "BASE_RPC",
+      "defaultRpc": "https://sepolia.base.org",
+      "reactiveRole": "ORIGIN_AND_DESTINATION",
+      "chainIdSource": "https://dev.reactive.network/reactive-mainnet",
+      "callbackProxySource": "https://dev.reactive.network/origins-and-destinations"
+    },
+    "reactive": {
+      "role": "reactiveCoordinator",
+      "name": "Reactive Lasna",
+      "chainId": "5318007",
+      "chainIdHex": "0x512577",
+      "rpcEnv": "REACTIVE_RPC",
+      "defaultRpc": "https://lasna-rpc.rnk.dev/",
+      "chainIdSource": "https://dev.reactive.network/reactive-mainnet",
+      "reactiveSystem": "0x8888888888888888888888888888888888888888",
+      "reactiveTransactionGasCap": "900000"
+    },
+    "destination": {
+      "role": "destination",
+      "name": "Unichain Sepolia",
+      "chainId": "1301",
+      "chainIdHex": "0x515",
+      "rpcEnv": "UNICHAIN_RPC",
+      "defaultRpc": "https://sepolia.unichain.org",
+      "reactiveRole": "ORIGIN_AND_DESTINATION",
+      "chainIdSource": "https://chainlist.org/chain/1301",
+      "callbackProxySource": "https://dev.reactive.network/origins-and-destinations",
+      "callbackProxy": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1"
+    }
+  },
+  "pinnedDocumentation": [
+    {
+      "url": "https://dev.reactive.network/origins-and-destinations",
+      "file": "research/origins-destinations.txt",
+      "sha256": "ca4368aa8e16d44c4007bbbce13664854200af1108bb73ab8eb737c41f41cee2",
+      "supports": "Base Sepolia, Unichain Sepolia and Lasna IDs; Unichain callback proxy"
+    },
+    {
+      "url": "https://dev.reactive.network/reactive-contracts",
+      "file": "research/reactive-contracts-docs.txt",
+      "sha256": "ab1b3aa38641606b0a4235a006a9f1a1ca4d661e76c93d6a33ae5cda3b326207"
+    },
+    {
+      "url": "https://dev.reactive.network/callback-contracts",
+      "file": "research/callback-contracts-docs.txt",
+      "sha256": "8dbc18388cb46c4caa17404bd7bbf44479339d7056671c89de3c7561cb226b5e"
+    },
+    {
+      "url": "https://dev.reactive.network/economy",
+      "file": "research/economy-docs.txt",
+      "sha256": "65411272d3f1039c5f127eaf20deb148ab79dc77730a553653a90bbeec8fbafc",
+      "supports": "two-stage reserves and 900000-gas reactive transaction cap"
+    },
+    {
+      "url": "https://dev.reactive.network/debugging",
+      "file": "research/debugging-docs.txt",
+      "sha256": "2f8cc0d451bdf6ffac6c08ddd2970baccba15155e7fdcbedf77cf1e2c3778478"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+$ vitest run
+
+ RUN  v3.2.7 /tmp/afterhours-release-final-20261202/web
+
+(node:2150218) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/public-evidence.test.tsx (24 tests) 711ms
+(node:2150290) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/explorer.test.tsx (8 tests) 8390ms
+   ✓ public AFTERHOURS overview > puts accepted public proof before local failures and makes the recovery path reachable  1418ms
+   ✓ public AFTERHOURS overview > explains the acknowledgement gate with clear fixture and read-only boundaries  479ms
+   ✓ public AFTERHOURS overview > binds the accepted rail to six close-4/open-5 receipts and the operator-inclusive 382s/600s budget  1143ms
+   ✓ public AFTERHOURS overview > retains all six historical close-1/open-2 rail receipts and the failed 898s/120s budget  610ms
+   ✓ public AFTERHOURS overview > defaults to Session 4 and switching sessions preserves accepted and historical accounting and receipt links  1643ms
+   ✓ public AFTERHOURS overview > uses roving focus and selection for arrow, Home and End keys  2532ms
+   ✓ public AFTERHOURS overview > exposes the skip target, documentation CTA, two-state lifecycle and gas meter semantics  416ms
+(node:2150461) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/failure-lab.test.tsx (10 tests) 2983ms
+   ✓ failure lab > keeps early open in session one until the close and open acknowledgements arrive  490ms
+   ✓ failure lab > retains a positive deficit and keeps reopening blocked after partial coverage  480ms
+   ✓ failure lab > never opens a conflicting close  378ms
+   ✓ failure lab > resets the cursor on scenario change and on reset scenario  434ms
+   ✓ failure lab > guides the debt-to-margin recovery without treating the resume request as activation  550ms
+(node:2150558) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recovery-proof.test.ts (41 tests) 595ms
+(node:2150579) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/trace-server.test.ts (16 tests) 480ms
+(node:2150652) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/order-lab.test.tsx (4 tests) 965ms
+   ✓ local EIP-712 order builder > renders the exact initial payload and preserves the side-to-party mapping  460ms
+(node:2150684) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recorded-integrity.test.tsx (12 tests) 1048ms
+   ✓ immutable recorded narrative integrity > uses one canonical fetch and withholds session claims on schema-valid route drift  300ms
+(node:2150756) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recorded-replay.test.tsx (3 tests) 949ms
+   ✓ recorded public replay > walks the recorded close, request, acknowledgement and next-open without sending transactions  835ms
+(node:2150787) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/ack-returns.test.ts (17 tests) 133ms
+(node:2150860) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/trace-manifest-integrity.test.ts (7 tests) 92ms
+(node:2150945) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/recovery-mechanism.test.tsx (2 tests) 689ms
+   ✓ recovery explanation > keeps debt-cleared distinct from permission to request and destination acceptance  537ms
+
+ Test Files  11 passed (11)
+      Tests  144 passed (144)
+   Start at  12:04:55
+   Duration  40.34s (transform 2.01s, setup 2.73s, collect 4.73s, tests 17.04s, environment 9.43s, prepare 1.88s)
+

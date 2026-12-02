@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "provenance": "PUBLIC_TESTNET",
+  "status": "PUBLIC_TESTNET_OBSERVED",
+  "instrument": {
+    "venue": "afterhours-demo",
+    "marketId": "reference-one-pair",
+    "issuerOrWrapperId": "afterhours-origin",
+    "underlyingId": "reference-index",
+    "settlementAssetId": "test-usd",
+    "instrumentKey": "0x4c967d00540ca5cefe565ca0e5f78ba6307e04651ae8009fc0ebdce3a13d9170"
+  },
+  "origin": {
+    "chainId": "84532",
+    "session": "0xA96F6f5EC5cc649Abf623399a017BD08cB63BCAA",
+    "reporter": "0x076f908462543ff08840293115f4fbc6b5eb6956",
+    "deployer": "0x076f908462543ff08840293115f4fbc6b5eb6956"
+  },
+  "reactive": {
+    "chainId": "5318007",
+    "coordinator": "0xB56FB1a83B224241A823a83B85eC05336ac34d43",
+    "owner": "0x076f908462543ff08840293115f4fbc6b5eb6956",
+    "reactiveSystem": "0x8888888888888888888888888888888888888888",
+    "closeCallbackGas": "600000",
+    "openCallbackGas": "350000",
+    "maxReactiveDebt": "0",
+    "executionGasGate": {
+      "cap": "900000",
+      "status": "PUBLIC_PASS",
+      "localMaxMeasuredGas": null,
+      "localProvenance": null,
+      "publicFirstOpenReactGas": "395945",
+      "publicEvidence": "evidence/live/lasna-open-1-request.json"
+    }
+  },
+  "destination": {
+    "chainId": "1301",
+    "book": "0xA96F6f5EC5cc649Abf623399a017BD08cB63BCAA",
+    "collateral": "0xB56FB1a83B224241A823a83B85eC05336ac34d43",
+    "callbackProxy": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+    "deployer": "0x076f908462543ff08840293115f4fbc6b5eb6956",
+    "longParty": "0x076f908462543ff08840293115f4fbc6b5eb6956",
+    "shortParty": "0x011Bedb42f9dE966cdC192aDB516456a8Fe9fa20",
+    "feeRecipient": null,
+    "minSessionMargin": "1000000000000000000",
+    "holdingFeePerParty": "0"
+  },
+  "transactions": {
+    "originDeployment": "0xa10d4af1808c300db8912a4d54a9e78dc6e9dff7cd345085147dc57d7ad71192",
+    "reactiveDeployment": "0x47987d117590d0b0696a115757754815a031a4f39ce3be438c03ba69b21aae81",
+    "destinationDeployment": "0xfa5cd1d9cb5a07e5b865ca29cd0515c246331137b40848c63879e5eb4295f9c2",
+    "bindCoordinator": "0x43e643a8218896b1288fb5b51b943308ada7924aa847d1f3054ab6e341def157"
+  },
+  "notes": "RPC-verified Base Sepolia, Reactive Lasna and Unichain Sepolia deployment. First-open Reactive gas observed below cap. Lifecycle acknowledgement and finality are verified separately by tools/measure.mjs; no safe/finalized tag is assumed."
+}

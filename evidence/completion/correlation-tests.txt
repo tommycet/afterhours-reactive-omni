@@ -1,0 +1,22 @@
+✔ correlates exact origin payload and callback request (24.904678ms)
+✔ correlates zero-deficit acknowledgement accounting without inventing claims (14.464509ms)
+✔ rejects acknowledgement deficits and broken accounting identities (9.331724ms)
+✔ rejects a changed record digest (40.400952ms)
+✔ rejects unauthorized emitters and removed logs (11.971256ms)
+✔ rejects an oversized callback request or replayed acknowledgement (21.726543ms)
+✔ rejects a receipt with mismatched log transaction identity (2.356731ms)
+✔ reads provider-held reserves and debt at the same block, never account balances (64.777627ms)
+✔ rejects provider values when their observation block hash changes (9.030603ms)
+✔ verifies provider and checksummed deployment bindings onchain (27.192488ms)
+✔ derives exact canonical delta keys and decimal values (4.783183ms)
+✔ uses the inclusive budget boundary and fails above it (0.466442ms)
+✔ returns null timing and budget fields in structural-only mode (0.221281ms)
+✔ rejects negative block-header deltas (1.187126ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 536.022622

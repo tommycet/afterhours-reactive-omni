@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "provenance": "PUBLIC_TESTNET_RPC_VERIFIED",
+  "role": "reactive",
+  "chainId": "5318007",
+  "contractAddress": "0x47ba1994186c66e5dc291e0078e40a658baaa875",
+  "transactionHash": "0xd1af0ed15e40e5cbabed9c9b652e9e7743a264223d1e7cfc91fdd3ed0224074c",
+  "blockNumber": "9073495",
+  "blockHash": "0x0fcdf122d4dfa284486dedb2548597b6eef5859bfc5ed9e9c0d90fae065c525c",
+  "status": "SUCCESS",
+  "from": "0x076f908462543ff08840293115f4fbc6b5eb6956",
+  "gasUsed": "2748171",
+  "effectiveGasPriceWei": null,
+  "codeHash": "0x99d7fcf4957871665af9866ddb4a30bbe82c5198acf59cc2bf7dd8c48159249d",
+  "observedAt": "2026-11-23T17:47:05.943Z",
+  "finality": null
+}

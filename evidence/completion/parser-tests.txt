@@ -1,0 +1,28 @@
+✔ accept nine independently executed real Forge results (5.665348ms)
+✔ reject missing run (1.489127ms)
+✔ reject duplicate run (1.521727ms)
+✔ reject malformed marker (0.402402ms)
+✔ reject wrong run domain (0.443522ms)
+✔ reject incomplete actions (0.487922ms)
+✔ reject missing state (0.547082ms)
+✔ reject failed Forge suite even with markers (0.337561ms)
+✔ reject semantic mutation: false fresh outcome (0.943205ms)
+✔ reject semantic mutation: missing redelivery (2.168291ms)
+✔ reject semantic mutation: zero historical deficit (1.112726ms)
+✔ reject semantic mutation: arbitrary boundary selector (1.205566ms)
+✔ reject semantic mutation: wrong count (1.388807ms)
+✔ reject semantic mutation: not activated (1.446208ms)
+✔ reject semantic mutation: pre-ready requests consumed (1.593248ms)
+✔ reject semantic mutation: wrong destination error (0.975085ms)
+✔ reject semantic mutation: unbacked collateral (1.022405ms)
+✔ reject semantic mutation: zero minimum margin contradicts rejection (1.021845ms)
+✔ reject semantic mutation: payload changed (0.965964ms)
+✔ archive without Git records unavailable metadata rather than aborting reproduction (6.710073ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 451.203582

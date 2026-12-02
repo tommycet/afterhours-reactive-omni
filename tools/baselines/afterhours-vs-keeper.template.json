@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "status": "UNINITIATED",
+  "network": {
+    "origin": {"name": "Base Sepolia", "chainId": "84532"},
+    "reactive": {"name": "Reactive Lasna", "chainId": "5318007"},
+    "destination": {"name": "Unichain Sepolia", "chainId": "1301"}
+  },
+  "sourceReceiptObservation": null,
+  "canonicalAfterhours": {"status": "NOT_SAMPLED", "latencySeconds": null},
+  "conventionalKeeper": {"status": "NOT_SAMPLED", "latencySeconds": null},
+  "comparisonWinner": null,
+  "comparisonRule": "Fair keeper superiority requires exact same canonical event and receipt window, matched wall-clock timing method, both actual strategies, and equal failure treatment. A native Reactive callback timestamp is not the control keeper latency.",
+  "finality": {"claim": null, "behavior": "Require explicit per-event latest/safe/finalized observations; missing labels are not finality."},
+  "publicExecutionVerified": false
+}

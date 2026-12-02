@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "provenance": "PUBLIC_TESTNET",
+  "status": "UNCONFIGURED",
+  "instrument": {
+    "venue": null,
+    "marketId": null,
+    "issuerOrWrapperId": null,
+    "underlyingId": null,
+    "settlementAssetId": null,
+    "instrumentKey": null
+  },
+  "origin": {
+    "chainId": "84532",
+    "session": null,
+    "reporter": null,
+    "deployer": null
+  },
+  "reactive": {
+    "chainId": "5318007",
+    "coordinator": null,
+    "owner": null,
+    "reactiveSystem": "0x8888888888888888888888888888888888888888",
+    "closeCallbackGas": null,
+    "openCallbackGas": null,
+    "maxReactiveDebt": null,
+    "executionGasGate": {
+      "cap": "900000",
+      "status": "PENDING",
+      "localMaxMeasuredGas": null,
+      "localProvenance": null,
+      "publicFirstOpenReactGas": null,
+      "publicEvidence": null
+    }
+  },
+  "destination": {
+    "chainId": "1301",
+    "book": null,
+    "collateral": null,
+    "callbackProxy": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+    "deployer": null,
+    "longParty": null,
+    "shortParty": null,
+    "feeRecipient": null,
+    "positionSize": null,
+    "minSessionMargin": null,
+    "holdingFeePerParty": null
+  },
+  "transactions": {
+    "originDeployment": null,
+    "reactiveDeployment": null,
+    "destinationDeployment": null,
+    "bindCoordinator": null
+  },
+  "notes": "Schema-only template. No contract address, public receipt, gas budget, reserve, or finality observation is asserted."
+}

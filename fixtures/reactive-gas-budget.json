@@ -1,0 +1,638 @@
+{
+  "measurement": "canonical-solidity-gasleft",
+  "executionCap": "900000",
+  "provenance": "AUTHORIZED_FIXTURE",
+  "liveReadiness": "NOT_CLAIMED",
+  "budgets": [
+    {
+      "scenario": "golden-settlement",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737659",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "golden-settlement",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169883",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "golden-settlement",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "465278",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "golden-settlement",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "4",
+      "gasUsed": "197708",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "scheduled-half-pair",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737659",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "scheduled-half-pair",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169883",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "scheduled-half-pair",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "465240",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "scheduled-half-pair",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "4",
+      "gasUsed": "46419",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "scheduled-half-pair",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "5",
+      "gasUsed": "177992",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "early-open",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737659",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "early-open",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169883",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "early-open",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "462491",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "early-open",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "4",
+      "gasUsed": "396406",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "early-open",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "5",
+      "gasUsed": "46310",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "early-open",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "6",
+      "gasUsed": "319036",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "early-open",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "7",
+      "gasUsed": "153419",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "conflicting-close",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737659",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "conflicting-close",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169884",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "conflicting-close",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "462492",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "conflicting-close",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "4",
+      "gasUsed": "177760",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "conflicting-close",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "5",
+      "gasUsed": "104378",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "conflicting-close",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "6",
+      "gasUsed": "393616",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "under-margined-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737659",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "under-margined-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169884",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "under-margined-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "462492",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "under-margined-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "4",
+      "gasUsed": "177771",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "under-margined-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "5",
+      "gasUsed": "506391",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "under-margined-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "6",
+      "gasUsed": "48996",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "under-margined-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "7",
+      "gasUsed": "153686",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "partial-coverage",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737660",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "partial-coverage",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169886",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "partial-coverage",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "465294",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "partial-coverage",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "4",
+      "gasUsed": "197648",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "partial-coverage",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "5",
+      "gasUsed": "401519",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "partial-coverage",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "6",
+      "gasUsed": "321780",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "partial-coverage",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "7",
+      "gasUsed": "153812",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737660",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169885",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "462480",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "4",
+      "gasUsed": "177760",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "5",
+      "gasUsed": "506307",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "6",
+      "gasUsed": "153314",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "7",
+      "gasUsed": "51567",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "8",
+      "gasUsed": "46975",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "replay",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "9",
+      "gasUsed": "46375",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "gap-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737659",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "gap-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169884",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "gap-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "465423",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "gap-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "4",
+      "gasUsed": "177876",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "gap-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "5",
+      "gasUsed": "512016",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "gap-reopen",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "6",
+      "gasUsed": "153435",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "1",
+      "gasUsed": "737660",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "2",
+      "gasUsed": "169885",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "3",
+      "gasUsed": "465295",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "4",
+      "gasUsed": "177785",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "5",
+      "gasUsed": "512010",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "6",
+      "gasUsed": "153410",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "7",
+      "gasUsed": "465992",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "8",
+      "gasUsed": "178410",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "9",
+      "gasUsed": "512685",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "10",
+      "gasUsed": "154058",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "origin",
+      "ordinal": "11",
+      "gasUsed": "466608",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    },
+    {
+      "scenario": "bounded-random",
+      "operation": "SessionContinuityReactive.react",
+      "source": "destination-acknowledgement",
+      "ordinal": "12",
+      "gasUsed": "179058",
+      "executionCap": "900000",
+      "withinCap": true,
+      "provenance": "AUTHORIZED_FIXTURE"
+    }
+  ]
+}

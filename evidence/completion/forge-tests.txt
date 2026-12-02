@@ -1,0 +1,208 @@
+Compiling 2 files with Solc 0.8.29
+Solc 0.8.29 finished in 15.69s
+Compiler run successful with warnings:
+Warning (2018): Function state mutability can be restricted to view
+   --> src/destination/SessionBook.sol:527:5:
+    |
+527 |     function _validateEnvelope(AfterhoursTypes.CallbackEnvelope memory e, uint8 expectedAction)
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/AfterhoursLifecycle.t.sol:132:5:
+    |
+132 |     function _entryToRecord(Vm.Log memory entry, uint256 chainId_, bytes32 salt)
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/AfterhoursLifecycle.t.sol:153:5:
+    |
+153 |     function _conflictCloseRecord(
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+   --> test/AfterhoursLifecycle.t.sol:198:5:
+    |
+198 |     function _captureAck(bytes32 salt) internal returns (IReactive.LogRecord memory record) {
+    |     ^ (Relevant source part starts here and spans across multiple lines).
+
+
+Ran 4 tests for test/AfterhoursLifecycle.t.sol:AfterhoursLifecycleTest
+[PASS] testConflictBeforeAckBlocksRetryAndNextOpen() (gas: 3175672)
+[PASS] testDuplicateSourceLogIsIdempotent() (gas: 1078496)
+[PASS] testEntryOrderingAcrossSessions() (gas: 5563295)
+[PASS] testGoldenConservationDeficitCoverWithdrawAndNextOpen() (gas: 5284650)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 13.71ms (9.47ms CPU time)
+
+Ran 2 tests for test/CallbackRecovery.t.sol:CallbackRecoveryTest
+[PASS] testEquivalentOpenCallbackReplayHasNoSecondEffect() (gas: 2068878)
+[PASS] testRetryUsesOnlyStoredPayloadAndStopsAtLimitAndAck() (gas: 3530276)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.82ms (1.89ms CPU time)
+
+Ran 5 tests for test/integration/ReceiptSemantics.t.sol:ReceiptSemanticsTest
+[PASS] testCloseReplayAfterCoverageKeepsOriginalEconomicResult() (gas: 3629500)
+[PASS] testColdPairedCloseOpenAndReplayFitConservativeProxyModel() (gas: 4522276)
+[PASS] testOldCloseReplayAfterNewCloseCannotRegressEpochPointers() (gas: 5511712)
+[PASS] testOpenReplayAfterDepositKeepsOriginalEconomicResult() (gas: 1561899)
+[PASS] testReplayArrivingBeforeOriginalAckCannotRewriteCoordinatorDeficit() (gas: 4637263)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 15.87ms (11.73ms CPU time)
+
+Ran 1 test for test/DeploymentBinding.t.sol:DeploymentBindingTest
+[PASS] testCanBindCoordinatorWithoutDestinationBytecode() (gas: 4362350)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 538.92µs (403.88µs CPU time)
+
+Ran 2 tests for test/DestinationReorg.t.sol:DestinationReorgTest
+[PASS] testOrphanedAckDoesNotAdvanceTerminalState() (gas: 1609061)
+[PASS] testReorgBranchRequiresReproof() (gas: 2946879)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.27ms (1.41ms CPU time)
+
+Ran 1 test for test/integration/DivergenceSafeClose.t.sol:DivergenceSafeCloseTest
+[PASS] testOperatorSafeCloseAbortsWithoutReversingOrResuming() (gas: 2677538)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.37ms (1.56ms CPU time)
+
+Ran 9 tests for test/integration/Interleavings.t.sol:InterleavingsTest
+[PASS] testBoundedDeterministicRandom() (gas: 15874283)
+[PASS] testConflictingClose() (gas: 7317040)
+[PASS] testEarlyOpen() (gas: 7162172)
+[PASS] testGapReopen() (gas: 7123039)
+[PASS] testGoldenSettlement() (gas: 6187383)
+[PASS] testPartialCoverage() (gas: 8958081)
+[PASS] testReplay() (gas: 11900680)
+[PASS] testScheduledHalfPair() (gas: 5605574)
+[PASS] testUnderMarginedReopen() (gas: 8454533)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 46.06ms (43.30ms CPU time)
+
+Ran 1 test for test/integration/PairedCutoffWithdrawal.t.sol:PairedCutoffWithdrawalTest
+[PASS] testPairedCutoffCannotWithdrawCommittedMargin() (gas: 3907200)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 3.63ms (1.77ms CPU time)
+
+Ran 9 tests for test/integration/RecoveryBudgetBoundary.t.sol:RecoveryBudgetBoundaryTest
+[PASS] testRecoveryBudgetN0() (gas: 6503492)
+[PASS] testRecoveryBudgetN1() (gas: 7384768)
+[PASS] testRecoveryBudgetN2() (gas: 8253806)
+[PASS] testRecoveryBudgetN3() (gas: 9124650)
+[PASS] testRecoveryBudgetN4() (gas: 9997615)
+[PASS] testRecoveryBudgetN5() (gas: 10873713)
+[PASS] testRecoveryBudgetN6() (gas: 11751694)
+[PASS] testRecoveryBudgetN7() (gas: 12633358)
+[PASS] testRecoveryBudgetN8() (gas: 13466158)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 59.12ms (55.92ms CPU time)
+
+Ran 9 tests for test/ReferenceSession.t.sol:ReferenceSessionTest
+[PASS] testAuthorizedOpenAndClose() (gas: 643794)
+[PASS] testCannotSkipOrDuplicateSession() (gas: 370979)
+[PASS] testCloseMustUseOriginalCutoff() (gas: 367822)
+[PASS] testDuplicateCloseRejected() (gas: 635151)
+[PASS] testRecoveryIsByteIdenticalAndDoesNotAdvanceState() (gas: 534071)
+[PASS] testScheduledEarlyCloseRejected() (gas: 367273)
+[PASS] testUnscheduledEarlyClose() (gas: 631813)
+[PASS] testWrongReporterRejected() (gas: 31342)
+[PASS] testZeroHugePriceAndInvalidTimesRejected() (gas: 111377)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 1.40ms (1.02ms CPU time)
+
+Ran 6 tests for test/integration/SequencingHardening.t.sol:SequencingHardeningTest
+[PASS] testCloseBindsNextOpenToLastPrice() (gas: 2983877)
+[PASS] testCloseBindsNextOpenToNextRound() (gas: 2979767)
+[PASS] testCrossChainRegistrationDoesNotInspectRemoteBytecode() (gas: 3395836)
+[PASS] testDelayedOpenCannotActivateExpiredSession() (gas: 2974919)
+[PASS] testFirstRequestTimestampMatchesArrival() (gas: 1658086)
+[PASS] testInsolventCloseWithholdsOpenUntilExplicitResume() (gas: 5592314)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 8.80ms (5.49ms CPU time)
+
+Ran 14 tests for test/integration/ReadinessRecovery.t.sol:ReadinessRecoveryTest
+[PASS] testForgedReadinessCannotReleaseOpen() (gas: 5028884)
+[PASS] testNewerNotReadySnapshotInvalidatesOlderReady() (gas: 5305548)
+[PASS] testPreReadyOwnerAttemptsDoNotConsumeBudget() (gas: 4851256)
+[PASS] testReadinessAckOpenPermutationAOR() (gas: 4863156)
+[PASS] testReadinessAckOpenPermutationARO() (gas: 4811906)
+[PASS] testReadinessAckOpenPermutationOAR() (gas: 4866438)
+[PASS] testReadinessAckOpenPermutationORA() (gas: 4863199)
+[PASS] testReadinessAckOpenPermutationRAO() (gas: 4811676)
+[PASS] testReadinessAckOpenPermutationROA() (gas: 4856285)
+[PASS] testReadinessIsNotFinancialLockAndNewerSnapshotDoesNotDuplicateRequest() (gas: 5849849)
+[PASS] testReadinessJoinReleasesPositiveDeficitOpenWithoutOwner() (gas: 5746813)
+[PASS] testReadinessReactFitsReactiveGasCeiling() (gas: 4775653)
+[PASS] testSameVersionConflictBlocksLaterRecovery() (gas: 4880406)
+[PASS] testSuccessfulOpenAndActiveDepositDoNotReviseOldClose() (gas: 5076787)
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 32.81ms (30.57ms CPU time)
+
+Ran 15 tests for test/SessionBook.t.sol:SessionBookTest
+[PASS] testCallbackGuardsAndReplay() (gas: 5465733)
+[PASS] testCloseWithDeficitAndCoverage() (gas: 4363806)
+[PASS] testDirectDonationIsNotSpendable() (gas: 4062946)
+[PASS] testFeeClaimIsWithdrawableAfterCoverage() (gas: 13952328)
+[PASS] testFeeWithdrawalBlockedWhileSessionActive() (gas: 14416557)
+[PASS] testFreezeCutoffTombstonesExactUnmatchedRecovery() (gas: 3579337)
+[PASS] testInstrumentSubstitutionRejected() (gas: 2791353)
+[PASS] testNativeFundsCanBeSentDirectlyAndRetained() (gas: 62124)
+[PASS] testOnlyProviderCanInvokePay() (gas: 32673)
+[PASS] testOrderAuthorizationRejectsWrongPartySideNonceSignatureAndStaleEpoch() (gas: 5779978)
+[PASS] testOrderCutoffBlocksLateOrder() (gas: 2070285)
+[PASS] testProviderCanPayOneWeiFromDirectFunding() (gas: 72283)
+[PASS] testProviderCanPayZeroWithoutTransfer() (gas: 40984)
+[PASS] testScheduledHalfPairClosesWithoutDebit() (gas: 3341811)
+[PASS] testUnderMarginedOpenRetry() (gas: 5405105)
+Suite result: ok. 15 passed; 0 failed; 0 skipped; finished in 31.91ms (29.52ms CPU time)
+
+Ran 7 tests for test/SessionContinuityReactive.t.sol:SessionContinuityReactiveTest
+[PASS] testAckRetainsSourceProvenance() (gas: 2525753)
+[PASS] testConflictAfterAckRetainsEffectButWithholdsNextOpen() (gas: 4731423)
+[PASS] testConflictBeforeAckDisputesWithoutAdvancingNextOpen() (gas: 4797222)
+[PASS] testConflictedAcknowledgedOpenBlocksCloseNextOpenAndCoveredResume() (gas: 4090822)
+[PASS] testEarlyOpenWithheldUntilCloseAck() (gas: 5430944)
+[PASS] testEquivalentOriginRecoveryDoesNotDuplicateCallback() (gas: 2180218)
+[PASS] testReactExecutionGasBelowReleaseCeiling() (gas: 4070818)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 12.78ms (10.71ms CPU time)
+
+Ran 5 tests for test/SessionMath.t.sol:SessionMathTest
+[PASS] testConservationFuzz(uint256,uint256,uint256) (runs: 256, μ: 3241, ~: 3282)
+[PASS] testFeeClaimIsConserved() (gas: 1984)
+[PASS] testGoldenDeficit() (gas: 2197)
+[PASS] testSolventOppositePnl() (gas: 2077)
+[PASS] testSymmetricRounding(uint256,uint256,uint256) (runs: 256, μ: 2339, ~: 2310)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 11.07ms (10.74ms CPU time)
+
+Ran 4 tests for test/invariant/SessionBookInvariants.t.sol:SessionBookInvariantsTest
+[PASS]
+SessionBookInvariantsTest invariants:
+[PASS] invariant_callbacksAndPartySurfaceAreAuthorized
+[PASS] invariant_conservationAndBacking
+[PASS] invariant_coverOnlyReconstitutesEscrow
+[PASS] invariant_deficitBlocksWithdrawals
+[PASS] invariant_exactPairEconomicsOnly
+[PASS] invariant_onlyFixedPartiesAndSignatures
+[PASS] invariant_openAndFreezeStayConsistent
+[PASS] invariant_replayIsIdempotent
+ SessionBookInvariantsTest invariants (runs: 64, calls: 3072, reverts: 0)
+
+╭---------------------------+--------------------+-------+---------+----------╮
+| Contract                  | Selector           | Calls | Reverts | Discards |
++=============================================================================+
+| SessionBookInvariantsTest | closeSessionFuzz   | 223   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | coverFuzz          | 231   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | depositLong        | 209   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | depositShort       | 229   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | freezeCutoffFuzz   | 217   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | openSessionFuzz    | 227   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | orderProbe         | 655   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | outsiderProbe      | 219   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | replayLast         | 193   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | withdrawFeesFuzz   | 220   | 0       | 0        |
+|---------------------------+--------------------+-------+---------+----------|
+| SessionBookInvariantsTest | withdrawMarginFuzz | 449   | 0       | 0        |
+╰---------------------------+--------------------+-------+---------+----------╯
+
+[PASS] test_OutsidePartiesCannotReadAccountingSurfaceAsWrite() (gas: 153581)
+[PASS] test_PairedCloseDeficitCoverAndReplay() (gas: 3152875)
+[PASS] test_UnpairedCloseAndReplayConserveClaims() (gas: 1874647)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 830.50ms (824.72ms CPU time)
+
+Ran 16 test suites in 959.55ms (1.08s CPU time): 94 tests passed, 0 failed, 0 skipped (94 total tests)

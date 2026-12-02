@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-23",
+  "provenance": "PUBLIC_TESTNET",
+  "status": "REPLAY_PASS",
+  "receiptsIndependentlyVerified": 46,
+  "contracts": {
+    "baseSepolia": {
+      "chainId": 84532,
+      "origin": "0x6D9ea9E5a932088eceC35F24917Bb21E60c6C9e0"
+    },
+    "reactiveLasna": {
+      "chainId": 5318007,
+      "coordinator": "0x47ba1994186C66E5Dc291E0078e40a658baAa875"
+    },
+    "unichainSepolia": {
+      "chainId": 1301,
+      "book": "0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5",
+      "collateral": "0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d"
+    }
+  },
+  "reactGas": {
+    "cap": 900000,
+    "firstOpen": 395909,
+    "maxObserved": 451468,
+    "observations": {
+      "open1": 395909,
+      "close1": 416245,
+      "open2": 451468,
+      "close2": 425673,
+      "open3ResumeOnly": 120355
+    }
+  },
+  "sessions": {
+    "1": {
+      "outcome": "TIMEOUT_CLOSED_UNPAIRED",
+      "open": {
+        "origin": "0x65288c7b5090b1e8e0baa4c4846d5c1e85647a47382c558cdc0b7a9498edab2c",
+        "reactiveRequest": "0xb243ba50fcf9e97347660117b655f77f74cd389b20536cd3c3468e725472c364",
+        "destinationAcknowledgement": "0x923400f51da543912cb1a12200e5266d3c12e9ed0e2e6351bc01bed7d41c03dd",
+        "reactiveAcknowledgement": "0x46541f6c15cda2a6edd078b72952f4ac5cde28a101ec00b0099d3409e4bfb880"
+      },
+      "close": {
+        "reason": "SCHEDULED",
+        "origin": "0x03774b930b4d0deb4b156206c5fc7d3b0b1431f481f1c8bb99139f95080058da",
+        "reactiveRequest": "0x438cf4fef953591a03565e2eb85c9ad5f250ee13387b505d985f6211aec05b4b",
+        "destinationAcknowledgement": "0x483283eb885222c824010d910b6878087facd6ea4972a258e7b3fbedff4751bb",
+        "reactiveAcknowledgement": "0x7cf9ca99969816d7b67544b5b91b9cac3dc50f6b52ba61a598aa66e15d099457"
+      },
+      "deficitAfterClose": "0"
+    },
+    "2": {
+      "outcome": "GOLDEN_SETTLED_WITHDRAWN_AND_COVERED",
+      "openRound": 3,
+      "closeRound": 4,
+      "open": {
+        "origin": "0x379b1b80c076baa77ff1053e3247bd3c66aab42033e3c43d7cec1a72a4d4f583",
+        "reactiveRequest": "0x8788f93587e9f92f9777f2db795ffba1d8ad78e034206029e401fa7404a237cb",
+        "destinationAcknowledgement": "0xaff240124bc91f87f590bdf4beb94b5f0cb2fbcaecfa9f2519edee880dd318c7",
+        "reactiveAcknowledgement": "0x48ee220fc88a521ccced2936881c52ddd4ff63491e1ef64630bb35c9e18df1fb"
+      },
+      "orders": {
+        "long": "0xf2dcaca98228164369ee97db64a9d71e3a70ef5302fed70be247e18b01ff2f80",
+        "short": "0xcf180859b1a17b4689b8f2f5bf6ed5650ac16c8657994b1e501630007ec9c18e",
+        "slot": "0xa38c6e6f423e45f5d1f5652db042a76589004124fba189415872a927c2b81e91",
+        "paired": true
+      },
+      "close": {
+        "reason": "UNSCHEDULED_EARLY",
+        "price": "205000000000000000000",
+        "origin": "0x4a06e7cbaa2188cd9c85d6b361c12263ec615d4e8a61e611a1d8a8943ca6c33a",
+        "reactiveRequest": "0x9ede88e3f1118ee7363f8ec65c85645e819d7bd6b1f2647e6192c48d0b67562a",
+        "destinationAcknowledgement": "0x7a6fd46d16012458f189d3d8018f85c2c09442cb5e5ee05db3750cfc1a6934fa",
+        "reactiveAcknowledgement": "0x04dce90eaf6b239d05c8488b649378f3e779c8223cee7dc59dc976af4652850b",
+        "longClaim": "205000000000000000000",
+        "shortClaim": "0",
+        "feeClaim": "0",
+        "accountedEscrow": "200000000000000000000",
+        "outstandingDeficit": "5000000000000000000"
+      },
+      "coverDeficit": "0x86d02fde5b01df63e33f6393c7d941dd1170a94a3421a305231811feee34f1c4",
+      "withdrawLong205": "0x4e07ac66ff4082664e0d85fb9c610d0e58899571f950efe15651c688cce0837f"
+    },
+    "3": {
+      "outcome": "ACTIVE_AFTER_EXPLICIT_COVERAGE_RESUME",
+      "round": 5,
+      "basis": "205000000000000000000",
+      "freshLongMargin": "50000000000000000000",
+      "freshShortMargin": "50000000000000000000",
+      "longDeposit": "0x9414670e11dba721a71d6d82c8085f8708ac18657c9db5971fdb31aa43d1288d",
+      "shortDeposit": "0xb2e15e58d93f79d767625d238542630aefb92d892789ec6da1931e048a7521c3",
+      "originOpen": "0x220cfde08dab3ae7ef25a7a245c162c3b59656c786bca6cdc9c5efaf8a50bedf",
+      "resumeAfterCoverage": "0x2046ac6391260817297bba0811fff5204b6f656b87497745c586008b532733f0",
+      "destinationAcknowledgement": "0x8b4f8315212e9f48ea53778643657772291dda7084d5c0a344628c374d909b39",
+      "reactiveAcknowledgement": "0x5effc0592e080c88080d3bb44ce21ecb8e93a71042ff6b1252928dfd85d6f9ff",
+      "outstandingDeficit": "0"
+    }
+  },
+  "claimLimits": [
+    "Session 1 missed its order cutoff and was closed unpaired; no orders were submitted for it.",
+    "Session 2 used the valid unscheduled early-close path at 205, not a scheduled cutoff close.",
+    "Session 3 required the explicit resumeOpenAfterCoverage path after the session-2 deficit was covered.",
+    "Replay evidence was verified; the deployed UI was not exercised.",
+    "All assets and networks are public testnets; MockUSD has no production value."
+  ]
+}

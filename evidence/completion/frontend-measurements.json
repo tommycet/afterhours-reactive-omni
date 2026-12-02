@@ -1,0 +1,46 @@
+{
+  "viewportChecks": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "drawing": {
+        "x": 145,
+        "y": 316.734375,
+        "width": 650.828125,
+        "height": 335.578125
+      }
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "drawing": {
+        "x": 37,
+        "y": 290.203125,
+        "width": 331,
+        "height": 170.671875
+      }
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "drawing": {
+        "x": 33,
+        "y": -81.984375,
+        "width": 324,
+        "height": 167.0625
+      }
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "drawing": {
+        "x": 33,
+        "y": -65.09375,
+        "width": 254,
+        "height": 130.96875
+      }
+    }
+  ],
+  "pageErrors": [],
+  "reducedMotion": true
+}

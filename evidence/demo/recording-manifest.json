@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "sourceArtifact": "evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json",
+  "sourceSha256": "2a004a477da668652bf8cbc402460c6ec5ac5d637240e772a83eb2a2e50b2dfb",
+  "output": "web/public/demo/afterhours-demo.mp4",
+  "outputSha256": "23139d33308b3e49bba70764e68e2fa55d6c7bee2b8ca54bf83b1e2689f8bd7e",
+  "outputBytes": 2056203,
+  "durationSeconds": 160,
+  "targetDurationSeconds": 160,
+  "codec": "h264",
+  "pixelFormat": "yuv420p",
+  "width": 1280,
+  "height": 720,
+  "frameRate": 30,
+  "audio": false,
+  "browser": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "deviceScaleFactor": 1
+  },
+  "baseUrl": "local static production build",
+  "captureLayout": "Unmodified production layout; content-heavy sections expand intrinsically without viewport overflow.",
+  "slides": [
+    {
+      "file": "01-intro.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "02-hero.png",
+      "durationSeconds": 10
+    },
+    {
+      "file": "03-six.png",
+      "durationSeconds": 6
+    },
+    {
+      "file": "04-close-receipts.png",
+      "durationSeconds": 10
+    },
+    {
+      "file": "05-open-receipts.png",
+      "durationSeconds": 10
+    },
+    {
+      "file": "06-lineage.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "07-open5-evidence.png",
+      "durationSeconds": 11
+    },
+    {
+      "file": "08-accounting.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "09-measurement.png",
+      "durationSeconds": 11
+    },
+    {
+      "file": "10-paired-orders.png",
+      "durationSeconds": 8
+    },
+    {
+      "file": "11-close4-evidence.png",
+      "durationSeconds": 9
+    },
+    {
+      "file": "12-order-lab.png",
+      "durationSeconds": 7
+    },
+    {
+      "file": "13-payload.png",
+      "durationSeconds": 3
+    },
+    {
+      "file": "14-refusal.png",
+      "durationSeconds": 6
+    },
+    {
+      "file": "15-historical-deficit.png",
+      "durationSeconds": 11
+    },
+    {
+      "file": "16-historical-loop.png",
+      "durationSeconds": 9
+    },
+    {
+      "file": "17-scope.png",
+      "durationSeconds": 9
+    },
+    {
+      "file": "18-limits.png",
+      "durationSeconds": 9
+    },
+    {
+      "file": "19-close.png",
+      "durationSeconds": 8
+    }
+  ],
+  "verification": {
+    "ffprobe": true,
+    "fullDecode": true,
+    "under180Seconds": true
+  },
+  "reproduce": [
+    "bun run build",
+    "node web/scripts/record-demo.mjs"
+  ],
+  "publishPath": "demo/afterhours-demo.mp4"
+}
