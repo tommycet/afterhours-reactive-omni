@@ -8,7 +8,7 @@ AFTERHOURS is a prototype for trading systems that run across blockchains. It ke
 
 [![AFTERHOURS overview showing the close instruction, Reactive coordination, and settlement confirmation across three test networks](web/public/demo/afterhours-demo-narrated-poster.jpg)](https://afterhours-omni.surge.sh/demo/)
 
-**Project status:** built for the Reactive Omni Buildathon, using test tokens and an authorized source of test events. The November public transactions prove the earlier close/open workflow. The current immutable-receipt and recovery-readiness extensions are covered by local contract tests; those older transactions do not prove deployment of the extensions. See [release status](docs/submission-ready-2026-12-02.md).
+**Project status:** built for the Reactive Omni Buildathon, using test tokens and an authorized source of test events. The November public transactions prove the earlier close/open workflow. The current immutable-receipt and recovery-readiness extensions are covered by local contract tests; those older transactions do not prove deployment of the extensions. See [verification and evidence](evidence/completion/verification.md).
 
 ## Why this exists
 
@@ -133,7 +133,7 @@ bun run test:e2e:install
 bun run test:e2e
 ```
 
-The browser suite builds and serves the production app on port `4173`. See the [acceptance map](docs/acceptance.md) for test-to-requirement coverage. Retained verification includes **94 Solidity tests, 144 frontend tests, and 13 browser cases against the hosted app**; see the [dated release record and logs](docs/submission-ready-2026-12-02.md) for their exact scope.
+The browser suite builds and serves the production app on port `4173`. See the [acceptance map](docs/acceptance.md) for test-to-requirement coverage. Retained verification includes **94 Solidity tests, 144 frontend tests, and 13 browser cases against the hosted app**; see the [dated verification record and logs](evidence/completion/verification.md) for their exact scope.
 
 ## Repository map
 
@@ -158,7 +158,7 @@ The browser suite builds and serves the production app on port `4173`. See the [
 | Map failure cases to executable tests | [Acceptance map](docs/acceptance.md) |
 | Understand acknowledgement and finality limits | [Finality boundaries](docs/finality.md) |
 | Plan a funded public run | [Operator runbook](docs/public-operator-runbook.md) |
-| Check release evidence and remaining work | [Submission readiness](docs/submission-ready-2026-12-02.md) |
+| Check the test evidence and its scope | [Verification record](evidence/completion/verification.md) |
 
 ## Scope and limits
 

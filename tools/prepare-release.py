@@ -8,12 +8,11 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = (
-    "README.md", "SUBMISSION.md", "DEMO_SCRIPT.md", "VIDEO_SCRIPT.md", "LICENSE",
+    "README.md", "LICENSE",
     "Makefile", "package.json", "bun.lock", "foundry.toml", "remappings.txt",
     "tsconfig.json", "vite.config.ts", "vercel.json", "echidna.yaml",
     "slither.config.json", ".gitignore", ".env.example", ".env.production",
     "web/index.html", "web/playwright.config.ts", "web/vite-env.d.ts",
-    "research/iteration-9/novelty-demand.md",
     "research/iteration-9/timing-observation.json",
 )
 TREES = (

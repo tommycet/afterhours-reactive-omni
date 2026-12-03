@@ -1,66 +1,39 @@
-# AFTERHOURS verification — December 2, 2026
+# Verification and evidence
 
-This is the earlier completion record, not a blanket verification of subsequent changes. Its
-`source-hashes.json` still matches 20 of 22 current inputs; `App.tsx` and `styles.css` changed later.
-The approved narrated recording separately pins those current frontend inputs. Preserve the old
-hashes/logs and use [the fresh judging audit](../../docs/judging-audit-2026-12-02.md) for current
-source identity, commands, public-link status and the current 154.246-second MP4.
+This index links retained executions and their reproduction commands. The local test results below
+were recorded on December 2, 2026 against their captured source. They are dated observations, not a
+claim that every later documentation change reran the application or deployed new contracts.
 
-Current local source implements immutable settlement receipts and close-bound economic readiness.
-The retained November public transactions describe the earlier deployed source. They are not evidence
-that these extensions were deployed. No DoraHacks Build or submission was created by this continuation.
+The current immutable-receipt/readiness mechanism is locally tested. The November public receipts
+prove the earlier deployed close/open route; they do not prove deployment of the recovery extension.
+See [recovery semantics](../../docs/recovery-mechanism.md) and the
+[integrator guide](../../docs/integrator-guide.md).
 
-## Results
+## Retained checks
 
-| Check | Result | Retained evidence |
+| Check | Recorded result | Evidence |
 |---|---|---|
-| Solidity unit, fuzz and invariant suites | 94 passed, 0 failed | [Forge output](forge-tests.txt) |
-| Canonical Solidity event interleavings | All 9 scenarios passed | `fixtures/golden-traces.json` |
-| Experiment parser, including semantic rejection and Git-free provenance | 20 passed, 0 failed | `tools/recovery-budget.test.mjs` |
-| Receipt correlation and timing | 14 passed, 0 failed | `tools/correlation.test.mjs`, `tools/timing.test.mjs` |
-| Deployment-capture validation | 11 passed, 0 failed | `bun test tools/capture-deployment.test.mjs` |
-| UI units | 144 passed, 0 failed | [UI output](ui-tests.txt) |
-| TypeScript | Passed | [Typecheck output](typecheck.txt) |
-| Production build | Passed | [Build output](build.txt) |
-| Chromium production browser tests | 13 passed, 0 failed | [Browser output](browser-tests.txt) |
-| Rendered desktop/mobile | Zero horizontal overflow at 1440, 768, 390 and 320 pixels; no page errors | [Measurements](frontend-measurements.json), `hero-*.png`, `recovery-*.png` |
-| Narrated demo | 154.03 seconds; 1920×1080 H.264/AAC; continuous app capture, captions and full decode | `evidence/demo/recording-manifest-narrated.json`, `narrated-demo-20261202/` |
-| Clean source export | 94 Forge tests, all 9 harness scenarios, 14 timing/correlation tests, 144 UI tests, typecheck and build passed | `clean-export-*.txt` |
-| Earlier public assets and captioned video | Historical snapshot check only; does not establish publication of the later narrated MP4 or frontend | [Dated public verification](public-release.json) |
-| Independent correctness/claim review | Both concrete review findings corrected; no additional blocker found | [Review and scoped re-review](review.md) |
+| Solidity unit, fuzz and invariant suites | 94 passed, 0 failed | [Forge log](judging-20261202/forge-full.log) |
+| Canonical Solidity event interleavings | All 9 scenarios passed | [Protocol log](judging-20261202/clean-protocol.log), [trace bundle](../../fixtures/golden-traces.json) |
+| Recovery-budget parser | 20 passed, 0 failed | [Parser log](submission-ready-20261202/usefulness-sources/recovery-budget-parser.log) |
+| Receipt correlation and timing | 14 passed, 0 failed | [Tool log](correlation-tests.txt) |
+| Deployment-capture validation | 11 passed, 0 failed | [Capture log](capture-tests.txt) |
+| Frontend unit tests | 144 passed, 0 failed | [Unit log](judging-20261202/clean-unit.log) |
+| TypeScript and production build | Passed | [Typecheck log](judging-20261202/craft-typecheck.log), [build log](judging-20261202/production-build.log) |
+| Hosted Chromium browser tests | 13 passed, 0 failed | [Browser log](submission-ready-20261202/public-browser-tests.log) |
+| Rendered desktop and phone views | No horizontal overflow at tested widths | [Measurements](frontend-measurements.json), [visual checks](judging-20261202/visual-qa.json) |
+| Narrated demo | 154.246 seconds, 1920×1080 H.264/AAC, captions and full decode | [Recording manifest](../demo/recording-manifest-narrated.json), [decode log](judging-20261202/video-decode.log) |
+| Hosted media and entry files | Public downloads matched the recorded release | [Byte verification](submission-ready-20261202/permanent-public-verification.json), [video playback](submission-ready-20261202/permanent-playback.json) |
 
-Source identity for this earlier check is retained in [source-hashes.json](source-hashes.json).
-Later checks have their own snapshot linked from the current judging audit. Git HEAD alone is
-insufficient: the original working checkout contained inherited uncommitted changes.
+The [source snapshot](judging-20261202/source-snapshot.json) and
+[clean-clone checks](judging-20261202/clean-clone-checks.json) retain the identity and scope of those
+runs. Historical snapshots may name internal notes removed from the current tree; the corresponding
+versions remain in Git history. [SOURCE-MANIFEST.json](../../SOURCE-MANIFEST.json) describes the
+current exported files. Matching a manifest establishes byte consistency, not publisher authenticity.
 
-## What changed and what the experiment proves
+## Reproduce locally
 
-Replaying a settlement preserves its original claims, escrow and deficit. A historical close cannot
-rewind the newest-close pointer. Coverage and margin repair publish separate, versioned readiness
-bound to the exact close. Close ACK, next-open evidence and an unconflicted ready revision must all
-join before the first positive-deficit recovery request. Owner resume and generic open retry cannot
-spend a request before readiness. A successful open cannot publish a new revision for the old close.
-
-[The nine-run experiment](recovery-budget.json) and its [raw Forge log](recovery-budget.json.forge.log)
-first reject eight pre-ready owner attempts without growing the callback counter. It then measures
-0–8 **withdrawal-after-ready delivery failures** against the current source. Zero through seven
-failed deliveries leave room for a fresh request after repair. Eight exhaust the total request cap;
-the same stored payload still succeeds in the local configured-proxy redelivery control. This does
-not establish transport redelivery, automatic retry, permanent irrecoverability or public liveness.
-
-The parser rejects contradictory outcomes, missing rows, mutated payload identity, wrong selectors,
-unbacked collateral and an impossible `InsufficientMargin` result with zero required margin.
-Source hashes are mandatory before and after execution; archive runs explicitly record unavailable
-Git metadata instead of inventing a commit.
-
-## Gas scope
-
-The cold-storage local proxy model reserves 100,000 from a 500,000 outer gas frame and uses normal
-call forwarding. Measured outer-call consumption was 295,955 for open, 362,957 for paired
-positive-deficit close, and 59,149 for replay. [Gas output](gas-model.txt) records the test.
-This is an explicit local model, not a certification of public proxy billing parameters or live delivery.
-
-## Reproduce
+Follow the [README setup](../../README.md#local-verification), then run from the repository root:
 
 ```sh
 make deps
@@ -71,19 +44,40 @@ bun test tools/capture-deployment.test.mjs
 bun run typecheck
 bun run test
 bun run build
+bun run test:e2e:install
 bun run test:e2e
-node tools/run-recovery-budget.mjs /tmp/afterhours-fresh-budget.json
-node web/scripts/record-demo.mjs
 ```
 
-The experiment refuses to overwrite an existing result or raw-log path. Use a fresh output path.
-`tools/prepare-release.py` exports source and retained evidence without sessions, wallets, caches or
-unrelated research dumps. Dependency commits are pinned by `Makefile` and JavaScript packages by
-`bun.lock`. Published-source and clean-export verification are recorded in the release handoff.
+For a fresh nine-run recovery-budget artifact:
 
-## Submission preparation
+```sh
+node tools/run-recovery-budget.mjs /tmp/afterhours-fresh-budget.json
+```
 
-[Organizer answers](../../docs/organizer-answers.md) contain the actual deployment addresses,
-full-loop transaction hashes, timing method and engineering answer. Personal history and discovery
-source remain owner inputs. The existing public loop measured 382 seconds including 376 seconds
-of operator work; local readiness results do not replace that public timing record.
+Choose a new output path: the runner refuses to overwrite an existing result or raw-log file.
+The [reproducibility guide](../../docs/reproducibility.md) covers focused tests, toolchain details,
+and optional analysis. [The acceptance map](../../docs/acceptance.md) links requirements to tests.
+
+## What the recovery experiment proves
+
+[The nine-run artifact](recovery-budget.json) and [raw Forge log](recovery-budget.json.forge.log)
+exercise zero through eight withdrawal-after-ready delivery failures. Pre-ready owner attempts
+cannot consume requests. Zero through seven failed deliveries leave room for a fresh request after
+repair. Eight exhaust the request cap; the stored payload still succeeds in the local configured-proxy
+redelivery control. This is a local model, not proof of public transport redelivery or public liveness.
+
+The [gas log](gas-model.txt) records a cold-storage local proxy model with a 500,000 outer gas frame
+and 100,000 reserve. Its measurements are not certified public proxy billing parameters.
+
+## Public execution
+
+The [November 25 execution report](../live/20261125/paired-cutoff/execution-report.md) correlates six
+forward transactions. The [ACK-return supplement](../live/20261130/ack-return.md) retains the two
+returning Lasna acknowledgements. The full recorded cycle took **382 seconds including 376 seconds
+of operator work**; the separate 3-second close and open legs do not establish a six-second full loop.
+Independent chain clocks and safe observations do not establish finality or a latency guarantee.
+
+A new public recovery experiment requires a fresh current-source deployment, explicit funding and
+signing, and a recovery-aware verifier. See the [deployment guide](../../docs/deployment.md) and the
+[recorded read-only recovery preflight](submission-ready-20261202/recovery-preflight.md). No new
+public recovery execution is claimed by the local tests or this documentation cleanup.

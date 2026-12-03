@@ -4,13 +4,13 @@
 
 **PASS for the scoped three-chain replay.** Base Sepolia origin events were processed by Reactive Lasna, executed on Unichain Sepolia, and reconciled back on Lasna. The paired session settled from `100` to `205`, produced and covered a `5e18` deficit, withdrew the long claim, and opened the next session at `205` with fresh margins.
 
-Machine-readable evidence: [`../evidence/live/20261123/summary.json`](../evidence/live/20261123/summary.json). Raw receipts, event logs, typed orders, and timestamps are in [`../evidence/live/20261123/`](../evidence/live/20261123/).
+Machine-readable evidence: [`../evidence/live/20261123/summary.json`](https://github.com/tommycet/afterhours-reactive-omni/blob/main/evidence/live/20261123/summary.json). Raw receipts, event logs, typed orders, and timestamps are in [`../evidence/live/20261123/`](https://github.com/tommycet/afterhours-reactive-omni/tree/main/evidence/live/20261123/).
 
 ## 2026-11-25 follow-up — accepted paired scheduled cutoff
 
 The 2026-11-23 replay remains historical evidence with three distinct paths: session 1 was scheduled but unpaired; session 2 was paired but used an early close and incurred a covered `5e18` deficit; session 3 used the owner-gated coverage resume. The new accepted observation is separate: the matched session-4 pair was closed at its scheduled cutoff (reason `1`, effective time and cutoff `1795598548`) and session 5 opened only after the exact close acknowledgement.
 
-Canonical evidence: [`execution-report.md`](../evidence/live/20261125/paired-cutoff/execution-report.md) and [`paired-scheduled-loop-measured.json`](../evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json).
+Canonical evidence: [`execution-report.md`](https://github.com/tommycet/afterhours-reactive-omni/blob/main/evidence/live/20261125/paired-cutoff/execution-report.md) and [`paired-scheduled-loop-measured.json`](https://github.com/tommycet/afterhours-reactive-omni/blob/main/evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json).
 
 | Step | Chain | Accepted transaction | Transition |
 |---:|---|---|---|

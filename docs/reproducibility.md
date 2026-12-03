@@ -2,18 +2,11 @@
 
 ## Scope and evidence status
 
-These commands operate on the checked-out source and vendored Solidity dependencies. They require no RPC endpoint, faucet, private key, public-chain funds, browser, or deployed contract. CI in `.github/workflows/ci.yml` is manual-dispatch and self-hosted only, with no hosted runner, checkout/upload action, secret, deployment or spend step; it has not been presented as a remote or public run.
+These commands operate on the checked-out source and vendored Solidity dependencies. They require no RPC endpoint, faucet, private key, public-chain funds, browser, or deployed contract. The optional self-hosted workflow is an example at `docs/ci/local-verification.yml.example`; no installed hosted workflow or public CI run is implied.
 
 Current immutable-receipt/readiness semantics are in [recovery mechanism](recovery-mechanism.md).
 Use [completion verification](../evidence/completion/verification.md) for current-source commands,
 logs and source identity. The observations below are historical and do not certify the current tree.
-
-Observed on this checkout on 2026-11-23:
-
-- `make test-local` passed 66 Foundry tests, all nine canonical interleavings and 14 receipt-correlation/timing tool tests. The command log is `evidence/local/iteration-4-test-local.log`.
-- Typecheck, 47 Vitest tests, four production Playwright tests and the production build passed. Their logs are `evidence/local/iteration-4-{typecheck,unit,e2e,build}.log`.
-- Seven manifest regressions prove valid nine-trace acceptance and typed rejection of missing, malformed, wrong-source, wrong-byte-count and wrong-digest manifests, plus unavailable Web Crypto. Production Chromium observations and screenshot paths are recorded in `research/iteration-4-verification.md`.
-- `slither` and `echidna` were not run in this iteration; no analyzer output or successful campaign is claimed. Their earlier installation status is retained below as historical context, not a current probe.
 
 Record the exact toolchain before comparing findings:
 
@@ -46,7 +39,7 @@ forge test --offline --match-path 'test/invariant/*.t.sol' \
 forge test --offline --match-path 'test/invariant/*.t.sol' \
   --match-test test_UnpairedCloseAndReplayConserveClaims -vvv
 
-# Whole local suite, including work owned by the other implementation agents.
+# Whole local suite.
 forge test --offline
 ```
 
@@ -74,7 +67,7 @@ slither . --config-file slither.config.json
 
 The configuration forces Foundry compilation, filters vendor/test/generated paths, excludes only naming and compiler-version detectors, and uses `fail_on: high`. Analyze reported findings in real source rather than deleting them from the filter. Static analysis has no RPC, secret or faucet requirement.
 
-## UI/type checks when package files exist
+## Frontend checks
 
 The current `package.json` provides `typecheck`, `test`, `build`, and separate Playwright commands. After installing package dependencies locally:
 
@@ -109,4 +102,4 @@ bun run test:e2e:install   # downloads Chromium and may require host browser lib
 bun run test:e2e           # also needs the web server configured by web/playwright.config.ts
 ```
 
-A headless browser does not provide RPC or on-chain evidence. A live deployment/finality proof has additional requirements: operator-supplied RPC access, a funded chain signer, gas, source and destination transaction/log verification, and independent finality evidence. Faucet use is an optional external service for such a separate rehearsal, never a prerequisite for these local gates and never recorded as deployment success. See `docs/deployment.md`, `docs/finality.md`, and `evidence/README.md` for those owners' procedures and evidence boundaries.
+A headless browser does not provide RPC or on-chain evidence. A live deployment/finality proof has additional requirements: operator-supplied RPC access, a funded chain signer, gas, source and destination transaction/log verification, and independent finality evidence. Faucet use is an optional external service for such a separate rehearsal, never a prerequisite for these local gates and never recorded as deployment success. See the [deployment guide](deployment.md), [finality boundaries](finality.md), and [verification index](../evidence/completion/verification.md) for the separate procedures and evidence scope.
