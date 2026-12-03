@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-02T20:14:48.749Z",
+  "results": [
+    {
+      "target": "local-production",
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "heading": "Finish the old round.Then start the next.",
+      "pageErrors": [],
+      "screenshots": [
+        "local-hero-1440.png",
+        "local-recovery-1440.png"
+      ]
+    },
+    {
+      "target": "local-production",
+      "width": 768,
+      "viewport": 768,
+      "document": 768,
+      "heading": "Finish the old round.Then start the next.",
+      "pageErrors": [],
+      "screenshots": [
+        "local-hero-768.png",
+        "local-recovery-768.png"
+      ]
+    },
+    {
+      "target": "local-production",
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "heading": "Finish the old round.Then start the next.",
+      "pageErrors": [],
+      "screenshots": [
+        "local-hero-390.png",
+        "local-recovery-390.png"
+      ]
+    },
+    {
+      "target": "local-production",
+      "width": 320,
+      "viewport": 320,
+      "document": 320,
+      "heading": "Finish the old round.Then start the next.",
+      "pageErrors": [],
+      "screenshots": [
+        "local-hero-320.png",
+        "local-recovery-320.png"
+      ]
+    },
+    {
+      "target": "public-site",
+      "status": 200,
+      "width": 1440,
+      "viewport": 1440,
+      "document": 1440,
+      "heading": "Finish the old round.Then start the next.",
+      "scripts": [
+        "https://afterhours-omni.surge.sh/assets/index-DVjLmGXw.js"
+      ],
+      "pageErrors": [],
+      "screenshots": [
+        "public-hero-1440.png"
+      ]
+    },
+    {
+      "target": "public-site",
+      "status": 200,
+      "width": 390,
+      "viewport": 390,
+      "document": 390,
+      "heading": "Finish the old round.Then start the next.",
+      "scripts": [
+        "https://afterhours-omni.surge.sh/assets/index-DVjLmGXw.js"
+      ],
+      "pageErrors": [],
+      "screenshots": [
+        "public-hero-390.png"
+      ]
+    },
+    {
+      "target": "local-watch-page",
+      "duration": 154.246,
+      "width": 1920,
+      "height": 1080,
+      "controls": true,
+      "captionTracks": 1,
+      "readyState": 4,
+      "screenshot": "local-watch-page.png"
+    }
+  ],
+  "status": "PASS",
+  "scope": "Rendered layout and JavaScript errors; public site and local production are separate snapshots."
+}

@@ -1,0 +1,83 @@
+{
+  "verifiedAt": "2026-12-02T20:46:17.468301+00:00",
+  "baseUrl": "https://afterhours-omni.surge.sh/",
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 1915,
+      "sha256": "01dfc6e3c88f1dcb30affcd913e2f2598140a0c73324e84fa26bbf0a3afdaed4",
+      "matchesLocal": true,
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "demo/index.html",
+      "status": 200,
+      "bytes": 3055,
+      "sha256": "6b8166382c8c929591cce77875848806148338b543fe227ae94accb8c8c80024",
+      "matchesLocal": true,
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "demo/afterhours-demo-narrated.mp4",
+      "status": 200,
+      "bytes": 10254390,
+      "sha256": "fe5da0d7771318eb0521f7bd9de5bd4ef1236bb2a582e68c2a2c6c64f0e3668a",
+      "matchesLocal": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "path": "demo/afterhours-demo-narrated.vtt",
+      "status": 200,
+      "bytes": 2809,
+      "sha256": "f78cc907adaa8a47407bd1412f6b0c78bae4119adb2a11f56a2232e5e91b31d2",
+      "matchesLocal": true,
+      "contentType": "text/vtt; charset=UTF-8"
+    },
+    {
+      "path": "demo/afterhours-demo-narrated.srt",
+      "status": 200,
+      "bytes": 2891,
+      "sha256": "7a1df10f1d2c872778d7b0aff129d37484b3c74902210874d39ce435252c4850",
+      "matchesLocal": true,
+      "contentType": "application/x-subrip"
+    },
+    {
+      "path": "demo/afterhours-demo-narrated-poster.jpg",
+      "status": 200,
+      "bytes": 197437,
+      "sha256": "83f72d8a98230117d7175e12456d5298ae0efa327f02a3883e5de9cdb6d8f9ef",
+      "matchesLocal": true,
+      "contentType": "image/jpeg"
+    },
+    {
+      "path": "demo/transcript.txt",
+      "status": 200,
+      "bytes": 2267,
+      "sha256": "12623b411e595b3f054814ca7544cd8a683c2a6f72656a76e8e22bd830c5fefa",
+      "matchesLocal": true,
+      "contentType": "text/plain; charset=UTF-8"
+    },
+    {
+      "path": "/assets/index-DORsvVWx.js",
+      "bytes": 455401,
+      "sha256": "212ad711445e772851e6f33ddb09a9e85068de165d5712d75ababf0729b4f56a",
+      "matchesLocal": true
+    },
+    {
+      "path": "/assets/index-EUMTAUWX.css",
+      "bytes": 54132,
+      "sha256": "40efbd1fc780f5e160f56648fa603362942b65bf7ecb9b0a1b570d6878e18dd9",
+      "matchesLocal": true
+    }
+  ],
+  "externalStylesheets": [
+    "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap"
+  ],
+  "videoRange": {
+    "status": 206,
+    "contentRange": "bytes 0-1023/10254390",
+    "bytes": 1024
+  },
+  "status": "PASS"
+}

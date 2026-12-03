@@ -1,0 +1,433 @@
+{
+  "collectedAtUTC": "2026-12-02T20:08:11.890878+00:00",
+  "transactionsSent": 0,
+  "keysRead": false,
+  "checks": [
+    {
+      "label": "close-origin",
+      "transactionHash": "0x07a9f5d9c5df870bef8bb1674f957da51290663dc129d3e84561897f0b5559c8",
+      "blockNumber": 63383438,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "recordedBlockHashMatches": true,
+        "recordedBlockNumberMatches": true,
+        "selectedRecordedEventsMatch": true,
+        "canonicalBlockHashMatches": null,
+        "txIncludedInBlock": null,
+        "logsNotRemoved": true
+      },
+      "passed": null,
+      "canonicalBlockQuery": {
+        "label": "close-origin",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x3c7278e",
+            false
+          ]
+        },
+        "url": "https://sepolia.base.org",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "verificationStatus": "RECEIPT_AND_EXACT_LOGS_MATCH; CANONICAL_BLOCK_QUERY_HTTP_403"
+    },
+    {
+      "label": "close-request",
+      "transactionHash": "0x756069f7033052f750b75f665f322318f37b90794fb6d04385a37fe29d77d8b5",
+      "blockNumber": 9206805,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "recordedBlockHashMatches": true,
+        "recordedBlockNumberMatches": true,
+        "selectedRecordedEventsMatch": true,
+        "reactiveSourceTxMatches": true,
+        "reactiveSourceChain84532": true,
+        "canonicalBlockHashMatches": true,
+        "txIncludedInBlock": true,
+        "logsNotRemoved": true
+      },
+      "passed": true,
+      "canonicalBlockQuery": {
+        "label": "close-request",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x8c7c15",
+            false
+          ]
+        },
+        "url": "https://lasna-rpc.rnk.dev/",
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "result": {
+            "baseFeePerGas": "0x174876e800",
+            "difficulty": "0x0",
+            "extraData": "0xfeca7a68179b10fa907b3ee1c306e6e1e39c2b65d754195de217e5f145f588fb",
+            "gasLimit": "0x3b9aca00",
+            "gasUsed": "0x6d763",
+            "hash": "0xfeca7a68179b10fa907b3ee1c306e6e1e39c2b65d754195de217e5f145f588fb",
+            "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "miner": "0x9b96757c2175a678aa51d9f78de07959f1b58423",
+            "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "nonce": "0x0000000000000000",
+            "number": "0x8c7c15",
+            "parentHash": "0x1187aeef70d420b05f3adc3ae794d449eeddd975792b61991f9bbc3f10d49aa0",
+            "receiptsRoot": "0xc187b5b1611ae4cd93d90c9a5d28e2131fa66d62e27da01f279c0193be58a602",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x61c",
+            "stateRoot": "0xfb12e3097f98b4bbc2b70d34fbbc7ac977b37417b1653fc8b6e563664546c703",
+            "timestamp": "0x6b06a8dc",
+            "transactions": [
+              "0xa85316979e79982a39f0171f15a42abcd3db2fece8c79cfa6157e30f5d4f87fb",
+              "0x756069f7033052f750b75f665f322318f37b90794fb6d04385a37fe29d77d8b5"
+            ],
+            "transactionsRoot": "0xd0cb22f5093ec30c697cdd61c06866320a92583b461296db2aad19ece8a949ce",
+            "uncles": []
+          }
+        }
+      }
+    },
+    {
+      "label": "close-callback",
+      "transactionHash": "0x3e853c6cada991e24423008ca9afd3b9467ec5716161e2ff4a75ef8e213faf73",
+      "blockNumber": 68746131,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "recordedBlockHashMatches": true,
+        "recordedBlockNumberMatches": true,
+        "selectedRecordedEventsMatch": true,
+        "canonicalBlockHashMatches": true,
+        "txIncludedInBlock": true,
+        "logsNotRemoved": true
+      },
+      "passed": true,
+      "canonicalBlockQuery": {
+        "label": "close-callback",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x418fb93",
+            false
+          ]
+        },
+        "url": "https://sepolia.unichain.org",
+        "response": {
+          "jsonrpc": "2.0",
+          "result": {
+            "baseFeePerGas": "0x7a120",
+            "blobGasUsed": "0x1d330",
+            "difficulty": "0x0",
+            "excessBlobGas": "0x0",
+            "extraData": "0x01000000320000000c000000000007a120",
+            "gasLimit": "0x3938700",
+            "gasUsed": "0x3687f",
+            "hash": "0x68797ffba906dd1e224b3bca743f61980a8b948b5bd14d2d79eaa83f554fd427",
+            "logsBloom": "0x04000000000000000000000000000000000000000000000040000000000000000000000000000000000000008000010000000000000000000000000000000000000400000000200800000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000002004000000000000000000000000000000000100000000000000000000000000002000000000000020000000000000000000000000000800000000008000000000000000000000000000000020000000000000000000000000000000008000000000044001000000",
+            "miner": "0x4200000000000000000000000000000000000011",
+            "mixHash": "0x35e2e3c96acfee7193c69018b2962f7742a2c3b980845d57d0a7aeb9b45661a9",
+            "nonce": "0x0000000000000000",
+            "number": "0x418fb93",
+            "parentBeaconBlockRoot": "0xcda5dd37f44f92c1db7755d373e416d73a58f74f5447ec01eb26cc292f94da98",
+            "parentHash": "0x7d5221837722dfa7c2e3e7073b7f53f9bb92d3af6c405a0704c341fda01d2890",
+            "receiptsRoot": "0x339cf6218db9e77ef789d03aea377de24ff23a2d243691aedaa2bb9c699165b6",
+            "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x70b",
+            "stateRoot": "0x60718ece6f5c26a5e23f01223b811e382199fab744a640426e9e2969be56da28",
+            "timestamp": "0x6b06a8df",
+            "transactions": [
+              "0x9c347e7df01d0b56e00d38fd8a3924b8830c445980be9adffb4b9a5ef0312d71",
+              "0x3e853c6cada991e24423008ca9afd3b9467ec5716161e2ff4a75ef8e213faf73"
+            ],
+            "transactionsRoot": "0x23b152871339274d86279e64783392b92b4450ab5b66fdecf24b7df540cf3843",
+            "uncles": [],
+            "withdrawals": [],
+            "withdrawalsRoot": "0x6c8025c9505b6c0c05a06ec5ee5e5d5f5a558e8d697796be7cc9e26abced08c9"
+          },
+          "id": 2
+        }
+      }
+    },
+    {
+      "label": "open-origin",
+      "transactionHash": "0x70c01d80ca1725ec7127ee31623248af45c8972a47e6186773b9d4edbec4b8b8",
+      "blockNumber": 63385334,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "recordedBlockHashMatches": true,
+        "recordedBlockNumberMatches": true,
+        "selectedRecordedEventsMatch": true,
+        "canonicalBlockHashMatches": null,
+        "txIncludedInBlock": null,
+        "logsNotRemoved": true
+      },
+      "passed": null,
+      "canonicalBlockQuery": {
+        "label": "open-origin",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x3c72ef6",
+            false
+          ]
+        },
+        "url": "https://sepolia.base.org",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "verificationStatus": "RECEIPT_AND_EXACT_LOGS_MATCH; CANONICAL_BLOCK_QUERY_HTTP_403"
+    },
+    {
+      "label": "open-request",
+      "transactionHash": "0x3134d7b242f11b8aa06ea81b8a9676bb845ec22b2f97859c93fbaf7ec3e1bf2b",
+      "blockNumber": 9207160,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "recordedBlockHashMatches": true,
+        "recordedBlockNumberMatches": true,
+        "selectedRecordedEventsMatch": true,
+        "reactiveSourceTxMatches": true,
+        "reactiveSourceChain84532": true,
+        "canonicalBlockHashMatches": true,
+        "txIncludedInBlock": true,
+        "logsNotRemoved": true
+      },
+      "passed": true,
+      "canonicalBlockQuery": {
+        "label": "open-request",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x8c7d78",
+            false
+          ]
+        },
+        "url": "https://lasna-rpc.rnk.dev/",
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "result": {
+            "baseFeePerGas": "0x174876e800",
+            "difficulty": "0x0",
+            "extraData": "0x18c50bad5093ff4ec27ccbecc8a344919576079ecfcf5e1202afeb1f132ec101",
+            "gasLimit": "0x3b9aca00",
+            "gasUsed": "0x769b8",
+            "hash": "0x18c50bad5093ff4ec27ccbecc8a344919576079ecfcf5e1202afeb1f132ec101",
+            "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "miner": "0x9b96757c2175a678aa51d9f78de07959f1b58423",
+            "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "nonce": "0x0000000000000000",
+            "number": "0x8c7d78",
+            "parentHash": "0x640854b1dfb3679f6cd28e2c4fa0a4097864d662dbef9c8039a19836293e79b4",
+            "receiptsRoot": "0x106b55c2afb0431abb6863e3b8a79bab0bf7512b0f8c923e712643977d5eb677",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x61c",
+            "stateRoot": "0x6b648f03acc23a5be7a91f7f834aa807b7f92b324bf8ba5cd9a8e08b1ec0495b",
+            "timestamp": "0x6b06aa57",
+            "transactions": [
+              "0xf1a8ac8fd3b6aa931541bf639cc22c9b44c078271381c838422dd4d85251d636",
+              "0x3134d7b242f11b8aa06ea81b8a9676bb845ec22b2f97859c93fbaf7ec3e1bf2b"
+            ],
+            "transactionsRoot": "0x6e3fb0f6afd6379d9e2ae14fce0c04fe4d800b9b24d2ca4bbf59274a07d18c54",
+            "uncles": []
+          }
+        }
+      }
+    },
+    {
+      "label": "open-callback",
+      "transactionHash": "0x6b54be055ffc9391656d516b1749ae20d570be3b94c511586538234b53bf5334",
+      "blockNumber": 68746510,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "recordedBlockHashMatches": true,
+        "recordedBlockNumberMatches": true,
+        "selectedRecordedEventsMatch": true,
+        "canonicalBlockHashMatches": true,
+        "txIncludedInBlock": true,
+        "logsNotRemoved": true
+      },
+      "passed": true,
+      "canonicalBlockQuery": {
+        "label": "open-callback",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x418fd0e",
+            false
+          ]
+        },
+        "url": "https://sepolia.unichain.org",
+        "response": {
+          "jsonrpc": "2.0",
+          "result": {
+            "baseFeePerGas": "0x7a120",
+            "blobGasUsed": "0x1d1a0",
+            "difficulty": "0x0",
+            "excessBlobGas": "0x0",
+            "extraData": "0x01000000320000000c000000000007a120",
+            "gasLimit": "0x3938700",
+            "gasUsed": "0x33fe1",
+            "hash": "0x2468c687b0cd84643a58c397304090437924cc743d9042ae85d9cf3b2dfcb07f",
+            "logsBloom": "0x00000000000000000000000000000008000000000000000040000000000080000000000000000000000000000000000000000000000000000000000000040000000000000000000800000000000000000000000000040000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000084000000000000000400000000000000010000000000000000000000000000000000000000000000000000000000000000000000000800000000000000000000000000000040000000000000000000000000000000000000000000000000000000060000000000",
+            "miner": "0x4200000000000000000000000000000000000011",
+            "mixHash": "0xf716464e3f4f2a799da761b32cbcc375b1c8d55164fbf179977abc3c4fb169c8",
+            "nonce": "0x0000000000000000",
+            "number": "0x418fd0e",
+            "parentBeaconBlockRoot": "0xc9bbd87dba0f8b24f5f1139c09a1d0baebb510f87435fef69b78c6c9cf90e9dd",
+            "parentHash": "0xeac173b5d09da98f3e1b35a0ed9c6aef2a6805e59f5615524512a1381b6b6dfd",
+            "receiptsRoot": "0xa3ea60138f5c457230f3b5d3fe0d7db75de164e4abdfa003d692c029259eb268",
+            "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x70b",
+            "stateRoot": "0x3bb0364174958da2b02e0ec8dac77855117646fc5a256681c9c5216571644b0f",
+            "timestamp": "0x6b06aa5a",
+            "transactions": [
+              "0x4e2f6d487d3f9ee62c83e94ccc6cd559e08e685da260dc389ec0d0866d5562a3",
+              "0x6b54be055ffc9391656d516b1749ae20d570be3b94c511586538234b53bf5334"
+            ],
+            "transactionsRoot": "0xf0f0eaf830866454fe4a8ff203ab044e6a209ee75c04202bd8fe2b9b5dd412e1",
+            "uncles": [],
+            "withdrawals": [],
+            "withdrawalsRoot": "0x6c8025c9505b6c0c05a06ec5ee5e5d5f5a558e8d697796be7cc9e26abced08c9"
+          },
+          "id": 2
+        }
+      }
+    },
+    {
+      "label": "close-ack-return",
+      "transactionHash": "0x2339f13b99a8ed344bfbad92152b19e45b1858b2badc8d9ab6fb83da28a3371c",
+      "blockNumber": 9206807,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "exactRecordedEventPresent": true,
+        "returnReferencesExactCallback": true,
+        "returnSourceChain1301": true,
+        "canonicalBlockHashMatches": true,
+        "txIncludedInBlock": true,
+        "logsNotRemoved": true
+      },
+      "passed": true,
+      "canonicalBlockQuery": {
+        "label": "close-ack-return",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x8c7c17",
+            false
+          ]
+        },
+        "url": "https://lasna-rpc.rnk.dev/",
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "result": {
+            "baseFeePerGas": "0x174876e800",
+            "difficulty": "0x0",
+            "extraData": "0x331a89fedc790524753702bea2ef8c6c01ec650b7462a497a1c54ab3f68c6956",
+            "gasLimit": "0x3b9aca00",
+            "gasUsed": "0x3984a",
+            "hash": "0x331a89fedc790524753702bea2ef8c6c01ec650b7462a497a1c54ab3f68c6956",
+            "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "miner": "0xde005fc3984c1ba1ad6c858c0308a31ceb9956ec",
+            "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "nonce": "0x0000000000000000",
+            "number": "0x8c7c17",
+            "parentHash": "0xf1a164564767e674866f74d2fb89192772189904b025db14326d46cedc1d00a4",
+            "receiptsRoot": "0xa9e05fb5010dc133740c7d89319117b191a600d58d83d6dcdfb0b235d4ebbc0e",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x5fc",
+            "stateRoot": "0x1423f5fac91d977d9ee8783b72af90f0ca16720ab42eb2630ba31cb4cc867610",
+            "timestamp": "0x6b06a8de",
+            "transactions": [
+              "0x82e6eed185fd2d3e14f05a3bee2ff251d33542bbd421243c7928fdf99d9e364f",
+              "0x2339f13b99a8ed344bfbad92152b19e45b1858b2badc8d9ab6fb83da28a3371c"
+            ],
+            "transactionsRoot": "0x6ccb57e3c4209f418dd126849349d4164ff978ec363316d43454cf5aaf856f3a",
+            "uncles": []
+          }
+        }
+      }
+    },
+    {
+      "label": "open-ack-return",
+      "transactionHash": "0x2b56e7ebb42fe6131ce299058ad3dd6c5b55e7ef5b62f1f3aec6d6be6d75d4e3",
+      "blockNumber": 9207162,
+      "checks": {
+        "receiptSuccess": true,
+        "receiptTxHashMatches": true,
+        "exactRecordedEventPresent": true,
+        "returnReferencesExactCallback": true,
+        "returnSourceChain1301": true,
+        "canonicalBlockHashMatches": true,
+        "txIncludedInBlock": true,
+        "logsNotRemoved": true
+      },
+      "passed": true,
+      "canonicalBlockQuery": {
+        "label": "open-ack-return",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "0x8c7d7a",
+            false
+          ]
+        },
+        "url": "https://lasna-rpc.rnk.dev/",
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 2,
+          "result": {
+            "baseFeePerGas": "0x174876e800",
+            "difficulty": "0x0",
+            "extraData": "0x5f8a1babc458e3b9af6be17ac282a8c2b532f1440cf1aa97625a5241a3213b02",
+            "gasLimit": "0x3b9aca00",
+            "gasUsed": "0x3378c",
+            "hash": "0x5f8a1babc458e3b9af6be17ac282a8c2b532f1440cf1aa97625a5241a3213b02",
+            "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "miner": "0xde005fc3984c1ba1ad6c858c0308a31ceb9956ec",
+            "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "nonce": "0x0000000000000000",
+            "number": "0x8c7d7a",
+            "parentHash": "0x1a9ca840ef7bc092b774cc27da3e188d1411658f0e2672317a5cd0fe8ff0cc9d",
+            "receiptsRoot": "0x45d26cc33a93b239177407ef9ed8f34651b63d0e24ed2c9f5059cccf3122037b",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "size": "0x5fc",
+            "stateRoot": "0x0ab1682ad94bbc7a70bcf70be16b9388fe9f65e0f5fa11e2e1eea8f4ed905bb4",
+            "timestamp": "0x6b06aa59",
+            "transactions": [
+              "0x89694296ae6c1c88be08592bd35c016b90a170da091f9ec64cce8f6013750daa",
+              "0x2b56e7ebb42fe6131ce299058ad3dd6c5b55e7ef5b62f1f3aec6d6be6d75d4e3"
+            ],
+            "transactionsRoot": "0x7362b31cd56ab9ece501651e896825ad84c5ab915842d8a1ddd0a63352a8dc15",
+            "uncles": []
+          }
+        }
+      }
+    }
+  ]
+}

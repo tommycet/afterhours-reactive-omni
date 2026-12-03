@@ -3,8 +3,8 @@
 Build: **AFTERHOURS**. No Build was created, selected or submitted by this continuation.
 Source: https://github.com/tommycet/afterhours-reactive-omni.
 Application: https://afterhours-omni.surge.sh/.
-Video: https://afterhours-omni.surge.sh/demo/afterhours-demo-updated.mp4 (163 seconds).
-Use these verified links when submitting later.
+Video: https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4 (154.246 seconds; permanent public delivery verified).
+Watch page with captions/transcript: https://afterhours-omni.surge.sh/demo/ . The full public MP4 matches the approved recording hash and supports HTTP 206 seeking.
 
 ## Deployed contract addresses, and which network?
 

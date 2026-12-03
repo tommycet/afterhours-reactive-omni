@@ -1,0 +1,77 @@
+{
+  "observedAt": "2026-12-02T20:37:21.498Z",
+  "readOnly": true,
+  "scope": "eth_estimateGas only; no transaction signing/broadcast; fixed existing origin argument for cost estimate, not a new deployment",
+  "sourceChecks": [
+    {
+      "path": "src/reactive/SessionContinuityReactive.sol",
+      "exact": true,
+      "sha256": "8ddede03b32ffd06fc13733fd101d5be1768f6621f91b12ce217efb4fe081e3c"
+    },
+    {
+      "path": "src/shared/AfterhoursTypes.sol",
+      "exact": true,
+      "sha256": "be24e40d602f8c96c648415d9a8267af246212fae49bb7c6943738835f7f0e2c"
+    },
+    {
+      "path": "vendor/reactive-lib-omni/src/base/AbstractPayer.sol",
+      "exact": true,
+      "sha256": "95cc4bd413abbdd8ffa9e4d5e79d065738edd76c3a64d91e718cb74facc1fcf8"
+    },
+    {
+      "path": "vendor/reactive-lib-omni/src/base/AbstractReactive.sol",
+      "exact": true,
+      "sha256": "7959c24d24212a3bf2c28cb81d17c0f6e4afd7b686afca651458f454c3d5955b"
+    },
+    {
+      "path": "vendor/reactive-lib-omni/src/interfaces/IPayable.sol",
+      "exact": true,
+      "sha256": "a252de80e36106b3282639b0332ab3b2b3ec9c5988c1c50143fcaae23243af0b"
+    },
+    {
+      "path": "vendor/reactive-lib-omni/src/interfaces/IPayer.sol",
+      "exact": true,
+      "sha256": "f2cecd6b908e6309d0e05659813880f1b39f776ad2405442da4f23e417bb5803"
+    },
+    {
+      "path": "vendor/reactive-lib-omni/src/interfaces/IReactive.sol",
+      "exact": true,
+      "sha256": "be393dff0a45cf3573baa65445863efebbec6f57386dbbfd7b2f6eecd5b1f7b7"
+    },
+    {
+      "path": "vendor/reactive-lib-omni/src/interfaces/ISubscriptionService.sol",
+      "exact": true,
+      "sha256": "37dd66df40359371790c3ae94a5578747cdaf61d9a9a8a3cbb2e10c5abf2e1d2"
+    },
+    {
+      "path": "vendor/reactive-lib-omni/src/interfaces/ISystemContract.sol",
+      "exact": true,
+      "sha256": "d225610b491235444336626c65c2ab8b29f356d9e562edfbe7beac66e06f015c"
+    }
+  ],
+  "estimates": [
+    {
+      "label": "actual-public-owner",
+      "gas": "3346400",
+      "costAtSnapshotGasPriceWei": "374796800000000000"
+    },
+    {
+      "label": "same-owner-synthetic-balance-override",
+      "gas": "3346400",
+      "costAtSnapshotGasPriceWei": "374796800000000000"
+    },
+    {
+      "label": "historical-coordinator-funded-address-simulation",
+      "gas": "3346400",
+      "costAtSnapshotGasPriceWei": "374796800000000000"
+    }
+  ],
+  "funding": {
+    "gasPriceWei": "112000000000",
+    "ownerBalanceWei": "23956899994039569",
+    "runtimeBytes": 14796,
+    "codeDepositOnlyGasFloor": "2959200",
+    "codeDepositOnlyCostWei": "331430400000000000",
+    "codeDepositOnlyShortfallWei": "307473500005960431"
+  }
+}

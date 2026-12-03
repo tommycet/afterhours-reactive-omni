@@ -1,0 +1,44 @@
+{
+  "verifiedAt": "2026-12-02T20:53:05.404Z",
+  "url": "https://afterhours-omni.surge.sh/demo/",
+  "status": "PASS",
+  "results": [
+    {
+      "viewportWidth": 1440,
+      "status": 200,
+      "duration": 154.246,
+      "currentTime": 65.241203,
+      "width": 1920,
+      "height": 1080,
+      "readyState": 4,
+      "error": null,
+      "captionTracks": 1,
+      "layout": {
+        "viewport": 1440,
+        "document": 1440
+      },
+      "errors": [],
+      "seekAndPlaybackVerified": true,
+      "screenshot": "permanent-watch-1440.png"
+    },
+    {
+      "viewportWidth": 390,
+      "status": 200,
+      "duration": 154.246,
+      "currentTime": 65.231766,
+      "width": 1920,
+      "height": 1080,
+      "readyState": 4,
+      "error": null,
+      "captionTracks": 1,
+      "layout": {
+        "viewport": 390,
+        "document": 390
+      },
+      "errors": [],
+      "seekAndPlaybackVerified": true,
+      "screenshot": "permanent-watch-390.png"
+    }
+  ],
+  "scope": "Real Chromium seek/playback after permanent publication; muted playback, encoded speech checked separately."
+}

@@ -1,3 +1,5 @@
+Current recorded version: [2:34 narrated walkthrough](https://afterhours-omni.surge.sh/demo/). Its approved script, exact capture timing and reproduction commands are in [VIDEO_SCRIPT.md](VIDEO_SCRIPT.md). The older live-presentation notes below remain reference material.
+
 # AFTERHOURS — two-minute demo
 
 ## Presenter setup

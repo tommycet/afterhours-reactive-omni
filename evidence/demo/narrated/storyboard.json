@@ -1,0 +1,21 @@
+{
+  "target": "web",
+  "base_url": "http://127.0.0.1:4173",
+  "demo_mode": false,
+  "approval": "User approved the presented narration and screen sequence on 2026-12-02; requested full quality verification.",
+  "voice": {"name":"en-GB-RyanNeural", "rate":"-8%", "disclosure":"AI-generated narration; generic voice, no impersonation."},
+  "scenes": [
+    {"id":"overview", "text":"Here's the problem Afterhours handles. When trading runs across different blockchains, asking to close a round doesn't mean it's finished. Starting the next one too soon can leave money unresolved."},
+    {"id":"networks", "text":"Base announces the change. Reactive passes the instruction along. Unichain updates the balances and confirms the result. The next round waits for that confirmation."},
+    {"id":"local-test", "text":"Let me show you where that matters. This is a recorded contract test, so clicking through it doesn't send money or create transactions."},
+    {"id":"missing-money", "text":"The round has closed, but five test dollars are still owed. Trading pauses. The system keeps that shortfall visible instead of pretending everything is fine."},
+    {"id":"partial-payment", "text":"Now we pay three. That helps, but two are still missing. So trading stays closed."},
+    {"id":"debt-cleared", "text":"Let's pay the rest. The debt's gone. But notice, trading is still closed. One trader doesn't yet have enough money for the next round."},
+    {"id":"request", "text":"We add the missing funds. Reactive now has the records it needs and asks to open. An opening request still isn't an open market."},
+    {"id":"trading-resumes", "text":"The trading book checks the money again when the request arrives. This time it passes, and the next round opens. That final check matters if someone withdraws money while the request is travelling."},
+    {"id":"public-proof", "text":"There's also a public test-network run you can inspect. These six transaction records show round four closing and round five opening across the three networks. Each link opens the original transaction."},
+    {"id":"honest-timing", "text":"That run took three hundred and eighty-two seconds, including three hundred and seventy-six seconds of manual work. So this demonstrates the handoff, not a six-second speed claim."},
+    {"id":"closing", "text":"The newer recovery flow is tested locally. Those public transactions show the earlier deployment. The idea is simple: finish the old round, pay what's owed, check the funds, then start the next."}
+  ],
+  "output":"web/public/demo/afterhours-demo-narrated.mp4"
+}

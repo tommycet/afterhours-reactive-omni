@@ -1,0 +1,20 @@
+{
+  "productionAssetsAtCapture": {
+    "web/dist/assets/index-DTV69Ca2.css": "23433b78d23e6745d69adb0c12f8223b763797961ffa712e6d5e4ffd55951fb6",
+    "web/dist/assets/index-DVjLmGXw.js": "686d60d891a8d3391033bcf6190094e118af8a9179bce3a1dafe414f8e3d8b97"
+  },
+  "checks": [
+    {
+      "command": "bun run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "env -u CI bun run test:e2e",
+      "exitCode": 0,
+      "passed": 13,
+      "failed": 0,
+      "duration": "1.5m"
+    }
+  ],
+  "scope": "Fresh production-app verification during narrated-demo preparation. No contract changes in this pass."
+}

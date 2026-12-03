@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-02T20:17:45.220Z",
+  "status": "PASS",
+  "results": [
+    {
+      "target": "local",
+      "duration": 154.246,
+      "currentTime": 65.24694,
+      "width": 1920,
+      "height": 1080,
+      "readyState": 4,
+      "error": null,
+      "captionTracks": 1,
+      "seekAndPlaybackVerified": true,
+      "screenshot": "video-playback-local.png"
+    },
+    {
+      "target": "public-tunnel",
+      "duration": 154.246,
+      "currentTime": 65.232374,
+      "width": 1920,
+      "height": 1080,
+      "readyState": 4,
+      "error": null,
+      "captionTracks": 1,
+      "seekAndPlaybackVerified": true,
+      "screenshot": "video-playback-public-tunnel.png"
+    }
+  ],
+  "scope": "Chromium decoded and played video after a seek; muted playback check, encoded audio checked separately."
+}

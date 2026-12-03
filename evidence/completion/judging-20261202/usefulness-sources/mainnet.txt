@@ -1,0 +1,117 @@
+Reactive Mainnet / Lasna Testnet | Reactive Network
+Skip to Content
+CTRL K
+Docs
+Getting Started
+Reactive MCP
+Origins & Destinations
+Reactive Contracts
+Callback Contracts
+Economy & System Interactions
+Reactive Mainnet / Lasna Testnet
+RNK RPC Methods
+Reactscan
+Token Portal
+Debugging
+Legacy
+Legacy Docs
+Origins & Destinations
+Reactive Library
+Events & Callbacks
+Subscriptions
+Demos
+Testing with Foundry
+Contact Us
+Resources
+Reactscan
+GitHub
+Telegram
+Getting Started
+Reactive MCP
+Origins & Destinations
+Reactive Contracts
+Callback Contracts
+Economy & System Interactions
+Reactive Mainnet / Lasna Testnet
+RNK RPC Methods
+Reactscan
+Token Portal
+Debugging
+Reactive Mainnet / Lasna Testnet
+Copy page
+Overview
+Reactive Mainnet is the production network for reactive contracts. Lasna Testnet provides a testing environment for development and experimentation before mainnet deployment.
+Note
+System Contract
+Reactive Mainnet and Lasna Testnet share the same system contract address:
+0x8888888888888888888888888888888888888888
+Reactive Mainnet
+Network parameters:
+Network Name:
+Reactive Mainnet
+RPC URL:
+https://mainnet-rpc.rnk.dev/
+Chain ID:
+1597
+Currency Symbol:
+REACT
+Block Explorer:
+https://reactscan.net/
+[ Connect to Mainnet ]
+Lasna Testnet
+Network parameters:
+Network Name:
+Reactive Lasna
+RPC URL:
+https://lasna-rpc.rnk.dev/
+Chain ID:
+5318007
+Currency Symbol:
+lREACT
+Block Explorer:
+https://lasna.reactscan.net/
+[ Connect to Lasna Testnet ]
+Get Testnet REACT
+Reactive Faucet
+To obtain testnet lREACT, send Sepolia ETH to one of the faucet contracts:
+Ethereum Sepolia:
+0x9b9BB25f1A81078C544C829c5EB7822d747Cf434
+Base Sepolia:
+0x2afaFD298b23b62760711756088F75B7409f5967
+Exchange rate:
+1 ETH → 100 lREACT
+.
+Transfers can be made using MetaMask or any Ethereum-compatible wallet.
+Important
+Don’t send more than 5 ETH per transaction.
+Maximum sent: 5 ETH
+Maximum received: 500 lREACT
+Amounts above 5 ETH are lost and will not generate additional lREACT.
+Terminal Request
+You can request lREACT by calling
+request(address)
+on a faucet contract:
+cast
+send
+0x9b9BB25f1A81078C544C829c5EB7822d747Cf434
+--rpc-url
+$ETHEREUM_SEPOLIA_RPC
+--private-key
+$ETHEREUM_SEPOLIA_PRIVATE_KEY
+"request(address)"
+$WALLET_ADDR
+--value
+0.1ether
+cast
+send
+0x2afaFD298b23b62760711756088F75B7409f5967
+--rpc-url
+$BASE_SEPOLIA_RPC
+--private-key
+$BASE_SEPOLIA_PRIVATE_KEY
+"request(address)"
+$WALLET_ADDR
+--value
+0.1ether
+Economy & System Interactions
+RNK RPC Methods

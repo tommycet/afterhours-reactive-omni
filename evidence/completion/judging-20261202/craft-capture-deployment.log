@@ -1,0 +1,19 @@
+bun test v1.4.5 (a7733435c)
+
+tools/capture-deployment.test.mjs:
+(pass) capture deployment receipt validation > prints help without requiring deployment arguments [0.30ms]
+(pass) capture deployment receipt validation > accepts matching broadcast, RPC receipt, contract and deployer [23.65ms]
+(pass) capture deployment receipt validation > rejects a wrong broadcast chain [0.27ms]
+(pass) capture deployment receipt validation > rejects failed or transaction-mismatched RPC receipts [0.18ms]
+(pass) capture deployment receipt validation > rejects block and numeric receipt mismatches [0.27ms]
+(pass) capture deployment receipt validation > rejects wrong contract or deployer identity [0.15ms]
+(pass) capture deployment receipt validation > selects only the requested transaction and matching receipt [2.58ms]
+(pass) capture deployment receipt validation > retains exactly-one behavior without a transaction selection [0.19ms]
+(pass) capture deployment receipt validation > rejects wrong or missing transaction selections [0.22ms]
+(pass) capture deployment receipt validation > rejects ambiguous transaction or receipt selections with CaptureError [1.29ms]
+(pass) capture deployment receipt validation > rejects empty or malformed deployed code [0.16ms]
+
+ 11 pass
+ 0 fail
+ 32 expect() calls
+Ran 11 tests across 1 file. [243.00ms]

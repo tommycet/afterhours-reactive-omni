@@ -1,0 +1,42 @@
+✔ correlates exact origin payload and callback request (34.61205ms)
+✔ correlates zero-deficit acknowledgement accounting without inventing claims (20.929663ms)
+✔ rejects acknowledgement deficits and broken accounting identities (25.232244ms)
+✔ rejects a changed record digest (10.882813ms)
+✔ rejects unauthorized emitters and removed logs (13.627387ms)
+✔ rejects an oversized callback request or replayed acknowledgement (22.587112ms)
+✔ rejects a receipt with mismatched log transaction identity (4.893664ms)
+✔ reads provider-held reserves and debt at the same block, never account balances (78.669267ms)
+✔ rejects provider values when their observation block hash changes (5.889789ms)
+✔ verifies provider and checksummed deployment bindings onchain (42.066527ms)
+✔ accept nine independently executed real Forge results (11.297496ms)
+✔ reject missing run (5.204705ms)
+✔ reject duplicate run (4.356501ms)
+✔ reject malformed marker (2.543452ms)
+✔ reject wrong run domain (1.711488ms)
+✔ reject incomplete actions (0.457203ms)
+✔ reject missing state (0.426242ms)
+✔ reject failed Forge suite even with markers (0.264361ms)
+✔ reject semantic mutation: false fresh outcome (3.827419ms)
+✔ reject semantic mutation: missing redelivery (4.988224ms)
+✔ reject semantic mutation: zero historical deficit (3.481817ms)
+✔ reject semantic mutation: arbitrary boundary selector (1.050525ms)
+✔ reject semantic mutation: wrong count (2.920135ms)
+✔ reject semantic mutation: not activated (7.227636ms)
+✔ reject semantic mutation: pre-ready requests consumed (3.772379ms)
+✔ reject semantic mutation: wrong destination error (2.598773ms)
+✔ reject semantic mutation: unbacked collateral (3.522857ms)
+✔ reject semantic mutation: zero minimum margin contradicts rejection (5.496227ms)
+✔ reject semantic mutation: payload changed (3.358657ms)
+✔ archive without Git records unavailable metadata rather than aborting reproduction (12.407461ms)
+✔ derives exact canonical delta keys and decimal values (9.618248ms)
+✔ uses the inclusive budget boundary and fails above it (0.420482ms)
+✔ returns null timing and budget fields in structural-only mode (0.218482ms)
+✔ rejects negative block-header deltas (0.641003ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2408.672376

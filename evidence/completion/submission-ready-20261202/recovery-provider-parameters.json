@@ -1,0 +1,62 @@
+{
+  "observedAt": "2026-12-02T20:38:30.919Z",
+  "readOnly": true,
+  "providers": [
+    {
+      "role": "reactive",
+      "url": "https://lasna-rpc.rnk.dev/",
+      "provider": "0x8888888888888888888888888888888888888888",
+      "block": {
+        "number": 9801541,
+        "hash": "0x0c4526827f91da12de7c0b0db450c34cd7f0bbb8f3bccffeafb1dafd8a42e4fc"
+      },
+      "values": [
+        {
+          "method": "_gasPriceCoeffPer1000()",
+          "value": "1000"
+        },
+        {
+          "method": "_extraGas()",
+          "value": "100000"
+        },
+        {
+          "method": "_maxChargeGas()",
+          "value": "50000"
+        }
+      ],
+      "depositEstimate": {
+        "gas": "35043",
+        "valueWei": "1000000000000000",
+        "scope": "read-only estimate to known historical target; does not fund it"
+      }
+    },
+    {
+      "role": "destination",
+      "url": "https://sepolia.unichain.org",
+      "provider": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+      "block": {
+        "number": 69391482,
+        "hash": "0xe88014729d741cce6d6d03cce4609e9d740f89f47fa662adb89411ff9f84a9ca"
+      },
+      "values": [
+        {
+          "method": "_gasPriceCoeffPer1000()",
+          "value": "1100"
+        },
+        {
+          "method": "_extraGas()",
+          "value": "80000"
+        },
+        {
+          "method": "_maxChargeGas()",
+          "value": "50000"
+        }
+      ],
+      "depositEstimate": {
+        "gas": "35149",
+        "valueWei": "1000000000000000",
+        "scope": "read-only estimate to known historical target; does not fund it"
+      }
+    }
+  ]
+}

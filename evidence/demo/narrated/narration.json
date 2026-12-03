@@ -1,0 +1,1537 @@
+{
+  "voice": {
+    "name": "en-GB-RyanNeural",
+    "rate": "-8%",
+    "disclosure": "AI-generated narration; generic voice, no impersonation."
+  },
+  "scenes": [
+    {
+      "id": "overview",
+      "text": "Here's the problem Afterhours handles. When trading runs across different blockchains, asking to close a round doesn't mean it's finished. Starting the next one too soon can leave money unresolved.",
+      "duration": 14.112,
+      "audio": "evidence/demo/narrated/audio/overview.mp3",
+      "words": [
+        {
+          "text": "Here's",
+          "start": 0.1,
+          "duration": 0.326083
+        },
+        {
+          "text": "the",
+          "start": 0.439666,
+          "duration": 0.095125
+        },
+        {
+          "text": "problem",
+          "start": 0.548375,
+          "duration": 0.407625
+        },
+        {
+          "text": "Afterhours",
+          "start": 0.969583,
+          "duration": 0.611416
+        },
+        {
+          "text": "handles",
+          "start": 1.594583,
+          "duration": 0.733708
+        },
+        {
+          "text": "When",
+          "start": 3.270125,
+          "duration": 0.27175
+        },
+        {
+          "text": "trading",
+          "start": 3.555416,
+          "duration": 0.448375
+        },
+        {
+          "text": "runs",
+          "start": 4.017375,
+          "duration": 0.258166
+        },
+        {
+          "text": "across",
+          "start": 4.289125,
+          "duration": 0.35325
+        },
+        {
+          "text": "different",
+          "start": 4.655958,
+          "duration": 0.394041
+        },
+        {
+          "text": "blockchains",
+          "start": 5.063583,
+          "duration": 0.679333
+        },
+        {
+          "text": "asking",
+          "start": 6.001083,
+          "duration": 0.407625
+        },
+        {
+          "text": "to",
+          "start": 6.422291,
+          "duration": 0.095125
+        },
+        {
+          "text": "close",
+          "start": 6.530958,
+          "duration": 0.35325
+        },
+        {
+          "text": "a",
+          "start": 6.897833,
+          "duration": 0.067916
+        },
+        {
+          "text": "round",
+          "start": 6.979333,
+          "duration": 0.407625
+        },
+        {
+          "text": "doesn't",
+          "start": 7.400541,
+          "duration": 0.298916
+        },
+        {
+          "text": "mean",
+          "start": 7.713041,
+          "duration": 0.203791
+        },
+        {
+          "text": "it's",
+          "start": 7.930416,
+          "duration": 0.149458
+        },
+        {
+          "text": "finished",
+          "start": 8.093458,
+          "duration": 0.557083
+        },
+        {
+          "text": "Starting",
+          "start": 9.588041,
+          "duration": 0.597833
+        },
+        {
+          "text": "the",
+          "start": 10.199458,
+          "duration": 0.095125
+        },
+        {
+          "text": "next",
+          "start": 10.308166,
+          "duration": 0.326083
+        },
+        {
+          "text": "one",
+          "start": 10.647833,
+          "duration": 0.298916
+        },
+        {
+          "text": "too",
+          "start": 10.960333,
+          "duration": 0.230958
+        },
+        {
+          "text": "soon",
+          "start": 11.204875,
+          "duration": 0.339666
+        },
+        {
+          "text": "can",
+          "start": 11.558166,
+          "duration": 0.176625
+        },
+        {
+          "text": "leave",
+          "start": 11.748375,
+          "duration": 0.27175
+        },
+        {
+          "text": "money",
+          "start": 12.033708,
+          "duration": 0.3125
+        },
+        {
+          "text": "unresolved",
+          "start": 12.359791,
+          "duration": 0.815208
+        }
+      ]
+    },
+    {
+      "id": "networks",
+      "text": "Base announces the change. Reactive passes the instruction along. Unichain updates the balances and confirms the result. The next round waits for that confirmation.",
+      "duration": 13.752,
+      "audio": "evidence/demo/narrated/audio/networks.mp3",
+      "words": [
+        {
+          "text": "Base",
+          "start": 0.1,
+          "duration": 0.326083
+        },
+        {
+          "text": "announces",
+          "start": 0.439666,
+          "duration": 0.543458
+        },
+        {
+          "text": "the",
+          "start": 0.99675,
+          "duration": 0.095125
+        },
+        {
+          "text": "change",
+          "start": 1.105416,
+          "duration": 0.692916
+        },
+        {
+          "text": "Reactive",
+          "start": 2.740208,
+          "duration": 0.638583
+        },
+        {
+          "text": "passes",
+          "start": 3.392375,
+          "duration": 0.448375
+        },
+        {
+          "text": "the",
+          "start": 3.854333,
+          "duration": 0.108708
+        },
+        {
+          "text": "instruction",
+          "start": 3.976625,
+          "duration": 0.611416
+        },
+        {
+          "text": "along",
+          "start": 4.601625,
+          "duration": 0.529875
+        },
+        {
+          "text": "Unichain",
+          "start": 6.069041,
+          "duration": 0.692916
+        },
+        {
+          "text": "updates",
+          "start": 6.775541,
+          "duration": 0.489125
+        },
+        {
+          "text": "the",
+          "start": 7.27825,
+          "duration": 0.108708
+        },
+        {
+          "text": "balances",
+          "start": 7.400541,
+          "duration": 0.58425
+        },
+        {
+          "text": "and",
+          "start": 7.998375,
+          "duration": 0.108708
+        },
+        {
+          "text": "confirms",
+          "start": 8.120666,
+          "duration": 0.679333
+        },
+        {
+          "text": "the",
+          "start": 8.813583,
+          "duration": 0.081541
+        },
+        {
+          "text": "result",
+          "start": 8.908708,
+          "duration": 0.625
+        },
+        {
+          "text": "The",
+          "start": 10.471208,
+          "duration": 0.149458
+        },
+        {
+          "text": "next",
+          "start": 10.63425,
+          "duration": 0.3125
+        },
+        {
+          "text": "round",
+          "start": 10.960333,
+          "duration": 0.298916
+        },
+        {
+          "text": "waits",
+          "start": 11.272833,
+          "duration": 0.326083
+        },
+        {
+          "text": "for",
+          "start": 11.6125,
+          "duration": 0.108708
+        },
+        {
+          "text": "that",
+          "start": 11.734791,
+          "duration": 0.217375
+        },
+        {
+          "text": "confirmation",
+          "start": 11.96575,
+          "duration": 0.842375
+        }
+      ]
+    },
+    {
+      "id": "local-test",
+      "text": "Let me show you where that matters. This is a recorded contract test, so clicking through it doesn't send money or create transactions.",
+      "duration": 9.576,
+      "audio": "evidence/demo/narrated/audio/local-test.mp3",
+      "words": [
+        {
+          "text": "Let",
+          "start": 0.1,
+          "duration": 0.230958
+        },
+        {
+          "text": "me",
+          "start": 0.344583,
+          "duration": 0.095125
+        },
+        {
+          "text": "show",
+          "start": 0.45325,
+          "duration": 0.203791
+        },
+        {
+          "text": "you",
+          "start": 0.670666,
+          "duration": 0.190208
+        },
+        {
+          "text": "where",
+          "start": 0.874458,
+          "duration": 0.217375
+        },
+        {
+          "text": "that",
+          "start": 1.105416,
+          "duration": 0.230958
+        },
+        {
+          "text": "matters",
+          "start": 1.35,
+          "duration": 0.570666
+        },
+        {
+          "text": "This",
+          "start": 2.8625,
+          "duration": 0.27175
+        },
+        {
+          "text": "is",
+          "start": 3.147833,
+          "duration": 0.108708
+        },
+        {
+          "text": "a",
+          "start": 3.270125,
+          "duration": 0.054333
+        },
+        {
+          "text": "recorded",
+          "start": 3.338041,
+          "duration": 0.516291
+        },
+        {
+          "text": "contract",
+          "start": 3.867916,
+          "duration": 0.543458
+        },
+        {
+          "text": "test",
+          "start": 4.425,
+          "duration": 0.448375
+        },
+        {
+          "text": "so",
+          "start": 5.09075,
+          "duration": 0.122291
+        },
+        {
+          "text": "clicking",
+          "start": 5.226625,
+          "duration": 0.407625
+        },
+        {
+          "text": "through",
+          "start": 5.647833,
+          "duration": 0.258166
+        },
+        {
+          "text": "it",
+          "start": 5.919583,
+          "duration": 0.122291
+        },
+        {
+          "text": "doesn't",
+          "start": 6.055416,
+          "duration": 0.285333
+        },
+        {
+          "text": "send",
+          "start": 6.354333,
+          "duration": 0.3125
+        },
+        {
+          "text": "money",
+          "start": 6.680416,
+          "duration": 0.339666
+        },
+        {
+          "text": "or",
+          "start": 7.033708,
+          "duration": 0.135875
+        },
+        {
+          "text": "create",
+          "start": 7.183166,
+          "duration": 0.421208
+        },
+        {
+          "text": "transactions",
+          "start": 7.617916,
+          "duration": 1.005416
+        }
+      ]
+    },
+    {
+      "id": "missing-money",
+      "text": "The round has closed, but five test dollars are still owed. Trading pauses. The system keeps that shortfall visible instead of pretending everything is fine.",
+      "duration": 12.24,
+      "audio": "evidence/demo/narrated/audio/missing-money.mp3",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.1,
+          "duration": 0.163041
+        },
+        {
+          "text": "round",
+          "start": 0.276625,
+          "duration": 0.298916
+        },
+        {
+          "text": "has",
+          "start": 0.589125,
+          "duration": 0.163041
+        },
+        {
+          "text": "closed",
+          "start": 0.76575,
+          "duration": 0.638583
+        },
+        {
+          "text": "but",
+          "start": 1.594583,
+          "duration": 0.135875
+        },
+        {
+          "text": "five",
+          "start": 1.744041,
+          "duration": 0.407625
+        },
+        {
+          "text": "test",
+          "start": 2.165208,
+          "duration": 0.298916
+        },
+        {
+          "text": "dollars",
+          "start": 2.477708,
+          "duration": 0.326083
+        },
+        {
+          "text": "are",
+          "start": 2.817375,
+          "duration": 0.122291
+        },
+        {
+          "text": "still",
+          "start": 2.95325,
+          "duration": 0.326083
+        },
+        {
+          "text": "owed",
+          "start": 3.292916,
+          "duration": 0.489125
+        },
+        {
+          "text": "Trading",
+          "start": 4.723916,
+          "duration": 0.529875
+        },
+        {
+          "text": "pauses",
+          "start": 5.267375,
+          "duration": 0.66575
+        },
+        {
+          "text": "The",
+          "start": 6.870666,
+          "duration": 0.163041
+        },
+        {
+          "text": "system",
+          "start": 7.047291,
+          "duration": 0.421208
+        },
+        {
+          "text": "keeps",
+          "start": 7.482083,
+          "duration": 0.339666
+        },
+        {
+          "text": "that",
+          "start": 7.835333,
+          "duration": 0.176625
+        },
+        {
+          "text": "shortfall",
+          "start": 8.025541,
+          "duration": 0.570666
+        },
+        {
+          "text": "visible",
+          "start": 8.609791,
+          "duration": 0.448375
+        },
+        {
+          "text": "instead",
+          "start": 9.07175,
+          "duration": 0.339666
+        },
+        {
+          "text": "of",
+          "start": 9.425,
+          "duration": 0.081541
+        },
+        {
+          "text": "pretending",
+          "start": 9.520125,
+          "duration": 0.58425
+        },
+        {
+          "text": "everything",
+          "start": 10.117916,
+          "duration": 0.475541
+        },
+        {
+          "text": "is",
+          "start": 10.607083,
+          "duration": 0.122291
+        },
+        {
+          "text": "fine",
+          "start": 10.742916,
+          "duration": 0.543458
+        }
+      ]
+    },
+    {
+      "id": "partial-payment",
+      "text": "Now we pay three. That helps, but two are still missing. So trading stays closed.",
+      "duration": 8.424,
+      "audio": "evidence/demo/narrated/audio/partial-payment.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.1,
+          "duration": 0.3125
+        },
+        {
+          "text": "we",
+          "start": 0.426083,
+          "duration": 0.163041
+        },
+        {
+          "text": "pay",
+          "start": 0.602708,
+          "duration": 0.244583
+        },
+        {
+          "text": "three",
+          "start": 0.860875,
+          "duration": 0.502708
+        },
+        {
+          "text": "That",
+          "start": 2.305416,
+          "duration": 0.230958
+        },
+        {
+          "text": "helps",
+          "start": 2.55,
+          "duration": 0.475541
+        },
+        {
+          "text": "but",
+          "start": 3.229333,
+          "duration": 0.190208
+        },
+        {
+          "text": "two",
+          "start": 3.433166,
+          "duration": 0.298916
+        },
+        {
+          "text": "are",
+          "start": 3.745666,
+          "duration": 0.135875
+        },
+        {
+          "text": "still",
+          "start": 3.895125,
+          "duration": 0.35325
+        },
+        {
+          "text": "missing",
+          "start": 4.261958,
+          "duration": 0.502708
+        },
+        {
+          "text": "So",
+          "start": 5.702166,
+          "duration": 0.258166
+        },
+        {
+          "text": "trading",
+          "start": 5.973916,
+          "duration": 0.434791
+        },
+        {
+          "text": "stays",
+          "start": 6.422291,
+          "duration": 0.380416
+        },
+        {
+          "text": "closed",
+          "start": 6.816291,
+          "duration": 0.66575
+        }
+      ]
+    },
+    {
+      "id": "debt-cleared",
+      "text": "Let's pay the rest. The debt's gone. But notice, trading is still closed. One trader doesn't yet have enough money for the next round.",
+      "duration": 11.784,
+      "audio": "evidence/demo/narrated/audio/debt-cleared.mp3",
+      "words": [
+        {
+          "text": "Let's",
+          "start": 0.1,
+          "duration": 0.298916
+        },
+        {
+          "text": "pay",
+          "start": 0.4125,
+          "duration": 0.230958
+        },
+        {
+          "text": "the",
+          "start": 0.657083,
+          "duration": 0.122291
+        },
+        {
+          "text": "rest",
+          "start": 0.792916,
+          "duration": 0.502708
+        },
+        {
+          "text": "The",
+          "start": 2.2375,
+          "duration": 0.190208
+        },
+        {
+          "text": "debt's",
+          "start": 2.441291,
+          "duration": 0.285333
+        },
+        {
+          "text": "gone",
+          "start": 2.740208,
+          "duration": 0.461958
+        },
+        {
+          "text": "But",
+          "start": 4.139666,
+          "duration": 0.190208
+        },
+        {
+          "text": "notice",
+          "start": 4.343458,
+          "duration": 0.625
+        },
+        {
+          "text": "trading",
+          "start": 5.199458,
+          "duration": 0.475541
+        },
+        {
+          "text": "is",
+          "start": 5.688583,
+          "duration": 0.108708
+        },
+        {
+          "text": "still",
+          "start": 5.810875,
+          "duration": 0.298916
+        },
+        {
+          "text": "closed",
+          "start": 6.123375,
+          "duration": 0.692916
+        },
+        {
+          "text": "One",
+          "start": 7.753791,
+          "duration": 0.298916
+        },
+        {
+          "text": "trader",
+          "start": 8.066291,
+          "duration": 0.35325
+        },
+        {
+          "text": "doesn't",
+          "start": 8.433166,
+          "duration": 0.298916
+        },
+        {
+          "text": "yet",
+          "start": 8.745666,
+          "duration": 0.203791
+        },
+        {
+          "text": "have",
+          "start": 8.963041,
+          "duration": 0.122291
+        },
+        {
+          "text": "enough",
+          "start": 9.098916,
+          "duration": 0.326083
+        },
+        {
+          "text": "money",
+          "start": 9.438583,
+          "duration": 0.27175
+        },
+        {
+          "text": "for",
+          "start": 9.723916,
+          "duration": 0.122291
+        },
+        {
+          "text": "the",
+          "start": 9.859791,
+          "duration": 0.081541
+        },
+        {
+          "text": "next",
+          "start": 9.954875,
+          "duration": 0.3125
+        },
+        {
+          "text": "round",
+          "start": 10.280958,
+          "duration": 0.557083
+        }
+      ]
+    },
+    {
+      "id": "request",
+      "text": "We add the missing funds. Reactive now has the records it needs and asks to open. An opening request still isn't an open market.",
+      "duration": 10.656,
+      "audio": "evidence/demo/narrated/audio/request.mp3",
+      "words": [
+        {
+          "text": "We",
+          "start": 0.1,
+          "duration": 0.27175
+        },
+        {
+          "text": "add",
+          "start": 0.385333,
+          "duration": 0.135875
+        },
+        {
+          "text": "the",
+          "start": 0.534791,
+          "duration": 0.081541
+        },
+        {
+          "text": "missing",
+          "start": 0.629875,
+          "duration": 0.380416
+        },
+        {
+          "text": "funds",
+          "start": 1.023916,
+          "duration": 0.638583
+        },
+        {
+          "text": "Reactive",
+          "start": 2.604333,
+          "duration": 0.611416
+        },
+        {
+          "text": "now",
+          "start": 3.229333,
+          "duration": 0.285333
+        },
+        {
+          "text": "has",
+          "start": 3.52825,
+          "duration": 0.203791
+        },
+        {
+          "text": "the",
+          "start": 3.745666,
+          "duration": 0.108708
+        },
+        {
+          "text": "records",
+          "start": 3.867916,
+          "duration": 0.448375
+        },
+        {
+          "text": "it",
+          "start": 4.329875,
+          "duration": 0.122291
+        },
+        {
+          "text": "needs",
+          "start": 4.46575,
+          "duration": 0.380416
+        },
+        {
+          "text": "and",
+          "start": 4.859791,
+          "duration": 0.122291
+        },
+        {
+          "text": "asks",
+          "start": 4.995666,
+          "duration": 0.461958
+        },
+        {
+          "text": "to",
+          "start": 5.471208,
+          "duration": 0.122291
+        },
+        {
+          "text": "open",
+          "start": 5.607083,
+          "duration": 0.475541
+        },
+        {
+          "text": "An",
+          "start": 7.020125,
+          "duration": 0.203791
+        },
+        {
+          "text": "opening",
+          "start": 7.2375,
+          "duration": 0.366833
+        },
+        {
+          "text": "request",
+          "start": 7.617916,
+          "duration": 0.434791
+        },
+        {
+          "text": "still",
+          "start": 8.066291,
+          "duration": 0.298916
+        },
+        {
+          "text": "isn't",
+          "start": 8.378791,
+          "duration": 0.258166
+        },
+        {
+          "text": "an",
+          "start": 8.650541,
+          "duration": 0.135875
+        },
+        {
+          "text": "open",
+          "start": 8.8,
+          "duration": 0.326083
+        },
+        {
+          "text": "market",
+          "start": 9.139666,
+          "duration": 0.570666
+        }
+      ]
+    },
+    {
+      "id": "trading-resumes",
+      "text": "The trading book checks the money again when the request arrives. This time it passes, and the next round opens. That final check matters if someone withdraws money while the request is travelling.",
+      "duration": 13.656,
+      "audio": "evidence/demo/narrated/audio/trading-resumes.mp3",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.1,
+          "duration": 0.163041
+        },
+        {
+          "text": "trading",
+          "start": 0.276625,
+          "duration": 0.448375
+        },
+        {
+          "text": "book",
+          "start": 0.738583,
+          "duration": 0.230958
+        },
+        {
+          "text": "checks",
+          "start": 0.983166,
+          "duration": 0.298916
+        },
+        {
+          "text": "the",
+          "start": 1.295666,
+          "duration": 0.095125
+        },
+        {
+          "text": "money",
+          "start": 1.404333,
+          "duration": 0.3125
+        },
+        {
+          "text": "again",
+          "start": 1.730416,
+          "duration": 0.326083
+        },
+        {
+          "text": "when",
+          "start": 2.070125,
+          "duration": 0.176625
+        },
+        {
+          "text": "the",
+          "start": 2.260333,
+          "duration": 0.081541
+        },
+        {
+          "text": "request",
+          "start": 2.355416,
+          "duration": 0.475541
+        },
+        {
+          "text": "arrives",
+          "start": 2.844583,
+          "duration": 0.652166
+        },
+        {
+          "text": "This",
+          "start": 4.438583,
+          "duration": 0.3125
+        },
+        {
+          "text": "time",
+          "start": 4.764666,
+          "duration": 0.258166
+        },
+        {
+          "text": "it",
+          "start": 5.036416,
+          "duration": 0.108708
+        },
+        {
+          "text": "passes",
+          "start": 5.158708,
+          "duration": 0.543458
+        },
+        {
+          "text": "and",
+          "start": 5.905958,
+          "duration": 0.108708
+        },
+        {
+          "text": "the",
+          "start": 6.02825,
+          "duration": 0.067916
+        },
+        {
+          "text": "next",
+          "start": 6.109791,
+          "duration": 0.3125
+        },
+        {
+          "text": "round",
+          "start": 6.435875,
+          "duration": 0.35325
+        },
+        {
+          "text": "opens",
+          "start": 6.802708,
+          "duration": 0.652166
+        },
+        {
+          "text": "That",
+          "start": 8.392375,
+          "duration": 0.27175
+        },
+        {
+          "text": "final",
+          "start": 8.677708,
+          "duration": 0.407625
+        },
+        {
+          "text": "check",
+          "start": 9.098916,
+          "duration": 0.27175
+        },
+        {
+          "text": "matters",
+          "start": 9.38425,
+          "duration": 0.366833
+        },
+        {
+          "text": "if",
+          "start": 9.764666,
+          "duration": 0.108708
+        },
+        {
+          "text": "someone",
+          "start": 9.886958,
+          "duration": 0.366833
+        },
+        {
+          "text": "withdraws",
+          "start": 10.267375,
+          "duration": 0.516291
+        },
+        {
+          "text": "money",
+          "start": 10.797291,
+          "duration": 0.27175
+        },
+        {
+          "text": "while",
+          "start": 11.082625,
+          "duration": 0.230958
+        },
+        {
+          "text": "the",
+          "start": 11.327166,
+          "duration": 0.095125
+        },
+        {
+          "text": "request",
+          "start": 11.435875,
+          "duration": 0.489125
+        },
+        {
+          "text": "is",
+          "start": 11.938583,
+          "duration": 0.122291
+        },
+        {
+          "text": "travelling",
+          "start": 12.074458,
+          "duration": 0.625
+        }
+      ]
+    },
+    {
+      "id": "public-proof",
+      "text": "There's also a public test-network run you can inspect. These six transaction records show round four closing and round five opening across the three networks. Each link opens the original transaction.",
+      "duration": 14.544,
+      "audio": "evidence/demo/narrated/audio/public-proof.mp3",
+      "words": [
+        {
+          "text": "There's",
+          "start": 0.1,
+          "duration": 0.258166
+        },
+        {
+          "text": "also",
+          "start": 0.37175,
+          "duration": 0.3125
+        },
+        {
+          "text": "a",
+          "start": 0.697833,
+          "duration": 0.067916
+        },
+        {
+          "text": "public",
+          "start": 0.779333,
+          "duration": 0.407625
+        },
+        {
+          "text": "test-network",
+          "start": 1.200541,
+          "duration": 0.828791
+        },
+        {
+          "text": "run",
+          "start": 2.042916,
+          "duration": 0.230958
+        },
+        {
+          "text": "you",
+          "start": 2.2875,
+          "duration": 0.149458
+        },
+        {
+          "text": "can",
+          "start": 2.450541,
+          "duration": 0.163041
+        },
+        {
+          "text": "inspect",
+          "start": 2.627166,
+          "duration": 0.611416
+        },
+        {
+          "text": "These",
+          "start": 4.180416,
+          "duration": 0.339666
+        },
+        {
+          "text": "six",
+          "start": 4.533708,
+          "duration": 0.258166
+        },
+        {
+          "text": "transaction",
+          "start": 4.805416,
+          "duration": 0.706541
+        },
+        {
+          "text": "records",
+          "start": 5.525541,
+          "duration": 0.461958
+        },
+        {
+          "text": "show",
+          "start": 6.001083,
+          "duration": 0.230958
+        },
+        {
+          "text": "round",
+          "start": 6.245666,
+          "duration": 0.35325
+        },
+        {
+          "text": "four",
+          "start": 6.6125,
+          "duration": 0.122291
+        },
+        {
+          "text": "closing",
+          "start": 6.748375,
+          "duration": 0.529875
+        },
+        {
+          "text": "and",
+          "start": 7.291833,
+          "duration": 0.135875
+        },
+        {
+          "text": "round",
+          "start": 7.441291,
+          "duration": 0.326083
+        },
+        {
+          "text": "five",
+          "start": 7.780958,
+          "duration": 0.380416
+        },
+        {
+          "text": "opening",
+          "start": 8.175,
+          "duration": 0.448375
+        },
+        {
+          "text": "across",
+          "start": 8.636958,
+          "duration": 0.380416
+        },
+        {
+          "text": "the",
+          "start": 9.030958,
+          "duration": 0.095125
+        },
+        {
+          "text": "three",
+          "start": 9.139666,
+          "duration": 0.298916
+        },
+        {
+          "text": "networks",
+          "start": 9.452166,
+          "duration": 0.747291
+        },
+        {
+          "text": "Each",
+          "start": 11.136958,
+          "duration": 0.298916
+        },
+        {
+          "text": "link",
+          "start": 11.449458,
+          "duration": 0.244583
+        },
+        {
+          "text": "opens",
+          "start": 11.707625,
+          "duration": 0.380416
+        },
+        {
+          "text": "the",
+          "start": 12.101625,
+          "duration": 0.122291
+        },
+        {
+          "text": "original",
+          "start": 12.2375,
+          "duration": 0.489125
+        },
+        {
+          "text": "transaction",
+          "start": 12.740208,
+          "duration": 0.855958
+        }
+      ]
+    },
+    {
+      "id": "honest-timing",
+      "text": "That run took three hundred and eighty-two seconds, including three hundred and seventy-six seconds of manual work. So this demonstrates the handoff, not a six-second speed claim.",
+      "duration": 12.312,
+      "audio": "evidence/demo/narrated/audio/honest-timing.mp3",
+      "words": [
+        {
+          "text": "That",
+          "start": 0.1,
+          "duration": 0.326083
+        },
+        {
+          "text": "run",
+          "start": 0.439666,
+          "duration": 0.230958
+        },
+        {
+          "text": "took",
+          "start": 0.68425,
+          "duration": 0.190208
+        },
+        {
+          "text": "three",
+          "start": 0.888041,
+          "duration": 0.285333
+        },
+        {
+          "text": "hundred",
+          "start": 1.186958,
+          "duration": 0.298916
+        },
+        {
+          "text": "and",
+          "start": 1.499458,
+          "duration": 0.122291
+        },
+        {
+          "text": "eighty-two",
+          "start": 1.635333,
+          "duration": 0.516291
+        },
+        {
+          "text": "seconds",
+          "start": 2.165208,
+          "duration": 0.557083
+        },
+        {
+          "text": "including",
+          "start": 2.994041,
+          "duration": 0.543458
+        },
+        {
+          "text": "three",
+          "start": 3.551083,
+          "duration": 0.27175
+        },
+        {
+          "text": "hundred",
+          "start": 3.836416,
+          "duration": 0.3125
+        },
+        {
+          "text": "and",
+          "start": 4.1625,
+          "duration": 0.095125
+        },
+        {
+          "text": "seventy-six",
+          "start": 4.271208,
+          "duration": 0.706541
+        },
+        {
+          "text": "seconds",
+          "start": 4.991291,
+          "duration": 0.407625
+        },
+        {
+          "text": "of",
+          "start": 5.4125,
+          "duration": 0.095125
+        },
+        {
+          "text": "manual",
+          "start": 5.521208,
+          "duration": 0.421208
+        },
+        {
+          "text": "work",
+          "start": 5.955958,
+          "duration": 0.461958
+        },
+        {
+          "text": "So",
+          "start": 7.359791,
+          "duration": 0.244583
+        },
+        {
+          "text": "this",
+          "start": 7.617916,
+          "duration": 0.258166
+        },
+        {
+          "text": "demonstrates",
+          "start": 7.889666,
+          "duration": 0.692916
+        },
+        {
+          "text": "the",
+          "start": 8.596208,
+          "duration": 0.081541
+        },
+        {
+          "text": "handoff",
+          "start": 8.691291,
+          "duration": 0.638583
+        },
+        {
+          "text": "not",
+          "start": 9.506541,
+          "duration": 0.176625
+        },
+        {
+          "text": "a",
+          "start": 9.69675,
+          "duration": 0.067916
+        },
+        {
+          "text": "six-second",
+          "start": 9.77825,
+          "duration": 0.679333
+        },
+        {
+          "text": "speed",
+          "start": 10.471208,
+          "duration": 0.326083
+        },
+        {
+          "text": "claim",
+          "start": 10.810875,
+          "duration": 0.543458
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "text": "The newer recovery flow is tested locally. Those public transactions show the earlier deployment. The idea is simple: finish the old round, pay what's owed, check the funds, then start the next.",
+      "duration": 14.808,
+      "audio": "evidence/demo/narrated/audio/closing.mp3",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.1,
+          "duration": 0.176625
+        },
+        {
+          "text": "newer",
+          "start": 0.290208,
+          "duration": 0.339666
+        },
+        {
+          "text": "recovery",
+          "start": 0.643458,
+          "duration": 0.502708
+        },
+        {
+          "text": "flow",
+          "start": 1.159791,
+          "duration": 0.326083
+        },
+        {
+          "text": "is",
+          "start": 1.499458,
+          "duration": 0.176625
+        },
+        {
+          "text": "tested",
+          "start": 1.689666,
+          "duration": 0.421208
+        },
+        {
+          "text": "locally",
+          "start": 2.124458,
+          "duration": 0.516291
+        },
+        {
+          "text": "Those",
+          "start": 3.582625,
+          "duration": 0.339666
+        },
+        {
+          "text": "public",
+          "start": 3.935875,
+          "duration": 0.35325
+        },
+        {
+          "text": "transactions",
+          "start": 4.302708,
+          "duration": 0.733708
+        },
+        {
+          "text": "show",
+          "start": 5.05,
+          "duration": 0.217375
+        },
+        {
+          "text": "the",
+          "start": 5.280958,
+          "duration": 0.163041
+        },
+        {
+          "text": "earlier",
+          "start": 5.457625,
+          "duration": 0.35325
+        },
+        {
+          "text": "deployment",
+          "start": 5.824458,
+          "duration": 0.733708
+        },
+        {
+          "text": "The",
+          "start": 7.495666,
+          "duration": 0.190208
+        },
+        {
+          "text": "idea",
+          "start": 7.699458,
+          "duration": 0.489125
+        },
+        {
+          "text": "is",
+          "start": 8.202166,
+          "duration": 0.190208
+        },
+        {
+          "text": "simple",
+          "start": 8.405958,
+          "duration": 0.407625
+        },
+        {
+          "text": "finish",
+          "start": 9.044583,
+          "duration": 0.298916
+        },
+        {
+          "text": "the",
+          "start": 9.357083,
+          "duration": 0.149458
+        },
+        {
+          "text": "old",
+          "start": 9.520125,
+          "duration": 0.203791
+        },
+        {
+          "text": "round",
+          "start": 9.7375,
+          "duration": 0.448375
+        },
+        {
+          "text": "pay",
+          "start": 10.40325,
+          "duration": 0.230958
+        },
+        {
+          "text": "what's",
+          "start": 10.647833,
+          "duration": 0.298916
+        },
+        {
+          "text": "owed",
+          "start": 10.960333,
+          "duration": 0.35325
+        },
+        {
+          "text": "check",
+          "start": 11.585333,
+          "duration": 0.244583
+        },
+        {
+          "text": "the",
+          "start": 11.843458,
+          "duration": 0.081541
+        },
+        {
+          "text": "funds",
+          "start": 11.938583,
+          "duration": 0.461958
+        },
+        {
+          "text": "then",
+          "start": 12.699458,
+          "duration": 0.163041
+        },
+        {
+          "text": "start",
+          "start": 12.876083,
+          "duration": 0.35325
+        },
+        {
+          "text": "the",
+          "start": 13.242916,
+          "duration": 0.081541
+        },
+        {
+          "text": "next",
+          "start": 13.338041,
+          "duration": 0.529875
+        }
+      ]
+    }
+  ]
+}

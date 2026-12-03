@@ -516,10 +516,10 @@ function Footer() {
   return (
     <footer className="footer closing">
       <div className="wrap">
-        <div className="footer-top"><a href="#top" className="footer-brand"><Brand /></a><p>Finish one round,<br />then start the next.</p><a className="btn btn--primary" href="#demo">Replay the recorded run <Arrow /></a></div>
+        <div className="footer-top"><a href="#top" className="footer-brand"><Brand /></a><p>Finish one round,<br />then start the next.</p><div className="footer-demo-links"><a className="btn btn--primary" href="#demo">Replay the recorded run <Arrow /></a><a href="/demo/">Watch the narrated demo ↗</a></div></div>
         <div className="footer-columns">
           <div><h3>Explore</h3><a href="#demo">Guided replay</a><a href="#protocol">How it works</a><a href="#evidence">Past rounds</a><a href="#order-lab">Order builder</a><a href="#deployments">Networks</a></div>
-          <div><h3>Evidence</h3><a href="#limits">Claim limits</a><a href="./docs/public-testnet-20261123.md" target="_blank" rel="noreferrer noopener">Documentation ↗</a><a href="./evidence/public-testnet.json" target="_blank" rel="noreferrer noopener">Evidence JSON ↗</a></div>
+          <div><h3>Evidence</h3><a href="/demo/">Narrated walkthrough ↗</a><a href="#limits">Claim limits</a><a href="./docs/public-testnet-20261123.md" target="_blank" rel="noreferrer noopener">Documentation ↗</a><a href="./evidence/public-testnet.json" target="_blank" rel="noreferrer noopener">Evidence JSON ↗</a></div>
         </div>
         <div className="footer-bottom"><span>AFTERHOURS · BUILT ON REACTIVE</span><p>Recorded test results. No real-money trading or guaranteed speed.</p></div>
       </div>

@@ -563,3 +563,7 @@ a, button { scroll-margin-top: 96px; }
   a { text-decoration: none; }
 }
 
+
+.footer-demo-links{display:grid;justify-items:start;gap:10px}
+.footer-demo-links>a:not(.btn){font-size:13px;color:var(--muted,#626b62);text-underline-offset:4px}
+.footer-demo-links>a:focus-visible{outline:3px solid var(--accent,#f35e36);outline-offset:4px}

@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-02T20:17:11.346919+00:00",
+  "links": [
+    {
+      "url": "https://github.com/tommycet/afterhours-reactive-omni",
+      "status": 200,
+      "exitCode": 0,
+      "headers": [
+        "content-type: text/html; charset=utf-8"
+      ]
+    },
+    {
+      "url": "https://afterhours-omni.surge.sh/",
+      "status": 200,
+      "exitCode": 0,
+      "headers": [
+        "content-type: text/html; charset=UTF-8",
+        "content-length: 1915"
+      ]
+    },
+    {
+      "url": "https://afterhours-omni.surge.sh/demo/",
+      "status": 404,
+      "exitCode": 0,
+      "headers": [
+        "content-type: text/html; charset=utf-8",
+        "content-length: 8247"
+      ]
+    },
+    {
+      "url": "https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4",
+      "status": 404,
+      "exitCode": 0,
+      "headers": [
+        "content-type: text/html; charset=utf-8",
+        "content-length: 8247"
+      ]
+    }
+  ],
+  "publicAssets": [
+    {
+      "url": "https://afterhours-omni.surge.sh/assets/index-DVjLmGXw.js",
+      "bytes": 455215,
+      "sha256": "686d60d891a8d3391033bcf6190094e118af8a9179bce3a1dafe414f8e3d8b97",
+      "matchesCurrentLocalBuild": false
+    }
+  ],
+  "publicHtmlMatchesLocal": false,
+  "video": {
+    "url": "https://diet-promises-number-beaver.trycloudflare.com/afterhours-demo-narrated.mp4",
+    "bytes": 10254390,
+    "sha256": "fe5da0d7771318eb0521f7bd9de5bd4ef1236bb2a582e68c2a2c6c64f0e3668a",
+    "matchesApprovedMp4": true,
+    "rangeStatus": 206,
+    "resolvedVia": "Public Google DNS answer; TLS hostname verification preserved"
+  }
+}

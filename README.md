@@ -18,8 +18,15 @@ and the [completion verification record](evidence/completion/verification.md) fo
 - **Accepted evidence:** [execution report](evidence/live/20261125/paired-cutoff/execution-report.md), [measured JSON](evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json), and [deployment manifest](config/deployments.20261123.json).
 - **Source:** [https://github.com/tommycet/afterhours-reactive-omni](https://github.com/tommycet/afterhours-reactive-omni).
 - **Live application:** [independent Surge production demo](https://afterhours-omni.surge.sh/).
-- **Recorded demo:** [163-second MP4](https://afterhours-omni.surge.sh/demo/afterhours-demo-updated.mp4) · [recording manifest](evidence/demo/recording-manifest-updated.json).
+- **Narrated demo:** [watch the 2:34 walkthrough](https://afterhours-omni.surge.sh/demo/) · [1080p MP4](https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4) · [transcript](evidence/demo/narrated/transcript.md) · [recording manifest](evidence/demo/recording-manifest-narrated.json).
+- **For protocol integrators:** [who this helps, existing interfaces, adaptation points and local checks](docs/integrator-guide.md).
 - **License:** [MIT License](LICENSE).
+
+The current frontend, watch page, video, captions and transcript were published and independently
+byte-verified on December 2. The narrated MP4 supports seeking and no longer depends on a tunnel.
+See [submission readiness](docs/submission-ready-2026-12-02.md) for the release state and remaining
+owner inputs; [the earlier judging audit](docs/judging-audit-2026-12-02.md) records the checks before
+the permanent-hosting repair. The newer recovery mechanism still has local rather than public execution evidence.
 
 | Step | Chain | Accepted transaction |
 |---:|---|---|
@@ -144,7 +151,7 @@ economic params                      requests destination callback              
 - Origin records immutably commit their parent link; the evidence verifier checks the observed open-parent/close-record equality. The destination callback does **not** carry parent-digest bytes. Reactive requires the previous close acknowledgement and, when that immutable ACK records a deficit, a separate current readiness revision. Unichain independently checks ordered session/round, prior-close price, solvency, margin and cutoff.
 - Scheduled cutoffs reject late orders locally. An unscheduled external close has a delivery window before the destination learns of it; no retroactive prevention claim is made.
 - Safe is a post-run RPC observation used to accept the report, not a runtime contract finality gate. The main accepted financial example has zero PnL/fee; the historical deficit example is separate.
-- The current workspace includes the public recorded replay and a separate five-case failure lab with scenario selection, checkpoint navigation, blocked-action jumps, exact accounting and Solidity source provenance. The hosted overview includes a five-stage interactive engineering drawing; its explanation is distinct from the verified failure recordings. The 163-second video includes both.
+- The current workspace includes the public recorded replay and a separate five-case failure lab with scenario selection, checkpoint navigation, blocked-action jumps, exact accounting and Solidity source provenance. The hosted overview includes a five-stage interactive engineering drawing; its explanation is distinct from the verified failure recordings. The earlier 163-second captioned cut includes both; the current 154-second narrated video focuses on the actual recovery controls and public proof, with synchronized continuous navigation.
 - Public source is linked above. DoraHacks Build creation and submission are intentionally left to the owner; no submission success is claimed. See `docs/judge-readiness.md` for the ranked evidence gaps and bounded answers.
 
 ## What is not claimed
@@ -169,7 +176,7 @@ economic params                      requests destination callback              
 ## Local verification
 
 ```sh
-git clone <this-repo>
+git clone https://github.com/tommycet/afterhours-reactive-omni.git reactive-omni-buildathon
 cd reactive-omni-buildathon
 make deps
 make test-local
@@ -197,7 +204,7 @@ bunx playwright test -c web/playwright.config.ts -g "tampered manifest" # alert,
 UI:
 
 ```sh
-bun install
+bun install --frozen-lockfile
 make ui
 bun run trace-server        # local read-only scenario server
 bun run dev                 # Vite at http://127.0.0.1:5173

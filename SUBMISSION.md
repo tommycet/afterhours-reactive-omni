@@ -28,6 +28,9 @@ Scheduled cutoffs reject late orders locally; an unscheduled external close has 
 
 ## Problem
 
+For protocol engineers evaluating this workflow, the [integrator guide](docs/integrator-guide.md)
+maps the existing interfaces, adaptation points, funding assumptions and reproducible failure tests.
+
 A session boundary on one chain can leave a derivatives book on another chain accepting stale orders or opening a new epoch before the previous close has been accounted for. A local timestamp cannot observe an issuer-driven event elsewhere, while a conventional event watcher must operate its own durable request/acknowledgement journal. The required invariant is stronger than delivering a callback: the old session must stop at its committed cutoff, its position must settle, and the next session must carry the acknowledged close lineage before its basis and orders become active.
 
 ## Solution
@@ -171,16 +174,16 @@ Open `http://127.0.0.1:5173`. For a static production build, run `bun run build`
 
 ## Demo and video narration
 
-- **Public recorded demo:** https://afterhours-omni.surge.sh/demo/afterhours-demo-updated.mp4 — **163 seconds**, 1280×720 H.264, below the three-minute maximum. Verified byte-for-byte on Surge; see the [recording manifest](evidence/demo/recording-manifest-updated.json).
-- **Live demo narration:** [`DEMO_SCRIPT.md`](DEMO_SCRIPT.md), targeting **2:00**. Begin at `#top`, explain the diagram, use the four-step recorded walkthrough at `#demo`, then inspect the six receipts, distinguish origin/verifier lineage from destination checks, and show accounting, operator-inclusive timing and limitations. The published MP4 includes the current recovery drawing and recorded local readiness checkpoints.
-- **Video narration/storyboard:** [`VIDEO_SCRIPT.md`](VIDEO_SCRIPT.md), targeting **2:45**, 16:9, readable at 720p. This keeps the recording below the required three-minute maximum.
-- The canonical proof for both is [`paired-scheduled-loop-measured.json`](evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json), with the [execution report](evidence/live/20261125/paired-cutoff/execution-report.md) as companion evidence. The published cut uses the reproducible Playwright/ffmpeg recorder in [`web/scripts/record-demo.mjs`](web/scripts/record-demo.mjs); its full decode and exact media properties are recorded in the manifest.
+- **Public narrated demo:** https://afterhours-omni.surge.sh/demo/ — **154.03 seconds**, 1920×1080 H.264 at 30 fps with AAC speech, captions and a transcript. Direct MP4: https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4. See the [recording manifest](evidence/demo/recording-manifest-narrated.json).
+- **Approved script and capture:** [`VIDEO_SCRIPT.md`](VIDEO_SCRIPT.md). A continuous production-app recording follows the missing debt, partial payment, cleared debt, restored funds, opening request and accepted opening. The measured neural voice sets the cursor, click and scroll timing. Narration is AI-generated.
+- **Evidence scope:** The recovery controls show saved local contract-test outcomes. The public six-transaction route shows the earlier November deployment, with a 382-second operator-inclusive observation containing 376 seconds of manual work. The video makes both distinctions explicit.
+- **Reproduction and checks:** [`web/scripts/record-narrated-demo.mjs`](web/scripts/record-narrated-demo.mjs), [`render-narrated-demo.py`](web/scripts/render-narrated-demo.py), and [`verify-narrated-demo.py`](web/scripts/verify-narrated-demo.py). Full decode, frame/state checks, word-window audio checks and exact published bytes are retained in `evidence/completion/narrated-demo-20261202/`. The former silent still-frame video remains separately available as `afterhours-demo-updated.mp4`.
 
 ## External-links checklist
 
-Public source, the hosted explorer and the updated video are available. **DoraHacks Build creation and submission are intentionally deferred at the owner’s request.**
+Public source, the hosted explorer and the narrated video are available. **DoraHacks Build creation and submission are intentionally deferred at the owner’s request.**
 
 - [x] **Public source URL — AVAILABLE.** https://github.com/tommycet/afterhours-reactive-omni
-- [x] **Public demo video URL — AVAILABLE / REQUIRED.** https://afterhours-omni.surge.sh/demo/afterhours-demo-updated.mp4 is the verified **163-second** published cut.
+- [x] **Public demo video URL — AVAILABLE / REQUIRED.** https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4 is the **154.03-second** narrated cut; the watch page is https://afterhours-omni.surge.sh/demo/.
 - [ ] **DoraHacks BUIDL URL — OWNER STEP.** No Build or submission created. Prepared organizer answers are in `docs/organizer-answers.md`.
 - [x] **Hosted application URL — AVAILABLE.** https://afterhours-omni.surge.sh/ is the verified independent production deployment. Surge is the current persistent host; earlier temporary Vercel evidence is historical.

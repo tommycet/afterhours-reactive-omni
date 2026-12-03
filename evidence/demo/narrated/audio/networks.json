@@ -1,0 +1,125 @@
+{
+  "inputSha256": "a722e22ff13cebb4e9ff819c3a32e5e11fd1c19a6d4eb06529c343d296c7d6a6",
+  "words": [
+    {
+      "text": "Base",
+      "start": 0.1,
+      "duration": 0.326083
+    },
+    {
+      "text": "announces",
+      "start": 0.439666,
+      "duration": 0.543458
+    },
+    {
+      "text": "the",
+      "start": 0.99675,
+      "duration": 0.095125
+    },
+    {
+      "text": "change",
+      "start": 1.105416,
+      "duration": 0.692916
+    },
+    {
+      "text": "Reactive",
+      "start": 2.740208,
+      "duration": 0.638583
+    },
+    {
+      "text": "passes",
+      "start": 3.392375,
+      "duration": 0.448375
+    },
+    {
+      "text": "the",
+      "start": 3.854333,
+      "duration": 0.108708
+    },
+    {
+      "text": "instruction",
+      "start": 3.976625,
+      "duration": 0.611416
+    },
+    {
+      "text": "along",
+      "start": 4.601625,
+      "duration": 0.529875
+    },
+    {
+      "text": "Unichain",
+      "start": 6.069041,
+      "duration": 0.692916
+    },
+    {
+      "text": "updates",
+      "start": 6.775541,
+      "duration": 0.489125
+    },
+    {
+      "text": "the",
+      "start": 7.27825,
+      "duration": 0.108708
+    },
+    {
+      "text": "balances",
+      "start": 7.400541,
+      "duration": 0.58425
+    },
+    {
+      "text": "and",
+      "start": 7.998375,
+      "duration": 0.108708
+    },
+    {
+      "text": "confirms",
+      "start": 8.120666,
+      "duration": 0.679333
+    },
+    {
+      "text": "the",
+      "start": 8.813583,
+      "duration": 0.081541
+    },
+    {
+      "text": "result",
+      "start": 8.908708,
+      "duration": 0.625
+    },
+    {
+      "text": "The",
+      "start": 10.471208,
+      "duration": 0.149458
+    },
+    {
+      "text": "next",
+      "start": 10.63425,
+      "duration": 0.3125
+    },
+    {
+      "text": "round",
+      "start": 10.960333,
+      "duration": 0.298916
+    },
+    {
+      "text": "waits",
+      "start": 11.272833,
+      "duration": 0.326083
+    },
+    {
+      "text": "for",
+      "start": 11.6125,
+      "duration": 0.108708
+    },
+    {
+      "text": "that",
+      "start": 11.734791,
+      "duration": 0.217375
+    },
+    {
+      "text": "confirmation",
+      "start": 11.96575,
+      "duration": 0.842375
+    }
+  ]
+}

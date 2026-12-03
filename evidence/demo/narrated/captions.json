@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0.7028330802917481,
+    "end": 3.051124080291748,
+    "text": "Here's the problem Afterhours handles.",
+    "scene": "overview"
+  },
+  {
+    "start": 3.872958080291748,
+    "end": 9.373374080291748,
+    "text": "When trading runs across different blockchains, asking to close a round doesn't mean it's finished.",
+    "scene": "overview"
+  },
+  {
+    "start": 10.19087408029175,
+    "end": 13.897832080291748,
+    "text": "Starting the next one too soon can leave money unresolved.",
+    "scene": "overview"
+  },
+  {
+    "start": 16.025833034515383,
+    "end": 17.844165034515385,
+    "text": "Base announces the change.",
+    "scene": "networks"
+  },
+  {
+    "start": 18.66604103451538,
+    "end": 21.177333034515385,
+    "text": "Reactive passes the instruction along.",
+    "scene": "networks"
+  },
+  {
+    "start": 21.994874034515384,
+    "end": 25.579541034515383,
+    "text": "Unichain updates the balances and confirms the result.",
+    "scene": "networks"
+  },
+  {
+    "start": 26.397041034515382,
+    "end": 28.853958034515383,
+    "text": "The next round waits for that confirmation.",
+    "scene": "networks"
+  },
+  {
+    "start": 30.977832937240603,
+    "end": 32.9184989372406,
+    "text": "Let me show you where that matters.",
+    "scene": "local-test"
+  },
+  {
+    "start": 33.7403329372406,
+    "end": 39.62116493724059,
+    "text": "This is a recorded contract test, so clicking through it doesn't send money or create transactions.",
+    "scene": "local-test"
+  },
+  {
+    "start": 41.75383296012878,
+    "end": 45.55587396012878,
+    "text": "The round has closed, but five test dollars are still owed.",
+    "scene": "missing-money"
+  },
+  {
+    "start": 46.377748960128784,
+    "end": 47.70695796012878,
+    "text": "Trading pauses.",
+    "scene": "missing-money"
+  },
+  {
+    "start": 48.52449896012878,
+    "end": 53.06020696012878,
+    "text": "The system keeps that shortfall visible instead of pretending everything is fine.",
+    "scene": "missing-money"
+  },
+  {
+    "start": 55.19383301734924,
+    "end": 56.577416017349236,
+    "text": "Now we pay three.",
+    "scene": "partial-payment"
+  },
+  {
+    "start": 57.39924901734924,
+    "end": 59.978499017349236,
+    "text": "That helps, but two are still missing.",
+    "scene": "partial-payment"
+  },
+  {
+    "start": 60.79599901734924,
+    "end": 62.69587401734924,
+    "text": "So trading stays closed.",
+    "scene": "partial-payment"
+  },
+  {
+    "start": 64.81883301734923,
+    "end": 66.13445701734925,
+    "text": "Let's pay the rest.",
+    "scene": "debt-cleared"
+  },
+  {
+    "start": 66.95633301734924,
+    "end": 68.04099901734924,
+    "text": "The debt's gone.",
+    "scene": "debt-cleared"
+  },
+  {
+    "start": 68.85849901734925,
+    "end": 71.65512401734924,
+    "text": "But notice, trading is still closed.",
+    "scene": "debt-cleared"
+  },
+  {
+    "start": 72.47262401734923,
+    "end": 75.67687401734925,
+    "text": "One trader doesn't yet have enough money for the next round.",
+    "scene": "debt-cleared"
+  },
+  {
+    "start": 77.80283298492431,
+    "end": 79.48533198492431,
+    "text": "We add the missing funds.",
+    "scene": "request"
+  },
+  {
+    "start": 80.30716598492431,
+    "end": 83.90545698492433,
+    "text": "Reactive now has the records it needs and asks to open.",
+    "scene": "request"
+  },
+  {
+    "start": 84.7229579849243,
+    "end": 87.53316498492433,
+    "text": "An opening request still isn't an open market.",
+    "scene": "request"
+  },
+  {
+    "start": 89.65883316993713,
+    "end": 93.17558216993713,
+    "text": "The trading book checks the money again when the request arrives.",
+    "scene": "trading-resumes"
+  },
+  {
+    "start": 93.99741616993713,
+    "end": 97.13370716993713,
+    "text": "This time it passes, and the next round opens.",
+    "scene": "trading-resumes"
+  },
+  {
+    "start": 97.95120816993713,
+    "end": 102.37829116993714,
+    "text": "That final check matters if someone withdraws money while the request is travelling.",
+    "scene": "trading-resumes"
+  },
+  {
+    "start": 107.57083311080932,
+    "end": 110.82941511080934,
+    "text": "There's also a public test-network run you can inspect.",
+    "scene": "public-proof"
+  },
+  {
+    "start": 111.65124911080932,
+    "end": 117.79029011080934,
+    "text": "These six transaction records show round four closing and round five opening across the three networks.",
+    "scene": "public-proof"
+  },
+  {
+    "start": 118.60779111080933,
+    "end": 121.18699911080932,
+    "text": "Each link opens the original transaction.",
+    "scene": "public-proof"
+  },
+  {
+    "start": 124.3708330631256,
+    "end": 130.80874906312562,
+    "text": "That run took three hundred and eighty-two seconds, including three hundred and seventy-six seconds of manual work.",
+    "scene": "honest-timing"
+  },
+  {
+    "start": 131.6306240631256,
+    "end": 135.7451660631256,
+    "text": "So this demonstrates the handoff, not a six-second speed claim.",
+    "scene": "honest-timing"
+  },
+  {
+    "start": 137.88483300209046,
+    "end": 140.54558200209047,
+    "text": "The newer recovery flow is tested locally.",
+    "scene": "closing"
+  },
+  {
+    "start": 141.36745800209047,
+    "end": 144.46299900209047,
+    "text": "Those public transactions show the earlier deployment.",
+    "scene": "closing"
+  },
+  {
+    "start": 145.28049900209047,
+    "end": 151.77274900209048,
+    "text": "The idea is simple: finish the old round, pay what's owed, check the funds, then start the next.",
+    "scene": "closing"
+  }
+]

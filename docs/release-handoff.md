@@ -2,15 +2,18 @@
 
 - Source: https://github.com/tommycet/afterhours-reactive-omni
 - Application: https://afterhours-omni.surge.sh/
-- Updated demo: https://afterhours-omni.surge.sh/demo/afterhours-demo-updated.mp4
+- Narrated watch page: https://afterhours-omni.surge.sh/demo/
+- Permanent MP4: https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4
+- Permanent delivery: published and independently byte-verified December 2; video ranges return HTTP 206.
 - Verification and source hashes: [completion evidence](../evidence/completion/verification.md)
+- Current judging audit: [fresh results and release gaps](judging-audit-2026-12-02.md)
+- Latest submission readiness: [release status and owner inputs](submission-ready-2026-12-02.md)
+- Integrator guide: [interfaces, adaptation and reproducible checks](integrator-guide.md)
 - Prepared organizer responses: [organizer answers](organizer-answers.md)
 
-The updated demo is 163 seconds, 1280×720 H.264. Its complete decode passed, and the published
-1,982,289 bytes match SHA-256 `619d77a4838500a160a400ff21a2a2a2bfee6f8e517476900d804660eeb15067`.
-The application, static trace manifest, trace bundle, mechanism document and video were fetched
-back from Surge and compared byte for byte. Video range requests return HTTP 206.
+The approved narrated demo is 154.246 seconds, 1920×1080 H.264 at 30 fps with AAC speech. It is a continuous production-app capture with measured speech cues, real cursor movement, scrolling and clicks. English captions are burned into the MP4 and provided as VTT/SRT; the local watch page also links a transcript. Narration is AI-generated with a generic voice.
 
+The approved 10,254,390 bytes have SHA-256 `fe5da0d7771318eb0521f7bd9de5bd4ef1236bb2a582e68c2a2c6c64f0e3668a`, matching the recording manifest and verified permanent public download. Full decoding, decoded-frame comparisons, exact recovery-state checks and audio timing/levels are recorded in `evidence/completion/narrated-demo-20261202/`. This corrects the earlier handoff's mismatched duration, size and hash. The earlier 163-second silent still-frame cut is preserved separately.
 The overview now has an original interactive engineering drawing with five reversible stages.
 It distinguishes fixed historical receipts, changing debt/margin, readiness delivery, callback
 request and destination acceptance. It is explicitly illustrative, with separate links to the
@@ -22,16 +25,20 @@ The production browser suite passed all 13 cases. Parser validation passed 20 te
 capture validation passed 11. The independent source review's two concrete findings were fixed
 and re-reviewed. Retained output records the scope of each check; this is not an external audit.
 
-The public repository exports the current source and retained evidence. `SOURCE-MANIFEST.json`
-records every exported input's hash. Wallets, local sessions, dependency checkouts, caches and
+The public repository contains an exported source snapshot and retained evidence. A fresh anonymous
+clone at `5b2a0d5c799669a35d7a3bf2207f02f2fb1a7f91` matched all 443 entries in `SOURCE-MANIFEST.json`.
+The two current core contracts match that earlier snapshot. Its frontend/media differ from the
+now-published permanent site; the current source update and its manifest are tracked in the latest
+submission-readiness record. Publication of any snapshot does not establish later changes. Wallets, local sessions, dependency checkouts, caches and
 unrelated research dumps are excluded. `make deps` and `bun install --frozen-lockfile` restore
 the pinned dependencies. The original development checkout and its inherited history are preserved.
-The manual self-hosted workflow is retained as `docs/ci/local-verification.yml.example`; the GitHub
-credential has no workflow-publication scope, so no hosted workflow or CI badge is implied.
+The manual self-hosted workflow is retained as `docs/ci/local-verification.yml.example`;
+no hosted workflow run or CI badge is implied.
 
 ## Before the owner submits
 
-No DoraHacks Build was created or submitted. Complete the personal organizer responses truthfully:
+No DoraHacks Build was created or submitted by this continuation. The owner reports that Afterhours
+is available in the Build selector; no submitted-entry confirmation has been observed. Complete the personal organizer responses truthfully:
 first Reactive/contract experience, actual smart-contract experience, team arrangement and discovery
 source. Select the track deliberately; the existing materials target Every Second Counts.
 

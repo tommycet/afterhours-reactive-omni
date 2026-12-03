@@ -1,0 +1,111 @@
+Reactive Omni Buildathon: Last Push Before the Finish Line
+Bounties
+Reactive Omni Buildathon: Last Push Before the Finish Line
+Reactive Network
+Dec 2, 2026
+—
+2 min read
+When we
+opened Reactive Omni Buildathon
+on November 5th, we hoped builders would find out what one-second blocks make possible. So far we’ve had almost 300 builds. With three days left before submissions close on
+December 5th at 20:00 UTC
+, here's where things stand and what happens next.
+Short Version for Newcomers
+Reactive Omni Buildathon
+is a month-long event for building with reactive contracts: on-chain rules that watch for events on one chain and act on another, with no bots or servers in between. Three tracks share
+$5,500 in prizes, paid in REACT
+. Submissions close December 5th at 20:00 UTC, and we'll announce winners
+on or before December 19th
+.
+What Builders Made
+We've been reading submissions as they arrive, and the range has surprised us. Stop-losses and take-profits were expected, and there are plenty of good ones. But builders also took on bridge-exploit circuit breakers, withdrawal queues that settle themselves, cross-chain credit, and protocols that pause across several chains at once.
+What stood out most was how seriously people took measurement. Many Every Second Counts entries didn't just claim speed. They ran dozens of live loops, reported medians and percentiles, and in some cases benchmarked themselves against a polling keeper. That's exactly the kind of evidence we hoped the track would produce.
+Final Checklist
+If you're still building, make sure your submission includes:
+A public, open-source repository
+Deployed contract addresses
+on Reactive mainnet or Lasna
+Transaction hashes showing the full loop,
+from origin event to callback
+A demo video under three minutes
+For Every Second Counts:
+your measured full-loop latency and how you measured it
+You can keep updating your submission until the deadline. One practical tip from the dev chat: if Foundry throws a deserialization error when reading Lasna receipts, run `foundryup`. Newer versions read them without trouble.
+How Judging Works
+Every entry goes through two automatic checks before anyone scores it. First, we look at the repository: is it public, was it built during the event, and does it contain a working reactive contract? Second, we verify every submitted contract address and transaction hash on-chain. Entries whose evidence doesn't exist on any chain won't be scored.
+Entries that pass are scored with points on four equally weighted criteria:
+Execution:
+Does it run, with reactive transactions and callbacks visible on-chain?
+Integration:
+Does the reactive contract do real work or is it bolted on?
+Usefulness:
+Does it solve a problem real users have?
+Craft:
+Readable code, a working demo, and documentation someone else could follow.
+Prizes
+Prizes are denominated in USD and paid in REACT.
+Every Second Counts:
+$2,000 for the first place, $250 for the runner-up
+Set It and Forget It:
+$2,000 for the first place, $250 for the runner-up
+Reactive Meets AI:
+$1,000 for the first place
+What's Next
+Submissions close on
+December 5th at 20:00 UTC
+. We'll spend the next two weeks reviewing every entry and announce the winners
+on or before December 19th
+, here and on the
+DoraHacks page
+. We'll contact winners directly to arrange payouts.
+Good luck, and make every second count!
+About Reactive Network
+Reactive Network is an EVM automation layer built around reactive contracts — event-driven smart contracts for cross-chain execution. It runs on CometBFT consensus, providing deterministic finality with roughly one-second block times while maintaining full EVM compatibility. Reactive contracts subscribe to event logs across EVM chains and execute Solidity logic automatically when matching events occur, issuing cross-chain callback transactions when their conditions are met.
+Website
+|
+Blog
+|
+X
+|
+Telegram
+|
+Discord
+|
+Docs
+Build once — react everywhere!
+Read more
+Reactive MCP: Live Diagnosis for Reactive Contracts
+Today we're releasing Reactive MCP, a server that lets your AI agent answer questions from live chain data. Point Claude, Cursor, VS Code, or ChatGPT at https://mcp.rnk.dev/mcp, paste a contract address, and ask why it didn't react. The agent pulls subscriptions, balances,
+Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys
+Reactive Omni has been live on mainnet since October 28th. Starting tomorrow, November 5th, we're opening it up to builders: Reactive Omni Buildathon runs until December 5th, with $5,500 in prizes, paid in REACT, across three tracks. Registration and submissions run through DoraHacks.
+
+
+Short Version for Newcomers
+Reactive Circuit: Incentive Program For Working Integrations
+Over the past two years we have run a hackathon, a mainnet build campaign, and three bounty sprints. Judging all of them taught us what a good reactive integration looks like: it fits the project it sits in, it beats the alternatives a team could have reached for, and it
+Reactive Mainnet: Migration Complete
+Migration is complete. Reactive Mainnet is now running on the Omni fork.
+
+
+What's Different
+
+
+
+Mainnet gets the same upgrade Lasna got on October 7th. The biggest change is that the RVM is gone. Reactive contracts now deploy once, to a single environment, as standard Solidity targeting version 0.
+Reactive Delegation
+A blockchain is only as trustworthy as the people keeping it running. With Reactive Network’s move to CometBFT consensus, that job falls to validators and the REACT holders who back them.
+
+Delegation is how any REACT holder can take part. You don’t need to run a node: back
+Reactive Network: Towards the New Mainnet
+Heads up: Reactive Mainnet goes offline for migration on Wednesday, October 28th, at 12:00 UTC.
+
+
+Why Pause?
+
+
+
+On October 7th, Lasna testnet completed its migration to the Omni fork. Now it's mainnet's turn: Reactive Mainnet is leaving the legacy Geth and Prysm stack and moving
+Reactive Staking: Season 10
+Reactive Staking Season 9 closes at block 7,196,129 on Wednesday, October 14th, and its one-month pool expires with it. Season 10 picks up on the very next block with a two-week pool that runs until the Omni upgrade goes live on Reactive mainnet on October 28th.
+Reactive x Robinhood: Chain Integration
+Reactive integrates with Robinhood Chain, an Ethereum Layer-2 built for tokenized real-world assets, as both an origin and a destination chain within Reactive Network. Stock Tokens and the DeFi built around them already trade around the clock. With Reactive, the logic that manages them can run around the

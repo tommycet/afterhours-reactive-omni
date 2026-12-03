@@ -1,0 +1,140 @@
+{
+  "inputSha256": "7cb676468d2eee4585a6e4d66eb77a08ef75c2d583e1beca4333f028ee39a998",
+  "words": [
+    {
+      "text": "That",
+      "start": 0.1,
+      "duration": 0.326083
+    },
+    {
+      "text": "run",
+      "start": 0.439666,
+      "duration": 0.230958
+    },
+    {
+      "text": "took",
+      "start": 0.68425,
+      "duration": 0.190208
+    },
+    {
+      "text": "three",
+      "start": 0.888041,
+      "duration": 0.285333
+    },
+    {
+      "text": "hundred",
+      "start": 1.186958,
+      "duration": 0.298916
+    },
+    {
+      "text": "and",
+      "start": 1.499458,
+      "duration": 0.122291
+    },
+    {
+      "text": "eighty-two",
+      "start": 1.635333,
+      "duration": 0.516291
+    },
+    {
+      "text": "seconds",
+      "start": 2.165208,
+      "duration": 0.557083
+    },
+    {
+      "text": "including",
+      "start": 2.994041,
+      "duration": 0.543458
+    },
+    {
+      "text": "three",
+      "start": 3.551083,
+      "duration": 0.27175
+    },
+    {
+      "text": "hundred",
+      "start": 3.836416,
+      "duration": 0.3125
+    },
+    {
+      "text": "and",
+      "start": 4.1625,
+      "duration": 0.095125
+    },
+    {
+      "text": "seventy-six",
+      "start": 4.271208,
+      "duration": 0.706541
+    },
+    {
+      "text": "seconds",
+      "start": 4.991291,
+      "duration": 0.407625
+    },
+    {
+      "text": "of",
+      "start": 5.4125,
+      "duration": 0.095125
+    },
+    {
+      "text": "manual",
+      "start": 5.521208,
+      "duration": 0.421208
+    },
+    {
+      "text": "work",
+      "start": 5.955958,
+      "duration": 0.461958
+    },
+    {
+      "text": "So",
+      "start": 7.359791,
+      "duration": 0.244583
+    },
+    {
+      "text": "this",
+      "start": 7.617916,
+      "duration": 0.258166
+    },
+    {
+      "text": "demonstrates",
+      "start": 7.889666,
+      "duration": 0.692916
+    },
+    {
+      "text": "the",
+      "start": 8.596208,
+      "duration": 0.081541
+    },
+    {
+      "text": "handoff",
+      "start": 8.691291,
+      "duration": 0.638583
+    },
+    {
+      "text": "not",
+      "start": 9.506541,
+      "duration": 0.176625
+    },
+    {
+      "text": "a",
+      "start": 9.69675,
+      "duration": 0.067916
+    },
+    {
+      "text": "six-second",
+      "start": 9.77825,
+      "duration": 0.679333
+    },
+    {
+      "text": "speed",
+      "start": 10.471208,
+      "duration": 0.326083
+    },
+    {
+      "text": "claim",
+      "start": 10.810875,
+      "duration": 0.543458
+    }
+  ]
+}

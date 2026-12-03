@@ -1,0 +1,139 @@
+1
+00:00:00,703 --> 00:00:03,051
+Here's the problem Afterhours handles.
+
+2
+00:00:03,873 --> 00:00:09,373
+When trading runs across different blockchains, asking to close a round
+doesn't mean it's finished.
+
+3
+00:00:10,191 --> 00:00:13,898
+Starting the next one too soon can leave money unresolved.
+
+4
+00:00:16,026 --> 00:00:17,844
+Base announces the change.
+
+5
+00:00:18,666 --> 00:00:21,177
+Reactive passes the instruction along.
+
+6
+00:00:21,995 --> 00:00:25,580
+Unichain updates the balances and confirms the result.
+
+7
+00:00:26,397 --> 00:00:28,854
+The next round waits for that confirmation.
+
+8
+00:00:30,978 --> 00:00:32,918
+Let me show you where that matters.
+
+9
+00:00:33,740 --> 00:00:39,621
+This is a recorded contract test, so clicking through it doesn't send money
+or create transactions.
+
+10
+00:00:41,754 --> 00:00:45,556
+The round has closed, but five test dollars are still owed.
+
+11
+00:00:46,378 --> 00:00:47,707
+Trading pauses.
+
+12
+00:00:48,524 --> 00:00:53,060
+The system keeps that shortfall visible instead of pretending everything is
+fine.
+
+13
+00:00:55,194 --> 00:00:56,577
+Now we pay three.
+
+14
+00:00:57,399 --> 00:00:59,978
+That helps, but two are still missing.
+
+15
+00:01:00,796 --> 00:01:02,696
+So trading stays closed.
+
+16
+00:01:04,819 --> 00:01:06,134
+Let's pay the rest.
+
+17
+00:01:06,956 --> 00:01:08,041
+The debt's gone.
+
+18
+00:01:08,858 --> 00:01:11,655
+But notice, trading is still closed.
+
+19
+00:01:12,473 --> 00:01:15,677
+One trader doesn't yet have enough money for the next round.
+
+20
+00:01:17,803 --> 00:01:19,485
+We add the missing funds.
+
+21
+00:01:20,307 --> 00:01:23,905
+Reactive now has the records it needs and asks to open.
+
+22
+00:01:24,723 --> 00:01:27,533
+An opening request still isn't an open market.
+
+23
+00:01:29,659 --> 00:01:33,176
+The trading book checks the money again when the request arrives.
+
+24
+00:01:33,997 --> 00:01:37,134
+This time it passes, and the next round opens.
+
+25
+00:01:37,951 --> 00:01:42,378
+That final check matters if someone withdraws money while the request is
+travelling.
+
+26
+00:01:47,571 --> 00:01:50,829
+There's also a public test-network run you can inspect.
+
+27
+00:01:51,651 --> 00:01:57,790
+These six transaction records show round four closing and round five opening
+across the three networks.
+
+28
+00:01:58,608 --> 00:02:01,187
+Each link opens the original transaction.
+
+29
+00:02:04,371 --> 00:02:10,809
+That run took three hundred and eighty-two seconds, including three hundred
+and seventy-six seconds of manual work.
+
+30
+00:02:11,631 --> 00:02:15,745
+So this demonstrates the handoff, not a six-second speed claim.
+
+31
+00:02:17,885 --> 00:02:20,546
+The newer recovery flow is tested locally.
+
+32
+00:02:21,367 --> 00:02:24,463
+Those public transactions show the earlier deployment.
+
+33
+00:02:25,280 --> 00:02:31,773
+The idea is simple: finish the old round, pay what's owed, check the funds,
+then start the next.
+

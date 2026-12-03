@@ -1,0 +1,170 @@
+{
+  "inputSha256": "a5ec476ae89a0b857b4e75a4622ce55bf15b21f8f77fe227bd89293a9c78595f",
+  "words": [
+    {
+      "text": "The",
+      "start": 0.1,
+      "duration": 0.163041
+    },
+    {
+      "text": "trading",
+      "start": 0.276625,
+      "duration": 0.448375
+    },
+    {
+      "text": "book",
+      "start": 0.738583,
+      "duration": 0.230958
+    },
+    {
+      "text": "checks",
+      "start": 0.983166,
+      "duration": 0.298916
+    },
+    {
+      "text": "the",
+      "start": 1.295666,
+      "duration": 0.095125
+    },
+    {
+      "text": "money",
+      "start": 1.404333,
+      "duration": 0.3125
+    },
+    {
+      "text": "again",
+      "start": 1.730416,
+      "duration": 0.326083
+    },
+    {
+      "text": "when",
+      "start": 2.070125,
+      "duration": 0.176625
+    },
+    {
+      "text": "the",
+      "start": 2.260333,
+      "duration": 0.081541
+    },
+    {
+      "text": "request",
+      "start": 2.355416,
+      "duration": 0.475541
+    },
+    {
+      "text": "arrives",
+      "start": 2.844583,
+      "duration": 0.652166
+    },
+    {
+      "text": "This",
+      "start": 4.438583,
+      "duration": 0.3125
+    },
+    {
+      "text": "time",
+      "start": 4.764666,
+      "duration": 0.258166
+    },
+    {
+      "text": "it",
+      "start": 5.036416,
+      "duration": 0.108708
+    },
+    {
+      "text": "passes",
+      "start": 5.158708,
+      "duration": 0.543458
+    },
+    {
+      "text": "and",
+      "start": 5.905958,
+      "duration": 0.108708
+    },
+    {
+      "text": "the",
+      "start": 6.02825,
+      "duration": 0.067916
+    },
+    {
+      "text": "next",
+      "start": 6.109791,
+      "duration": 0.3125
+    },
+    {
+      "text": "round",
+      "start": 6.435875,
+      "duration": 0.35325
+    },
+    {
+      "text": "opens",
+      "start": 6.802708,
+      "duration": 0.652166
+    },
+    {
+      "text": "That",
+      "start": 8.392375,
+      "duration": 0.27175
+    },
+    {
+      "text": "final",
+      "start": 8.677708,
+      "duration": 0.407625
+    },
+    {
+      "text": "check",
+      "start": 9.098916,
+      "duration": 0.27175
+    },
+    {
+      "text": "matters",
+      "start": 9.38425,
+      "duration": 0.366833
+    },
+    {
+      "text": "if",
+      "start": 9.764666,
+      "duration": 0.108708
+    },
+    {
+      "text": "someone",
+      "start": 9.886958,
+      "duration": 0.366833
+    },
+    {
+      "text": "withdraws",
+      "start": 10.267375,
+      "duration": 0.516291
+    },
+    {
+      "text": "money",
+      "start": 10.797291,
+      "duration": 0.27175
+    },
+    {
+      "text": "while",
+      "start": 11.082625,
+      "duration": 0.230958
+    },
+    {
+      "text": "the",
+      "start": 11.327166,
+      "duration": 0.095125
+    },
+    {
+      "text": "request",
+      "start": 11.435875,
+      "duration": 0.489125
+    },
+    {
+      "text": "is",
+      "start": 11.938583,
+      "duration": 0.122291
+    },
+    {
+      "text": "travelling",
+      "start": 12.074458,
+      "duration": 0.625
+    }
+  ]
+}

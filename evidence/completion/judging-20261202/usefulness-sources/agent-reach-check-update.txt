@@ -1,0 +1,1 @@
+{"schema_version": 1, "ok": false, "channel": null, "action": "check-update", "backend": null, "items": [], "meta": {"elapsed_ms": 0, "attempts": []}, "error": {"code": "BAD_INPUT", "message": "unknown command or channel: check-update; run `agent-reach help`", "hint": "Invalid arguments. Run `agent-reach channels` to see valid usage."}}

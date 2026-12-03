@@ -1,5 +1,11 @@
 # AFTERHOURS verification — December 2, 2026
 
+This is the earlier completion record, not a blanket verification of subsequent changes. Its
+`source-hashes.json` still matches 20 of 22 current inputs; `App.tsx` and `styles.css` changed later.
+The approved narrated recording separately pins those current frontend inputs. Preserve the old
+hashes/logs and use [the fresh judging audit](../../docs/judging-audit-2026-12-02.md) for current
+source identity, commands, public-link status and the current 154.246-second MP4.
+
 Current local source implements immutable settlement receipts and close-bound economic readiness.
 The retained November public transactions describe the earlier deployed source. They are not evidence
 that these extensions were deployed. No DoraHacks Build or submission was created by this continuation.
@@ -18,12 +24,13 @@ that these extensions were deployed. No DoraHacks Build or submission was create
 | Production build | Passed | [Build output](build.txt) |
 | Chromium production browser tests | 13 passed, 0 failed | [Browser output](browser-tests.txt) |
 | Rendered desktop/mobile | Zero horizontal overflow at 1440, 768, 390 and 320 pixels; no page errors | [Measurements](frontend-measurements.json), `hero-*.png`, `recovery-*.png` |
-| Recorded demo | 163 seconds; 1280×720 H.264; full decode passed | `evidence/demo/recording-manifest-updated.json` |
+| Narrated demo | 154.03 seconds; 1920×1080 H.264/AAC; continuous app capture, captions and full decode | `evidence/demo/recording-manifest-narrated.json`, `narrated-demo-20261202/` |
 | Clean source export | 94 Forge tests, all 9 harness scenarios, 14 timing/correlation tests, 144 UI tests, typecheck and build passed | `clean-export-*.txt` |
-| Public assets and video | Byte-identical to final local build; video ranges return HTTP 206 | [Public verification](public-release.json) |
+| Earlier public assets and captioned video | Historical snapshot check only; does not establish publication of the later narrated MP4 or frontend | [Dated public verification](public-release.json) |
 | Independent correctness/claim review | Both concrete review findings corrected; no additional blocker found | [Review and scoped re-review](review.md) |
 
-Exact source identity is retained in [source-hashes.json](source-hashes.json). Git HEAD alone is
+Source identity for this earlier check is retained in [source-hashes.json](source-hashes.json).
+Later checks have their own snapshot linked from the current judging audit. Git HEAD alone is
 insufficient: the original working checkout contained inherited uncommitted changes.
 
 ## What changed and what the experiment proves

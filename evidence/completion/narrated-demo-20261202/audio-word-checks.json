@@ -1,0 +1,2027 @@
+{
+  "outputSha256": "2166be4d02a6672f0a76d1abcedc0750d5b1332ec63e56fe082ce4b0eab55191",
+  "checkedWordWindows": 288,
+  "minimumWordRmsDbfs": -24.733844449247826,
+  "peakDbfs": -1.3947356515952434,
+  "clippedSamples": 0,
+  "checks": [
+    {
+      "scene": "overview",
+      "word": "Here's",
+      "start": 0.689222002029419,
+      "end": 1.015305002029419,
+      "rmsDbfs": -15.139677848503796
+    },
+    {
+      "scene": "overview",
+      "word": "the",
+      "start": 1.028888002029419,
+      "end": 1.124013002029419,
+      "rmsDbfs": -14.031673855489322
+    },
+    {
+      "scene": "overview",
+      "word": "problem",
+      "start": 1.1375970020294188,
+      "end": 1.5452220020294187,
+      "rmsDbfs": -14.591975636066339
+    },
+    {
+      "scene": "overview",
+      "word": "Afterhours",
+      "start": 1.5588050020294189,
+      "end": 2.170221002029419,
+      "rmsDbfs": -15.141896862078038
+    },
+    {
+      "scene": "overview",
+      "word": "handles",
+      "start": 2.183805002029419,
+      "end": 2.917513002029419,
+      "rmsDbfs": -16.494534032725443
+    },
+    {
+      "scene": "overview",
+      "word": "When",
+      "start": 3.859347002029419,
+      "end": 4.131097002029419,
+      "rmsDbfs": -14.90229563574735
+    },
+    {
+      "scene": "overview",
+      "word": "trading",
+      "start": 4.144638002029419,
+      "end": 4.593013002029419,
+      "rmsDbfs": -14.10833923750722
+    },
+    {
+      "scene": "overview",
+      "word": "runs",
+      "start": 4.606597002029419,
+      "end": 4.864763002029419,
+      "rmsDbfs": -14.810208181998226
+    },
+    {
+      "scene": "overview",
+      "word": "across",
+      "start": 4.878347002029419,
+      "end": 5.231597002029419,
+      "rmsDbfs": -15.008562179451452
+    },
+    {
+      "scene": "overview",
+      "word": "different",
+      "start": 5.245180002029419,
+      "end": 5.6392210020294185,
+      "rmsDbfs": -17.256663204881377
+    },
+    {
+      "scene": "overview",
+      "word": "blockchains",
+      "start": 5.652805002029419,
+      "end": 6.332138002029419,
+      "rmsDbfs": -20.565897676985475
+    },
+    {
+      "scene": "overview",
+      "word": "asking",
+      "start": 6.590305002029419,
+      "end": 6.9979300020294195,
+      "rmsDbfs": -14.144676910365295
+    },
+    {
+      "scene": "overview",
+      "word": "to",
+      "start": 7.011513002029419,
+      "end": 7.1066380020294195,
+      "rmsDbfs": -14.832922686067366
+    },
+    {
+      "scene": "overview",
+      "word": "close",
+      "start": 7.120180002029419,
+      "end": 7.473430002029419,
+      "rmsDbfs": -13.445178450761635
+    },
+    {
+      "scene": "overview",
+      "word": "a",
+      "start": 7.487055002029419,
+      "end": 7.554971002029419,
+      "rmsDbfs": -13.599226192011763
+    },
+    {
+      "scene": "overview",
+      "word": "round",
+      "start": 7.568555002029418,
+      "end": 7.976180002029419,
+      "rmsDbfs": -15.446468259753496
+    },
+    {
+      "scene": "overview",
+      "word": "doesn't",
+      "start": 7.989763002029418,
+      "end": 8.288679002029419,
+      "rmsDbfs": -14.6572967004806
+    },
+    {
+      "scene": "overview",
+      "word": "mean",
+      "start": 8.302263002029418,
+      "end": 8.506054002029419,
+      "rmsDbfs": -16.879789482764227
+    },
+    {
+      "scene": "overview",
+      "word": "it's",
+      "start": 8.519638002029419,
+      "end": 8.669096002029418,
+      "rmsDbfs": -21.645892082817568
+    },
+    {
+      "scene": "overview",
+      "word": "finished",
+      "start": 8.68268000202942,
+      "end": 9.23976300202942,
+      "rmsDbfs": -19.81216870450845
+    },
+    {
+      "scene": "overview",
+      "word": "Starting",
+      "start": 10.17726300202942,
+      "end": 10.77509600202942,
+      "rmsDbfs": -15.990329444761242
+    },
+    {
+      "scene": "overview",
+      "word": "the",
+      "start": 10.78868000202942,
+      "end": 10.883805002029419,
+      "rmsDbfs": -12.58693336575516
+    },
+    {
+      "scene": "overview",
+      "word": "next",
+      "start": 10.89738800202942,
+      "end": 11.22347100202942,
+      "rmsDbfs": -15.917911013655225
+    },
+    {
+      "scene": "overview",
+      "word": "one",
+      "start": 11.23705500202942,
+      "end": 11.53597100202942,
+      "rmsDbfs": -14.043191449934007
+    },
+    {
+      "scene": "overview",
+      "word": "too",
+      "start": 11.54955500202942,
+      "end": 11.78051300202942,
+      "rmsDbfs": -14.073631756115867
+    },
+    {
+      "scene": "overview",
+      "word": "soon",
+      "start": 11.79409700202942,
+      "end": 12.133763002029418,
+      "rmsDbfs": -14.533112728285102
+    },
+    {
+      "scene": "overview",
+      "word": "can",
+      "start": 12.14738800202942,
+      "end": 12.32401300202942,
+      "rmsDbfs": -16.316329882575605
+    },
+    {
+      "scene": "overview",
+      "word": "leave",
+      "start": 12.337597002029419,
+      "end": 12.60934700202942,
+      "rmsDbfs": -12.592242877267735
+    },
+    {
+      "scene": "overview",
+      "word": "money",
+      "start": 12.62293000202942,
+      "end": 12.93543000202942,
+      "rmsDbfs": -12.688004991405904
+    },
+    {
+      "scene": "overview",
+      "word": "unresolved",
+      "start": 12.94901300202942,
+      "end": 13.76422100202942,
+      "rmsDbfs": -18.826193577362048
+    },
+    {
+      "scene": "networks",
+      "word": "Base",
+      "start": 16.013222122192385,
+      "end": 16.339305122192386,
+      "rmsDbfs": -16.84816929515543
+    },
+    {
+      "scene": "networks",
+      "word": "announces",
+      "start": 16.352888122192383,
+      "end": 16.896346122192384,
+      "rmsDbfs": -16.557042033255733
+    },
+    {
+      "scene": "networks",
+      "word": "the",
+      "start": 16.909972122192382,
+      "end": 17.00509712219238,
+      "rmsDbfs": -21.979337333114238
+    },
+    {
+      "scene": "networks",
+      "word": "change",
+      "start": 17.018638122192385,
+      "end": 17.711554122192386,
+      "rmsDbfs": -20.04044453286984
+    },
+    {
+      "scene": "networks",
+      "word": "Reactive",
+      "start": 18.653430122192383,
+      "end": 19.292013122192383,
+      "rmsDbfs": -14.481162026231694
+    },
+    {
+      "scene": "networks",
+      "word": "passes",
+      "start": 19.305597122192385,
+      "end": 19.753972122192383,
+      "rmsDbfs": -14.88556674869741
+    },
+    {
+      "scene": "networks",
+      "word": "the",
+      "start": 19.767555122192384,
+      "end": 19.876263122192384,
+      "rmsDbfs": -17.218103717311813
+    },
+    {
+      "scene": "networks",
+      "word": "instruction",
+      "start": 19.889847122192382,
+      "end": 20.50126312219238,
+      "rmsDbfs": -15.66096176316507
+    },
+    {
+      "scene": "networks",
+      "word": "along",
+      "start": 20.514847122192386,
+      "end": 21.044722122192386,
+      "rmsDbfs": -14.76259410843693
+    },
+    {
+      "scene": "networks",
+      "word": "Unichain",
+      "start": 21.982263122192386,
+      "end": 22.675179122192386,
+      "rmsDbfs": -13.685895381690889
+    },
+    {
+      "scene": "networks",
+      "word": "updates",
+      "start": 22.688763122192384,
+      "end": 23.177888122192385,
+      "rmsDbfs": -16.447900609549638
+    },
+    {
+      "scene": "networks",
+      "word": "the",
+      "start": 23.191472122192383,
+      "end": 23.300180122192383,
+      "rmsDbfs": -18.121400435436154
+    },
+    {
+      "scene": "networks",
+      "word": "balances",
+      "start": 23.313763122192384,
+      "end": 23.898013122192385,
+      "rmsDbfs": -16.6533905397784
+    },
+    {
+      "scene": "networks",
+      "word": "and",
+      "start": 23.911597122192383,
+      "end": 24.020305122192383,
+      "rmsDbfs": -16.284770933475667
+    },
+    {
+      "scene": "networks",
+      "word": "confirms",
+      "start": 24.033888122192383,
+      "end": 24.713221122192383,
+      "rmsDbfs": -14.288822697175465
+    },
+    {
+      "scene": "networks",
+      "word": "the",
+      "start": 24.72680512219238,
+      "end": 24.808346122192383,
+      "rmsDbfs": -24.733844449247826
+    },
+    {
+      "scene": "networks",
+      "word": "result",
+      "start": 24.821930122192384,
+      "end": 25.446930122192384,
+      "rmsDbfs": -16.048288821098065
+    },
+    {
+      "scene": "networks",
+      "word": "The",
+      "start": 26.384430122192384,
+      "end": 26.533888122192383,
+      "rmsDbfs": -23.88816805491439
+    },
+    {
+      "scene": "networks",
+      "word": "next",
+      "start": 26.54747212219238,
+      "end": 26.85997212219238,
+      "rmsDbfs": -14.646914055863308
+    },
+    {
+      "scene": "networks",
+      "word": "round",
+      "start": 26.873555122192386,
+      "end": 27.172471122192384,
+      "rmsDbfs": -14.634067868975265
+    },
+    {
+      "scene": "networks",
+      "word": "waits",
+      "start": 27.186055122192386,
+      "end": 27.512138122192386,
+      "rmsDbfs": -15.938466706801071
+    },
+    {
+      "scene": "networks",
+      "word": "for",
+      "start": 27.525722122192384,
+      "end": 27.634430122192384,
+      "rmsDbfs": -19.095058800540016
+    },
+    {
+      "scene": "networks",
+      "word": "that",
+      "start": 27.64801312219238,
+      "end": 27.865388122192382,
+      "rmsDbfs": -15.740990197896569
+    },
+    {
+      "scene": "networks",
+      "word": "confirmation",
+      "start": 27.878972122192383,
+      "end": 28.721347122192384,
+      "rmsDbfs": -16.01690906427043
+    },
+    {
+      "scene": "local-test",
+      "word": "Let",
+      "start": 30.965222024917605,
+      "end": 31.196180024917606,
+      "rmsDbfs": -16.498373157674354
+    },
+    {
+      "scene": "local-test",
+      "word": "me",
+      "start": 31.209805024917603,
+      "end": 31.304930024917603,
+      "rmsDbfs": -11.1807799206942
+    },
+    {
+      "scene": "local-test",
+      "word": "show",
+      "start": 31.318472024917604,
+      "end": 31.522263024917603,
+      "rmsDbfs": -11.586040448805552
+    },
+    {
+      "scene": "local-test",
+      "word": "you",
+      "start": 31.535888024917604,
+      "end": 31.726096024917602,
+      "rmsDbfs": -11.531127325921924
+    },
+    {
+      "scene": "local-test",
+      "word": "where",
+      "start": 31.739680024917604,
+      "end": 31.957055024917604,
+      "rmsDbfs": -11.688022070965403
+    },
+    {
+      "scene": "local-test",
+      "word": "that",
+      "start": 31.970638024917605,
+      "end": 32.201596024917606,
+      "rmsDbfs": -13.501290489331542
+    },
+    {
+      "scene": "local-test",
+      "word": "matters",
+      "start": 32.2152220249176,
+      "end": 32.785888024917604,
+      "rmsDbfs": -20.735255035590207
+    },
+    {
+      "scene": "local-test",
+      "word": "This",
+      "start": 33.727722024917604,
+      "end": 33.9994720249176,
+      "rmsDbfs": -15.89989034434242
+    },
+    {
+      "scene": "local-test",
+      "word": "is",
+      "start": 34.013055024917605,
+      "end": 34.121763024917605,
+      "rmsDbfs": -16.126187940950288
+    },
+    {
+      "scene": "local-test",
+      "word": "a",
+      "start": 34.13534702491761,
+      "end": 34.18968002491761,
+      "rmsDbfs": -14.07034170848873
+    },
+    {
+      "scene": "local-test",
+      "word": "recorded",
+      "start": 34.203263024917604,
+      "end": 34.719554024917606,
+      "rmsDbfs": -13.072344551010191
+    },
+    {
+      "scene": "local-test",
+      "word": "contract",
+      "start": 34.7331380249176,
+      "end": 35.2765960249176,
+      "rmsDbfs": -16.19934450563738
+    },
+    {
+      "scene": "local-test",
+      "word": "test",
+      "start": 35.290222024917604,
+      "end": 35.7385970249176,
+      "rmsDbfs": -19.070599192205574
+    },
+    {
+      "scene": "local-test",
+      "word": "so",
+      "start": 35.9559720249176,
+      "end": 36.0782630249176,
+      "rmsDbfs": -16.2035573340219
+    },
+    {
+      "scene": "local-test",
+      "word": "clicking",
+      "start": 36.091847024917605,
+      "end": 36.49947202491761,
+      "rmsDbfs": -13.936847593964446
+    },
+    {
+      "scene": "local-test",
+      "word": "through",
+      "start": 36.513055024917605,
+      "end": 36.77122102491761,
+      "rmsDbfs": -15.487276209494595
+    },
+    {
+      "scene": "local-test",
+      "word": "it",
+      "start": 36.7848050249176,
+      "end": 36.9070960249176,
+      "rmsDbfs": -16.599883700248515
+    },
+    {
+      "scene": "local-test",
+      "word": "doesn't",
+      "start": 36.9206380249176,
+      "end": 37.2059710249176,
+      "rmsDbfs": -14.920884807784917
+    },
+    {
+      "scene": "local-test",
+      "word": "send",
+      "start": 37.219555024917604,
+      "end": 37.532055024917604,
+      "rmsDbfs": -13.868557818271501
+    },
+    {
+      "scene": "local-test",
+      "word": "money",
+      "start": 37.5456380249176,
+      "end": 37.8853040249176,
+      "rmsDbfs": -13.452088688564174
+    },
+    {
+      "scene": "local-test",
+      "word": "or",
+      "start": 37.898930024917604,
+      "end": 38.0348050249176,
+      "rmsDbfs": -19.635560355493308
+    },
+    {
+      "scene": "local-test",
+      "word": "create",
+      "start": 38.0483880249176,
+      "end": 38.4695960249176,
+      "rmsDbfs": -15.759715304335808
+    },
+    {
+      "scene": "local-test",
+      "word": "transactions",
+      "start": 38.4831380249176,
+      "end": 39.4885540249176,
+      "rmsDbfs": -18.47637387929209
+    },
+    {
+      "scene": "missing-money",
+      "word": "The",
+      "start": 41.74322214126587,
+      "end": 41.90626314126587,
+      "rmsDbfs": -18.30103243643927
+    },
+    {
+      "scene": "missing-money",
+      "word": "round",
+      "start": 41.91984714126587,
+      "end": 42.21876314126587,
+      "rmsDbfs": -11.986397151999677
+    },
+    {
+      "scene": "missing-money",
+      "word": "has",
+      "start": 42.23234714126587,
+      "end": 42.39538814126587,
+      "rmsDbfs": -13.132866035497702
+    },
+    {
+      "scene": "missing-money",
+      "word": "closed",
+      "start": 42.40897214126586,
+      "end": 43.04755514126586,
+      "rmsDbfs": -16.336502059031787
+    },
+    {
+      "scene": "missing-money",
+      "word": "but",
+      "start": 43.237805141265866,
+      "end": 43.373680141265865,
+      "rmsDbfs": -16.10158372965451
+    },
+    {
+      "scene": "missing-money",
+      "word": "five",
+      "start": 43.38726314126587,
+      "end": 43.79488814126587,
+      "rmsDbfs": -14.147102518779624
+    },
+    {
+      "scene": "missing-money",
+      "word": "test",
+      "start": 43.808430141265866,
+      "end": 44.107346141265865,
+      "rmsDbfs": -15.111774565302943
+    },
+    {
+      "scene": "missing-money",
+      "word": "dollars",
+      "start": 44.120930141265866,
+      "end": 44.44701314126586,
+      "rmsDbfs": -18.72038327997234
+    },
+    {
+      "scene": "missing-money",
+      "word": "are",
+      "start": 44.460597141265865,
+      "end": 44.58288814126586,
+      "rmsDbfs": -15.285223205217143
+    },
+    {
+      "scene": "missing-money",
+      "word": "still",
+      "start": 44.59647214126586,
+      "end": 44.92255514126586,
+      "rmsDbfs": -14.406487171480526
+    },
+    {
+      "scene": "missing-money",
+      "word": "owed",
+      "start": 44.936138141265864,
+      "end": 45.425263141265866,
+      "rmsDbfs": -17.047607359131728
+    },
+    {
+      "scene": "missing-money",
+      "word": "Trading",
+      "start": 46.36713814126587,
+      "end": 46.897013141265866,
+      "rmsDbfs": -14.233485308756194
+    },
+    {
+      "scene": "missing-money",
+      "word": "pauses",
+      "start": 46.91059714126587,
+      "end": 47.57634714126587,
+      "rmsDbfs": -18.071017375859498
+    },
+    {
+      "scene": "missing-money",
+      "word": "The",
+      "start": 48.513888141265866,
+      "end": 48.676929141265866,
+      "rmsDbfs": -20.006137414265737
+    },
+    {
+      "scene": "missing-money",
+      "word": "system",
+      "start": 48.69051314126587,
+      "end": 49.11172114126587,
+      "rmsDbfs": -15.289727616975997
+    },
+    {
+      "scene": "missing-money",
+      "word": "keeps",
+      "start": 49.12530514126587,
+      "end": 49.46497114126587,
+      "rmsDbfs": -16.647126178206033
+    },
+    {
+      "scene": "missing-money",
+      "word": "that",
+      "start": 49.478555141265865,
+      "end": 49.655180141265866,
+      "rmsDbfs": -17.37773592926642
+    },
+    {
+      "scene": "missing-money",
+      "word": "shortfall",
+      "start": 49.66876314126587,
+      "end": 50.23942914126587,
+      "rmsDbfs": -15.094243049764717
+    },
+    {
+      "scene": "missing-money",
+      "word": "visible",
+      "start": 50.25301314126587,
+      "end": 50.701388141265866,
+      "rmsDbfs": -18.061458157528023
+    },
+    {
+      "scene": "missing-money",
+      "word": "instead",
+      "start": 50.71497214126587,
+      "end": 51.05463814126587,
+      "rmsDbfs": -14.655834611828748
+    },
+    {
+      "scene": "missing-money",
+      "word": "of",
+      "start": 51.06822214126586,
+      "end": 51.149763141265865,
+      "rmsDbfs": -13.40923998092843
+    },
+    {
+      "scene": "missing-money",
+      "word": "pretending",
+      "start": 51.16334714126587,
+      "end": 51.747597141265864,
+      "rmsDbfs": -14.777019946204476
+    },
+    {
+      "scene": "missing-money",
+      "word": "everything",
+      "start": 51.76113814126587,
+      "end": 52.23667914126587,
+      "rmsDbfs": -18.270374351758203
+    },
+    {
+      "scene": "missing-money",
+      "word": "is",
+      "start": 52.25030514126587,
+      "end": 52.372596141265866,
+      "rmsDbfs": -18.551598260660306
+    },
+    {
+      "scene": "missing-money",
+      "word": "fine",
+      "start": 52.38613814126587,
+      "end": 52.92959614126587,
+      "rmsDbfs": -16.678480410678
+    },
+    {
+      "scene": "partial-payment",
+      "word": "Now",
+      "start": 55.18322196006775,
+      "end": 55.49572196006775,
+      "rmsDbfs": -15.483989607150082
+    },
+    {
+      "scene": "partial-payment",
+      "word": "we",
+      "start": 55.509304960067745,
+      "end": 55.672345960067744,
+      "rmsDbfs": -12.870330574394767
+    },
+    {
+      "scene": "partial-payment",
+      "word": "pay",
+      "start": 55.685929960067746,
+      "end": 55.930512960067745,
+      "rmsDbfs": -13.727109672392404
+    },
+    {
+      "scene": "partial-payment",
+      "word": "three",
+      "start": 55.944096960067746,
+      "end": 56.446804960067745,
+      "rmsDbfs": -16.840662685713593
+    },
+    {
+      "scene": "partial-payment",
+      "word": "That",
+      "start": 57.38863796006775,
+      "end": 57.61959596006775,
+      "rmsDbfs": -16.964016579035658
+    },
+    {
+      "scene": "partial-payment",
+      "word": "helps",
+      "start": 57.63322196006774,
+      "end": 58.10876296006774,
+      "rmsDbfs": -17.294470574955586
+    },
+    {
+      "scene": "partial-payment",
+      "word": "but",
+      "start": 58.31255496006774,
+      "end": 58.50276296006774,
+      "rmsDbfs": -17.24837025227582
+    },
+    {
+      "scene": "partial-payment",
+      "word": "two",
+      "start": 58.516387960067746,
+      "end": 58.815303960067745,
+      "rmsDbfs": -16.30570266053472
+    },
+    {
+      "scene": "partial-payment",
+      "word": "are",
+      "start": 58.828887960067746,
+      "end": 58.964762960067745,
+      "rmsDbfs": -15.208359187419598
+    },
+    {
+      "scene": "partial-payment",
+      "word": "still",
+      "start": 58.978346960067746,
+      "end": 59.33159696006775,
+      "rmsDbfs": -13.115976533277218
+    },
+    {
+      "scene": "partial-payment",
+      "word": "missing",
+      "start": 59.345179960067746,
+      "end": 59.847887960067744,
+      "rmsDbfs": -14.50901616648581
+    },
+    {
+      "scene": "partial-payment",
+      "word": "So",
+      "start": 60.785387960067744,
+      "end": 61.04355396006775,
+      "rmsDbfs": -16.974201589909935
+    },
+    {
+      "scene": "partial-payment",
+      "word": "trading",
+      "start": 61.05713796006775,
+      "end": 61.491928960067746,
+      "rmsDbfs": -13.008363539045725
+    },
+    {
+      "scene": "partial-payment",
+      "word": "stays",
+      "start": 61.50551296006775,
+      "end": 61.885928960067744,
+      "rmsDbfs": -15.02250229587759
+    },
+    {
+      "scene": "partial-payment",
+      "word": "closed",
+      "start": 61.899512960067746,
+      "end": 62.56526296006775,
+      "rmsDbfs": -17.04247850869255
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "Let's",
+      "start": 64.80622210502624,
+      "end": 65.10513810502624,
+      "rmsDbfs": -15.477772686295847
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "pay",
+      "start": 65.11872210502624,
+      "end": 65.34968010502624,
+      "rmsDbfs": -14.407673648570809
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "the",
+      "start": 65.36330510502624,
+      "end": 65.48559610502625,
+      "rmsDbfs": -12.754057506414199
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "rest",
+      "start": 65.49913810502625,
+      "end": 66.00184610502625,
+      "rmsDbfs": -17.637426158757226
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "The",
+      "start": 66.94372210502624,
+      "end": 67.13393010502624,
+      "rmsDbfs": -18.09961631821551
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "debt's",
+      "start": 67.14751310502625,
+      "end": 67.43284610502624,
+      "rmsDbfs": -14.850750681389396
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "gone",
+      "start": 67.44643010502624,
+      "end": 67.90838810502623,
+      "rmsDbfs": -15.987717884767157
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "But",
+      "start": 68.84588810502625,
+      "end": 69.03609610502625,
+      "rmsDbfs": -16.14589610626904
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "notice",
+      "start": 69.04968010502624,
+      "end": 69.67468010502624,
+      "rmsDbfs": -15.107054378166282
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "trading",
+      "start": 69.90568010502625,
+      "end": 70.38122110502626,
+      "rmsDbfs": -15.120853776590144
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "is",
+      "start": 70.39480510502624,
+      "end": 70.50351310502623,
+      "rmsDbfs": -15.781631171483044
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "still",
+      "start": 70.51709710502624,
+      "end": 70.81601310502624,
+      "rmsDbfs": -13.286137517456066
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "closed",
+      "start": 70.82959710502624,
+      "end": 71.52251310502623,
+      "rmsDbfs": -16.34750415599531
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "One",
+      "start": 72.46001310502623,
+      "end": 72.75892910502624,
+      "rmsDbfs": -15.22903974987557
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "trader",
+      "start": 72.77251310502623,
+      "end": 73.12576310502624,
+      "rmsDbfs": -13.685301658998103
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "doesn't",
+      "start": 73.13938810502624,
+      "end": 73.43830410502625,
+      "rmsDbfs": -13.74692278216428
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "yet",
+      "start": 73.45188810502624,
+      "end": 73.65567910502624,
+      "rmsDbfs": -15.625014234529251
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "have",
+      "start": 73.66926310502625,
+      "end": 73.79155410502625,
+      "rmsDbfs": -17.12482505664145
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "enough",
+      "start": 73.80513810502624,
+      "end": 74.13122110502624,
+      "rmsDbfs": -14.350591216434172
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "money",
+      "start": 74.14480510502624,
+      "end": 74.41655510502623,
+      "rmsDbfs": -14.877294078303539
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "for",
+      "start": 74.43013810502624,
+      "end": 74.55242910502625,
+      "rmsDbfs": -21.66489280132548
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "the",
+      "start": 74.56601310502624,
+      "end": 74.64755410502624,
+      "rmsDbfs": -19.351584369213953
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "next",
+      "start": 74.66109710502624,
+      "end": 74.97359710502624,
+      "rmsDbfs": -18.113142243520134
+    },
+    {
+      "scene": "debt-cleared",
+      "word": "round",
+      "start": 74.98718010502624,
+      "end": 75.54426310502625,
+      "rmsDbfs": -17.606895694982995
+    },
+    {
+      "scene": "request",
+      "word": "We",
+      "start": 77.79122200012206,
+      "end": 78.06297200012206,
+      "rmsDbfs": -16.63414912945601
+    },
+    {
+      "scene": "request",
+      "word": "add",
+      "start": 78.07655500012207,
+      "end": 78.21243000012207,
+      "rmsDbfs": -12.704287694062923
+    },
+    {
+      "scene": "request",
+      "word": "the",
+      "start": 78.22601300012207,
+      "end": 78.30755400012207,
+      "rmsDbfs": -17.063140829958986
+    },
+    {
+      "scene": "request",
+      "word": "missing",
+      "start": 78.32109700012207,
+      "end": 78.70151300012206,
+      "rmsDbfs": -13.62184290897492
+    },
+    {
+      "scene": "request",
+      "word": "funds",
+      "start": 78.71513800012207,
+      "end": 79.35372100012206,
+      "rmsDbfs": -17.757619791356447
+    },
+    {
+      "scene": "request",
+      "word": "Reactive",
+      "start": 80.29555500012206,
+      "end": 80.90697100012207,
+      "rmsDbfs": -14.084430093740112
+    },
+    {
+      "scene": "request",
+      "word": "now",
+      "start": 80.92055500012206,
+      "end": 81.20588800012206,
+      "rmsDbfs": -12.743738339295072
+    },
+    {
+      "scene": "request",
+      "word": "has",
+      "start": 81.21947200012207,
+      "end": 81.42326300012206,
+      "rmsDbfs": -14.474654780872509
+    },
+    {
+      "scene": "request",
+      "word": "the",
+      "start": 81.43688800012207,
+      "end": 81.54559600012206,
+      "rmsDbfs": -19.02943774427959
+    },
+    {
+      "scene": "request",
+      "word": "records",
+      "start": 81.55913800012206,
+      "end": 82.00751300012206,
+      "rmsDbfs": -15.144780799045696
+    },
+    {
+      "scene": "request",
+      "word": "it",
+      "start": 82.02109700012207,
+      "end": 82.14338800012207,
+      "rmsDbfs": -19.235327293284076
+    },
+    {
+      "scene": "request",
+      "word": "needs",
+      "start": 82.15697200012207,
+      "end": 82.53738800012206,
+      "rmsDbfs": -18.184860927501635
+    },
+    {
+      "scene": "request",
+      "word": "and",
+      "start": 82.55101300012207,
+      "end": 82.67330400012207,
+      "rmsDbfs": -14.93982148569081
+    },
+    {
+      "scene": "request",
+      "word": "asks",
+      "start": 82.68688800012207,
+      "end": 83.14884600012206,
+      "rmsDbfs": -14.346968145724476
+    },
+    {
+      "scene": "request",
+      "word": "to",
+      "start": 83.16243000012207,
+      "end": 83.28472100012208,
+      "rmsDbfs": -19.494234485279033
+    },
+    {
+      "scene": "request",
+      "word": "open",
+      "start": 83.29830500012207,
+      "end": 83.77384600012208,
+      "rmsDbfs": -16.595394223591867
+    },
+    {
+      "scene": "request",
+      "word": "An",
+      "start": 84.71134700012206,
+      "end": 84.91513800012206,
+      "rmsDbfs": -19.076529220823705
+    },
+    {
+      "scene": "request",
+      "word": "opening",
+      "start": 84.92872200012206,
+      "end": 85.29555500012206,
+      "rmsDbfs": -12.612991793556107
+    },
+    {
+      "scene": "request",
+      "word": "request",
+      "start": 85.30913800012206,
+      "end": 85.74392900012207,
+      "rmsDbfs": -15.732061919159065
+    },
+    {
+      "scene": "request",
+      "word": "still",
+      "start": 85.75751300012206,
+      "end": 86.05642900012207,
+      "rmsDbfs": -14.21172865731988
+    },
+    {
+      "scene": "request",
+      "word": "isn't",
+      "start": 86.07001300012206,
+      "end": 86.32817900012206,
+      "rmsDbfs": -15.268960233118989
+    },
+    {
+      "scene": "request",
+      "word": "an",
+      "start": 86.34176300012207,
+      "end": 86.47763800012207,
+      "rmsDbfs": -14.218668315163793
+    },
+    {
+      "scene": "request",
+      "word": "open",
+      "start": 86.49122200012206,
+      "end": 86.81730500012206,
+      "rmsDbfs": -14.690384201296844
+    },
+    {
+      "scene": "request",
+      "word": "market",
+      "start": 86.83088800012207,
+      "end": 87.40155400012208,
+      "rmsDbfs": -15.518964481673237
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "The",
+      "start": 89.64622201919555,
+      "end": 89.80926301919555,
+      "rmsDbfs": -19.422979717252712
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "trading",
+      "start": 89.82284701919555,
+      "end": 90.27122201919555,
+      "rmsDbfs": -13.316358012982052
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "book",
+      "start": 90.28480501919556,
+      "end": 90.51576301919556,
+      "rmsDbfs": -13.918491598566982
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "checks",
+      "start": 90.52938801919555,
+      "end": 90.82830401919556,
+      "rmsDbfs": -18.690155045237866
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "the",
+      "start": 90.84188801919555,
+      "end": 90.93701301919555,
+      "rmsDbfs": -18.413558918677257
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "money",
+      "start": 90.95055501919555,
+      "end": 91.26305501919555,
+      "rmsDbfs": -11.950777023385415
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "again",
+      "start": 91.27663801919556,
+      "end": 91.60272101919556,
+      "rmsDbfs": -15.689994763277397
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "when",
+      "start": 91.61634701919556,
+      "end": 91.79297201919556,
+      "rmsDbfs": -22.679228420470736
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "the",
+      "start": 91.80655501919556,
+      "end": 91.88809601919556,
+      "rmsDbfs": -17.89551838724141
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "request",
+      "start": 91.90163801919556,
+      "end": 92.37717901919557,
+      "rmsDbfs": -15.738032352036143
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "arrives",
+      "start": 92.39080501919555,
+      "end": 93.04297101919555,
+      "rmsDbfs": -19.882082173087763
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "This",
+      "start": 93.98480501919555,
+      "end": 94.29730501919555,
+      "rmsDbfs": -15.54471609701544
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "time",
+      "start": 94.31088801919556,
+      "end": 94.56905401919556,
+      "rmsDbfs": -13.358146112076616
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "it",
+      "start": 94.58263801919556,
+      "end": 94.69134601919555,
+      "rmsDbfs": -13.220214548878689
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "passes",
+      "start": 94.70493001919556,
+      "end": 95.24838801919556,
+      "rmsDbfs": -16.41516192005456
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "and",
+      "start": 95.45218001919555,
+      "end": 95.56088801919554,
+      "rmsDbfs": -16.556782013328583
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "the",
+      "start": 95.57447201919555,
+      "end": 95.64238801919555,
+      "rmsDbfs": -11.450647836886198
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "next",
+      "start": 95.65601301919556,
+      "end": 95.96851301919556,
+      "rmsDbfs": -14.045464170520763
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "round",
+      "start": 95.98209701919555,
+      "end": 96.33534701919555,
+      "rmsDbfs": -16.3356066948404
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "opens",
+      "start": 96.34893001919555,
+      "end": 97.00109601919554,
+      "rmsDbfs": -19.653619905560163
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "That",
+      "start": 97.93859701919556,
+      "end": 98.21034701919555,
+      "rmsDbfs": -17.221747443787724
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "final",
+      "start": 98.22393001919555,
+      "end": 98.63155501919555,
+      "rmsDbfs": -13.512449583151048
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "check",
+      "start": 98.64513801919556,
+      "end": 98.91688801919555,
+      "rmsDbfs": -15.799154072275254
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "matters",
+      "start": 98.93047201919555,
+      "end": 99.29730501919555,
+      "rmsDbfs": -17.95635444597389
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "if",
+      "start": 99.31088801919556,
+      "end": 99.41959601919555,
+      "rmsDbfs": -18.884321249256416
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "someone",
+      "start": 99.43318001919556,
+      "end": 99.80001301919556,
+      "rmsDbfs": -13.62378121819505
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "withdraws",
+      "start": 99.81359701919556,
+      "end": 100.32988801919555,
+      "rmsDbfs": -14.815945620292435
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "money",
+      "start": 100.34351301919556,
+      "end": 100.61526301919555,
+      "rmsDbfs": -13.49675930924974
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "while",
+      "start": 100.62884701919555,
+      "end": 100.85980501919555,
+      "rmsDbfs": -17.646197873057975
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "the",
+      "start": 100.87338801919556,
+      "end": 100.96851301919556,
+      "rmsDbfs": -21.82976065799082
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "request",
+      "start": 100.98209701919555,
+      "end": 101.47122201919555,
+      "rmsDbfs": -18.19403427530434
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "is",
+      "start": 101.48480501919555,
+      "end": 101.60709601919555,
+      "rmsDbfs": -15.74135380181003
+    },
+    {
+      "scene": "trading-resumes",
+      "word": "travelling",
+      "start": 101.62068001919556,
+      "end": 102.24568001919556,
+      "rmsDbfs": -17.24844410542133
+    },
+    {
+      "scene": "public-proof",
+      "word": "There's",
+      "start": 107.3642219543457,
+      "end": 107.6223879543457,
+      "rmsDbfs": -16.48930129423566
+    },
+    {
+      "scene": "public-proof",
+      "word": "also",
+      "start": 107.6359719543457,
+      "end": 107.9484719543457,
+      "rmsDbfs": -12.978845262227805
+    },
+    {
+      "scene": "public-proof",
+      "word": "a",
+      "start": 107.9620549543457,
+      "end": 108.0299709543457,
+      "rmsDbfs": -14.032608249685277
+    },
+    {
+      "scene": "public-proof",
+      "word": "public",
+      "start": 108.0435549543457,
+      "end": 108.45117995434569,
+      "rmsDbfs": -16.01617182415739
+    },
+    {
+      "scene": "public-proof",
+      "word": "test-network",
+      "start": 108.4647629543457,
+      "end": 109.2935539543457,
+      "rmsDbfs": -16.816398459896927
+    },
+    {
+      "scene": "public-proof",
+      "word": "run",
+      "start": 109.3071379543457,
+      "end": 109.5380959543457,
+      "rmsDbfs": -21.317382295893495
+    },
+    {
+      "scene": "public-proof",
+      "word": "you",
+      "start": 109.5517219543457,
+      "end": 109.70117995434569,
+      "rmsDbfs": -19.35604542661671
+    },
+    {
+      "scene": "public-proof",
+      "word": "can",
+      "start": 109.7147629543457,
+      "end": 109.87780395434571,
+      "rmsDbfs": -15.466699460538045
+    },
+    {
+      "scene": "public-proof",
+      "word": "inspect",
+      "start": 109.8913879543457,
+      "end": 110.50280395434571,
+      "rmsDbfs": -13.958942888828528
+    },
+    {
+      "scene": "public-proof",
+      "word": "These",
+      "start": 111.4446379543457,
+      "end": 111.78430395434569,
+      "rmsDbfs": -16.352323890836335
+    },
+    {
+      "scene": "public-proof",
+      "word": "six",
+      "start": 111.7979299543457,
+      "end": 112.05609595434571,
+      "rmsDbfs": -15.966816385584991
+    },
+    {
+      "scene": "public-proof",
+      "word": "transaction",
+      "start": 112.0696379543457,
+      "end": 112.7761789543457,
+      "rmsDbfs": -14.916475707645622
+    },
+    {
+      "scene": "public-proof",
+      "word": "records",
+      "start": 112.7897629543457,
+      "end": 113.2517209543457,
+      "rmsDbfs": -16.685314322830926
+    },
+    {
+      "scene": "public-proof",
+      "word": "show",
+      "start": 113.2653049543457,
+      "end": 113.4962629543457,
+      "rmsDbfs": -14.630137750612242
+    },
+    {
+      "scene": "public-proof",
+      "word": "round",
+      "start": 113.5098879543457,
+      "end": 113.8631379543457,
+      "rmsDbfs": -14.657954632185287
+    },
+    {
+      "scene": "public-proof",
+      "word": "four",
+      "start": 113.8767219543457,
+      "end": 113.9990129543457,
+      "rmsDbfs": -19.203970797873342
+    },
+    {
+      "scene": "public-proof",
+      "word": "closing",
+      "start": 114.0125969543457,
+      "end": 114.5424719543457,
+      "rmsDbfs": -13.823364383426311
+    },
+    {
+      "scene": "public-proof",
+      "word": "and",
+      "start": 114.5560549543457,
+      "end": 114.6919299543457,
+      "rmsDbfs": -15.423971450037012
+    },
+    {
+      "scene": "public-proof",
+      "word": "round",
+      "start": 114.70551295434569,
+      "end": 115.03159595434569,
+      "rmsDbfs": -12.884911779750222
+    },
+    {
+      "scene": "public-proof",
+      "word": "five",
+      "start": 115.0451799543457,
+      "end": 115.4255959543457,
+      "rmsDbfs": -14.143513330962998
+    },
+    {
+      "scene": "public-proof",
+      "word": "opening",
+      "start": 115.4392219543457,
+      "end": 115.8875969543457,
+      "rmsDbfs": -18.09201828650933
+    },
+    {
+      "scene": "public-proof",
+      "word": "across",
+      "start": 115.90117995434571,
+      "end": 116.2815959543457,
+      "rmsDbfs": -16.093036352689463
+    },
+    {
+      "scene": "public-proof",
+      "word": "the",
+      "start": 116.2951799543457,
+      "end": 116.3903049543457,
+      "rmsDbfs": -18.791690313122654
+    },
+    {
+      "scene": "public-proof",
+      "word": "three",
+      "start": 116.4038879543457,
+      "end": 116.70280395434571,
+      "rmsDbfs": -14.201811603107846
+    },
+    {
+      "scene": "public-proof",
+      "word": "networks",
+      "start": 116.7163879543457,
+      "end": 117.46367895434571,
+      "rmsDbfs": -18.87255377068589
+    },
+    {
+      "scene": "public-proof",
+      "word": "Each",
+      "start": 118.40117995434571,
+      "end": 118.70009595434571,
+      "rmsDbfs": -17.765733804707736
+    },
+    {
+      "scene": "public-proof",
+      "word": "link",
+      "start": 118.71367995434571,
+      "end": 118.95826295434571,
+      "rmsDbfs": -15.530306313071865
+    },
+    {
+      "scene": "public-proof",
+      "word": "opens",
+      "start": 118.9718469543457,
+      "end": 119.35226295434569,
+      "rmsDbfs": -15.447294468250018
+    },
+    {
+      "scene": "public-proof",
+      "word": "the",
+      "start": 119.3658469543457,
+      "end": 119.4881379543457,
+      "rmsDbfs": -15.191245587861683
+    },
+    {
+      "scene": "public-proof",
+      "word": "original",
+      "start": 119.5017219543457,
+      "end": 119.9908469543457,
+      "rmsDbfs": -12.028699561888722
+    },
+    {
+      "scene": "public-proof",
+      "word": "transaction",
+      "start": 120.0044299543457,
+      "end": 120.8603879543457,
+      "rmsDbfs": -17.132863244953267
+    },
+    {
+      "scene": "honest-timing",
+      "word": "That",
+      "start": 124.14222207069396,
+      "end": 124.46830507069396,
+      "rmsDbfs": -18.386291339577788
+    },
+    {
+      "scene": "honest-timing",
+      "word": "run",
+      "start": 124.48188807069397,
+      "end": 124.71284607069397,
+      "rmsDbfs": -12.979003045196702
+    },
+    {
+      "scene": "honest-timing",
+      "word": "took",
+      "start": 124.72647207069397,
+      "end": 124.91668007069397,
+      "rmsDbfs": -15.298320157549831
+    },
+    {
+      "scene": "honest-timing",
+      "word": "three",
+      "start": 124.93026307069397,
+      "end": 125.21559607069396,
+      "rmsDbfs": -15.543601768770973
+    },
+    {
+      "scene": "honest-timing",
+      "word": "hundred",
+      "start": 125.22918007069397,
+      "end": 125.52809607069398,
+      "rmsDbfs": -13.078678439265524
+    },
+    {
+      "scene": "honest-timing",
+      "word": "and",
+      "start": 125.54168007069397,
+      "end": 125.66397107069398,
+      "rmsDbfs": -16.086629737512254
+    },
+    {
+      "scene": "honest-timing",
+      "word": "eighty-two",
+      "start": 125.67755507069397,
+      "end": 126.19384607069397,
+      "rmsDbfs": -17.32772882002937
+    },
+    {
+      "scene": "honest-timing",
+      "word": "seconds",
+      "start": 126.20743007069396,
+      "end": 126.76451307069397,
+      "rmsDbfs": -18.342663098446376
+    },
+    {
+      "scene": "honest-timing",
+      "word": "including",
+      "start": 127.03626307069396,
+      "end": 127.57972107069396,
+      "rmsDbfs": -14.021575143615035
+    },
+    {
+      "scene": "honest-timing",
+      "word": "three",
+      "start": 127.59330507069397,
+      "end": 127.86505507069397,
+      "rmsDbfs": -15.471027672440043
+    },
+    {
+      "scene": "honest-timing",
+      "word": "hundred",
+      "start": 127.87863807069397,
+      "end": 128.19113807069397,
+      "rmsDbfs": -12.71392796060913
+    },
+    {
+      "scene": "honest-timing",
+      "word": "and",
+      "start": 128.20472207069398,
+      "end": 128.29984707069397,
+      "rmsDbfs": -14.350626067699867
+    },
+    {
+      "scene": "honest-timing",
+      "word": "seventy-six",
+      "start": 128.31343007069395,
+      "end": 129.01997107069394,
+      "rmsDbfs": -15.561782830069234
+    },
+    {
+      "scene": "honest-timing",
+      "word": "seconds",
+      "start": 129.03351307069397,
+      "end": 129.44113807069397,
+      "rmsDbfs": -17.762609696911092
+    },
+    {
+      "scene": "honest-timing",
+      "word": "of",
+      "start": 129.45472207069398,
+      "end": 129.54984707069397,
+      "rmsDbfs": -20.05189353963771
+    },
+    {
+      "scene": "honest-timing",
+      "word": "manual",
+      "start": 129.56343007069395,
+      "end": 129.98463807069396,
+      "rmsDbfs": -18.50909753959019
+    },
+    {
+      "scene": "honest-timing",
+      "word": "work",
+      "start": 129.99818007069396,
+      "end": 130.46013807069397,
+      "rmsDbfs": -20.18847915031464
+    },
+    {
+      "scene": "honest-timing",
+      "word": "So",
+      "start": 131.40201307069395,
+      "end": 131.64659607069396,
+      "rmsDbfs": -17.408551801520677
+    },
+    {
+      "scene": "honest-timing",
+      "word": "this",
+      "start": 131.66013807069396,
+      "end": 131.91830407069395,
+      "rmsDbfs": -13.894504364686828
+    },
+    {
+      "scene": "honest-timing",
+      "word": "demonstrates",
+      "start": 131.93188807069396,
+      "end": 132.62480407069395,
+      "rmsDbfs": -15.316797042639534
+    },
+    {
+      "scene": "honest-timing",
+      "word": "the",
+      "start": 132.63843007069397,
+      "end": 132.71997107069396,
+      "rmsDbfs": -18.400346042503326
+    },
+    {
+      "scene": "honest-timing",
+      "word": "handoff",
+      "start": 132.73351307069396,
+      "end": 133.37209607069397,
+      "rmsDbfs": -15.128385723290453
+    },
+    {
+      "scene": "honest-timing",
+      "word": "not",
+      "start": 133.54876307069398,
+      "end": 133.72538807069398,
+      "rmsDbfs": -14.533745644899202
+    },
+    {
+      "scene": "honest-timing",
+      "word": "a",
+      "start": 133.73897207069396,
+      "end": 133.80688807069396,
+      "rmsDbfs": -16.13374104499861
+    },
+    {
+      "scene": "honest-timing",
+      "word": "six-second",
+      "start": 133.82047207069397,
+      "end": 134.49980507069398,
+      "rmsDbfs": -15.719133731430833
+    },
+    {
+      "scene": "honest-timing",
+      "word": "speed",
+      "start": 134.51343007069397,
+      "end": 134.83951307069398,
+      "rmsDbfs": -17.210838178113082
+    },
+    {
+      "scene": "honest-timing",
+      "word": "claim",
+      "start": 134.85309707069396,
+      "end": 135.39655507069395,
+      "rmsDbfs": -16.098761302489038
+    },
+    {
+      "scene": "closing",
+      "word": "The",
+      "start": 137.65722193717957,
+      "end": 137.83384693717957,
+      "rmsDbfs": -23.490763907698884
+    },
+    {
+      "scene": "closing",
+      "word": "newer",
+      "start": 137.84742993717958,
+      "end": 138.18709593717958,
+      "rmsDbfs": -11.979408572284935
+    },
+    {
+      "scene": "closing",
+      "word": "recovery",
+      "start": 138.2006799371796,
+      "end": 138.7033879371796,
+      "rmsDbfs": -13.695877151397362
+    },
+    {
+      "scene": "closing",
+      "word": "flow",
+      "start": 138.7170129371796,
+      "end": 139.0430959371796,
+      "rmsDbfs": -14.907658655425616
+    },
+    {
+      "scene": "closing",
+      "word": "is",
+      "start": 139.05667993717958,
+      "end": 139.23330493717958,
+      "rmsDbfs": -15.523534745351046
+    },
+    {
+      "scene": "closing",
+      "word": "tested",
+      "start": 139.24688793717957,
+      "end": 139.66809593717957,
+      "rmsDbfs": -15.498158898200478
+    },
+    {
+      "scene": "closing",
+      "word": "locally",
+      "start": 139.68167993717958,
+      "end": 140.19797093717958,
+      "rmsDbfs": -15.21053205028071
+    },
+    {
+      "scene": "closing",
+      "word": "Those",
+      "start": 141.13984693717958,
+      "end": 141.47951293717958,
+      "rmsDbfs": -14.071807762508989
+    },
+    {
+      "scene": "closing",
+      "word": "public",
+      "start": 141.4930969371796,
+      "end": 141.8463469371796,
+      "rmsDbfs": -15.46712476532079
+    },
+    {
+      "scene": "closing",
+      "word": "transactions",
+      "start": 141.85992993717957,
+      "end": 142.59363793717958,
+      "rmsDbfs": -15.504696239355242
+    },
+    {
+      "scene": "closing",
+      "word": "show",
+      "start": 142.6072219371796,
+      "end": 142.8245969371796,
+      "rmsDbfs": -14.192620825261717
+    },
+    {
+      "scene": "closing",
+      "word": "the",
+      "start": 142.83817993717958,
+      "end": 143.00122093717957,
+      "rmsDbfs": -13.101938553844128
+    },
+    {
+      "scene": "closing",
+      "word": "earlier",
+      "start": 143.01484693717958,
+      "end": 143.3680969371796,
+      "rmsDbfs": -13.593018101556664
+    },
+    {
+      "scene": "closing",
+      "word": "deployment",
+      "start": 143.38167993717957,
+      "end": 144.11538793717958,
+      "rmsDbfs": -16.923792175558642
+    },
+    {
+      "scene": "closing",
+      "word": "The",
+      "start": 145.05288793717958,
+      "end": 145.2430959371796,
+      "rmsDbfs": -17.733489137975685
+    },
+    {
+      "scene": "closing",
+      "word": "idea",
+      "start": 145.25667993717957,
+      "end": 145.74580493717957,
+      "rmsDbfs": -12.901201363951841
+    },
+    {
+      "scene": "closing",
+      "word": "is",
+      "start": 145.75938793717958,
+      "end": 145.9495959371796,
+      "rmsDbfs": -15.795952430344183
+    },
+    {
+      "scene": "closing",
+      "word": "simple",
+      "start": 145.96317993717958,
+      "end": 146.37080493717957,
+      "rmsDbfs": -16.089380965055046
+    },
+    {
+      "scene": "closing",
+      "word": "finish",
+      "start": 146.60180493717957,
+      "end": 146.90072093717956,
+      "rmsDbfs": -14.663241851458192
+    },
+    {
+      "scene": "closing",
+      "word": "the",
+      "start": 146.91430493717957,
+      "end": 147.06376293717958,
+      "rmsDbfs": -19.331345950434287
+    },
+    {
+      "scene": "closing",
+      "word": "old",
+      "start": 147.07734693717958,
+      "end": 147.28113793717958,
+      "rmsDbfs": -16.195051177021632
+    },
+    {
+      "scene": "closing",
+      "word": "round",
+      "start": 147.2947219371796,
+      "end": 147.7430969371796,
+      "rmsDbfs": -17.12581599616803
+    },
+    {
+      "scene": "closing",
+      "word": "pay",
+      "start": 147.9604719371796,
+      "end": 148.19142993717958,
+      "rmsDbfs": -15.910019908432712
+    },
+    {
+      "scene": "closing",
+      "word": "what's",
+      "start": 148.20505493717957,
+      "end": 148.50397093717956,
+      "rmsDbfs": -13.700021819219357
+    },
+    {
+      "scene": "closing",
+      "word": "owed",
+      "start": 148.51755493717957,
+      "end": 148.87080493717957,
+      "rmsDbfs": -19.570706330425352
+    },
+    {
+      "scene": "closing",
+      "word": "check",
+      "start": 149.14255493717957,
+      "end": 149.38713793717957,
+      "rmsDbfs": -17.311226734547493
+    },
+    {
+      "scene": "closing",
+      "word": "the",
+      "start": 149.40067993717958,
+      "end": 149.48222093717956,
+      "rmsDbfs": -17.102306203957014
+    },
+    {
+      "scene": "closing",
+      "word": "funds",
+      "start": 149.49580493717957,
+      "end": 149.95776293717958,
+      "rmsDbfs": -15.461262038665566
+    },
+    {
+      "scene": "closing",
+      "word": "then",
+      "start": 150.25667993717957,
+      "end": 150.41972093717956,
+      "rmsDbfs": -14.144750744379788
+    },
+    {
+      "scene": "closing",
+      "word": "start",
+      "start": 150.43330493717957,
+      "end": 150.78655493717957,
+      "rmsDbfs": -15.123198753546498
+    },
+    {
+      "scene": "closing",
+      "word": "the",
+      "start": 150.80013793717958,
+      "end": 150.88167893717957,
+      "rmsDbfs": -20.821387817218245
+    },
+    {
+      "scene": "closing",
+      "word": "next",
+      "start": 150.89526293717958,
+      "end": 151.42513793717958,
+      "rmsDbfs": -15.989228573505812
+    }
+  ],
+  "scope": "Energy and clock alignment in every supplied word window, not independent speech recognition or a claim of human indistinguishability.",
+  "status": "PASS"
+}

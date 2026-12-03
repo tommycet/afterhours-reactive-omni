@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-02T20:11:49.656983+00:00",
+  "repository": "https://github.com/tommycet/afterhours-reactive-omni",
+  "commit": "5b2a0d5c799669a35d7a3bf2207f02f2fb1a7f91",
+  "sourceManifestFiles": 443,
+  "sourceManifestMismatches": [],
+  "commands": [
+    {
+      "name": "deps",
+      "command": [
+        "make",
+        "deps"
+      ],
+      "exitCode": 0,
+      "log": "/tmp/reactive-omni-buildathon/.scratch/judging-20261202/clean-deps.log"
+    },
+    {
+      "name": "install",
+      "command": [
+        "bun",
+        "install",
+        "--frozen-lockfile"
+      ],
+      "exitCode": 0,
+      "log": "/tmp/reactive-omni-buildathon/.scratch/judging-20261202/clean-install.log"
+    },
+    {
+      "name": "protocol",
+      "command": [
+        "make",
+        "test-local"
+      ],
+      "exitCode": 0,
+      "log": "/tmp/reactive-omni-buildathon/.scratch/judging-20261202/clean-protocol.log"
+    },
+    {
+      "name": "typecheck",
+      "command": [
+        "bun",
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "log": "/tmp/reactive-omni-buildathon/.scratch/judging-20261202/clean-typecheck.log"
+    },
+    {
+      "name": "unit",
+      "command": [
+        "bun",
+        "run",
+        "test"
+      ],
+      "exitCode": 0,
+      "log": "/tmp/reactive-omni-buildathon/.scratch/judging-20261202/clean-unit.log"
+    },
+    {
+      "name": "build",
+      "command": [
+        "bun",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "log": "/tmp/reactive-omni-buildathon/.scratch/judging-20261202/clean-build.log"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "inputSha256": "4c3901b192e5b9a437057da371a1eb27b1c405bace40ca4450ef3c9bf52805b8",
+  "words": [
+    {
+      "text": "Let",
+      "start": 0.1,
+      "duration": 0.230958
+    },
+    {
+      "text": "me",
+      "start": 0.344583,
+      "duration": 0.095125
+    },
+    {
+      "text": "show",
+      "start": 0.45325,
+      "duration": 0.203791
+    },
+    {
+      "text": "you",
+      "start": 0.670666,
+      "duration": 0.190208
+    },
+    {
+      "text": "where",
+      "start": 0.874458,
+      "duration": 0.217375
+    },
+    {
+      "text": "that",
+      "start": 1.105416,
+      "duration": 0.230958
+    },
+    {
+      "text": "matters",
+      "start": 1.35,
+      "duration": 0.570666
+    },
+    {
+      "text": "This",
+      "start": 2.8625,
+      "duration": 0.27175
+    },
+    {
+      "text": "is",
+      "start": 3.147833,
+      "duration": 0.108708
+    },
+    {
+      "text": "a",
+      "start": 3.270125,
+      "duration": 0.054333
+    },
+    {
+      "text": "recorded",
+      "start": 3.338041,
+      "duration": 0.516291
+    },
+    {
+      "text": "contract",
+      "start": 3.867916,
+      "duration": 0.543458
+    },
+    {
+      "text": "test",
+      "start": 4.425,
+      "duration": 0.448375
+    },
+    {
+      "text": "so",
+      "start": 5.09075,
+      "duration": 0.122291
+    },
+    {
+      "text": "clicking",
+      "start": 5.226625,
+      "duration": 0.407625
+    },
+    {
+      "text": "through",
+      "start": 5.647833,
+      "duration": 0.258166
+    },
+    {
+      "text": "it",
+      "start": 5.919583,
+      "duration": 0.122291
+    },
+    {
+      "text": "doesn't",
+      "start": 6.055416,
+      "duration": 0.285333
+    },
+    {
+      "text": "send",
+      "start": 6.354333,
+      "duration": 0.3125
+    },
+    {
+      "text": "money",
+      "start": 6.680416,
+      "duration": 0.339666
+    },
+    {
+      "text": "or",
+      "start": 7.033708,
+      "duration": 0.135875
+    },
+    {
+      "text": "create",
+      "start": 7.183166,
+      "duration": 0.421208
+    },
+    {
+      "text": "transactions",
+      "start": 7.617916,
+      "duration": 1.005416
+    }
+  ]
+}

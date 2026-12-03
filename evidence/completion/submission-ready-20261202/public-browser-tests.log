@@ -1,0 +1,20 @@
+
+Running 13 tests using 1 worker
+
+(node:2532528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 web/tests/demo.spec.ts:148:1 › static assets and the production hero expose accepted and historical receipts without mutation controls (4.3s)
+  ✓   2 web/tests/demo.spec.ts:201:1 › session tabs correlate distinct requests and acknowledgements with exact artifact readings (3.5s)
+  ✓   3 web/tests/demo.spec.ts:256:1 › 390px mobile keeps the reading path and order lab usable with an accessible navigation sheet (4.2s)
+  ✓   4 web/tests/demo.spec.ts:317:1 › tampered measured evidence fails closed and a clean reload restores exact public readings (2.7s)
+  ✓   5 web/tests/demo.spec.ts:364:1 › guided replay explains each recorded stage, keeps receipts exact, and retries without a reload (3.4s)
+  ✓   6 web/tests/demo.spec.ts:399:1 › reduced-motion overview and demo remain immediately available (1.0s)
+  ✓   7 web/tests/demo.spec.ts:409:1 › canonical drift withholds every accepted surface and shared retry restores one version (1.3s)
+  ✓   8 web/tests/demo.spec.ts:432:1 › ACK supplement fails independently, binds exact receipts and recovers without changing route timing (1.5s)
+  ✓   9 web/tests/demo.spec.ts:449:1 › schematic reflows on phones with readable caveats and node-attached return path (1.4s)
+  ✓  10 web/tests/demo.spec.ts:476:1 › recovery drawing distinguishes permission, request and acceptance on keyboard and reduced motion (2.6s)
+  ✓  11 web/tests/demo.spec.ts:502:1 › recorded failure lab exposes real gates, resets cases and remains keyboard usable (13.8s)
+  ✓  12 web/tests/demo.spec.ts:575:1 › guided recovery keeps debt, margin, readiness request and destination activation separate (3.2s)
+  ✓  13 web/tests/demo.spec.ts:604:1 › failure lab rejects missing manifest and modified traces without affecting public evidence (3.2s)
+
+  13 passed (47.5s)

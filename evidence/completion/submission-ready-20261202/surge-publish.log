@@ -1,0 +1,38 @@
+
+   Running as [account] (Free)
+
+        project: /tmp/reactive-omni-buildathon/web/dist
+         domain: afterhours-omni.surge.sh
+           size: 35 files, 15.2 MB
+        changed: 9 of 35 files (26 already published)
+         upload: done
+            CDN: done
+     encryption: done
+          force: https
+
+  ┌──────────┬────────────────────────────────────────────────────────────────┬─────────────────────┐
+  │   CERT   │   *.surge.sh, surge.sh                                         │   auto-renew        │
+  ├──────────┼────────────────────────────────────────────────────────────────┼─────────────────────┤
+  │   DNS    │   using Surge Name Servers                                     │   geo-aware         │
+  └──────────┴────────────────────────────────────────────────────────────────┴─────────────────────┘
+  ┌──────────┬──────────────────┬───────────────────────┬─────────────────────┬─────────────┬───────┐
+  │   HTTP   │   sfo.surge.sh   │   US, San Francisco   │   138.197.235.123   │   D.Ocean   │   ✔   │
+  │   HTTP   │   lhr.surge.sh   │   GB, London          │   46.101.67.123     │   D.Ocean   │   ✔   │
+  │   HTTP   │   yyz.surge.sh   │   CA, Toronto         │   159.203.50.177    │   D.Ocean   │   ✔   │
+  │   HTTP   │   jfk.surge.sh   │   US, New York        │   159.203.159.100   │   D.Ocean   │   ✔   │
+  │   HTTP   │   ams.surge.sh   │   NL, Amsterdam       │   188.166.132.94    │   D.Ocean   │   ✔   │
+  │   HTTP   │   fra.surge.sh   │   DE, Frankfurt       │   138.68.112.220    │   D.Ocean   │   ✔   │
+  │   HTTP   │   sgp.surge.sh   │   SG, Singapore       │   139.59.195.30     │   D.Ocean   │   ✔   │
+  │   HTTP   │   blr.surge.sh   │   IN, Bangalore       │   139.59.50.135     │   D.Ocean   │   ✔   │
+  │   HTTP   │   syd.surge.sh   │   AU, Sydney          │   45.76.126.95      │   Vultr     │   ✔   │
+  │   HTTP   │   nrt.surge.sh   │   JP, Tokyo           │   172.104.96.133    │   Linode    │   ✔   │
+  └──────────┴──────────────────┴───────────────────────┴─────────────────────┴─────────────┴───────┘
+   Live preview ............................................ 1796244106138--afterhours-omni.surge.sh
+   Latest ......................................................... latest--afterhours-omni.surge.sh
+   Production ............................................................. afterhours-omni.surge.sh
+
+   Success! - Published to afterhours-omni.surge.sh
+
+   domain written to web/dist/CNAME
+
+

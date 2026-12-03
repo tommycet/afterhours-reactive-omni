@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-02T20:21:42.062188+00:00",
+  "readsOnly": true,
+  "networks": [
+    {
+      "network": "Base Sepolia",
+      "rpc": "https://sepolia.base.org",
+      "expectedChainId": 84532,
+      "contracts": [],
+      "status": "UNVERIFIED",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "network": "Reactive Lasna",
+      "rpc": "https://lasna-rpc.rnk.dev/",
+      "expectedChainId": 5318007,
+      "contracts": [
+        {
+          "role": "SessionContinuityReactive",
+          "address": "0x47ba1994186C66E5Dc291E0078e40a658baAa875",
+          "runtimeBytes": 12153,
+          "runtimeSha256": "623f9ecf90699a412d800daad39a81739a0571e033d28c5a787557735e85e2f8",
+          "nonEmptyCode": true
+        }
+      ],
+      "actualChainId": 5318007,
+      "status": "PASS"
+    },
+    {
+      "network": "Unichain Sepolia",
+      "rpc": "https://sepolia.unichain.org",
+      "expectedChainId": 1301,
+      "contracts": [
+        {
+          "role": "SessionBook",
+          "address": "0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5",
+          "runtimeBytes": 15734,
+          "runtimeSha256": "d1da0fab15fdc84952b6046961533eedfd99cf8da4792e7180ed339abc3172b5",
+          "nonEmptyCode": true
+        },
+        {
+          "role": "MockUSD",
+          "address": "0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d",
+          "runtimeBytes": 1775,
+          "runtimeSha256": "a6053329dbe52f4c695b71a372d05a9f99d4ebd15b8bb06cdc25172a4bd67768",
+          "nonEmptyCode": true
+        }
+      ],
+      "actualChainId": 1301,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Latest chain identity and runtime-code existence only; no claim of source/bytecode correspondence or current funding."
+}

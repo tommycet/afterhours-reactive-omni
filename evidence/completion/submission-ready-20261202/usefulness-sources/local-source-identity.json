@@ -1,0 +1,19 @@
+{
+  "capturedAt": "2026-12-02",
+  "note": "Current working-tree identity; HEAD alone does not identify uncommitted changes.",
+  "head": "9802777b2359ce5cc20eea05e0814d27c5409ea3",
+  "sha256": {
+    "src/shared/AfterhoursTypes.sol": "be24e40d602f8c96c648415d9a8267af246212fae49bb7c6943738835f7f0e2c",
+    "src/origin/ReferenceSession.sol": "37d6fdb48135ee68d0f42bc658d8470461da89d4e310dff1087bb43dd4c96a52",
+    "src/reactive/SessionContinuityReactive.sol": "8ddede03b32ffd06fc13733fd101d5be1768f6621f91b12ce217efb4fe081e3c",
+    "src/destination/SessionBook.sol": "7debff347a3996a4b1658372a93b2074c49d1e81dee2ac3c2bc48429af758b9e",
+    "src/destination/SessionMath.sol": "d705f2c0827d89f44b97f7681a261f3c29f4065c39b65aeaf8e748cc1b6b20fa",
+    "test/helpers/AfterhoursFixture.sol": "f1efc8114d1082dd2cfa94c6606ec277059e7dc0e700bb40ce49f8a2b4b90e77",
+    "test/integration/ReadinessRecovery.t.sol": "c880ab9daea891f17894675276cee609ae9a8d6a428e86e49352189437b67595",
+    "test/integration/ReceiptSemantics.t.sol": "8cc6114a3858f8a3d3a53273c59f10196429eb481c50a7bd742b395b0f392424",
+    "test/integration/RecoveryBudgetBoundary.t.sol": "e71f054909b9c65f92364478f640f73d5b9cc6501b3a5d5446a7bc0fe55ccd36",
+    "tools/recovery-budget.test.mjs": "f91e3e250e6e8de833b344587f79409088a4187430e602b314e82265e8023bca",
+    "Makefile": "ee219efad813db2aef98fc75e964b67147cad657c950ec6cf36304db1458a97d",
+    "foundry.toml": "9fda8b875032782b357e27ae0b3099be423e9e9329a994975b74cbfd7a6c9197"
+  }
+}

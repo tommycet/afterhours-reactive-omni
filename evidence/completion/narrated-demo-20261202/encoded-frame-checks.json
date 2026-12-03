@@ -1,0 +1,136 @@
+{
+  "outputSha256": "fe5da0d7771318eb0521f7bd9de5bd4ef1236bb2a582e68c2a2c6c64f0e3668a",
+  "checks": [
+    {
+      "scene": "overview",
+      "time": 13.414833080291748,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/01-overview.jpg",
+      "sourcePixelMeanError": 0.8762230576441103,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\n& AFTERHOURS\n\nBUILT WITH REACTIVE\n\nDEMO ON TEST NETWORKS\n\nThree test networks\n\nHow the handoff works\n\nFinish the old round.\n\n1g\n\nA\n\nLS\n\nSs\n\ny\n\nReactive Lasna\n\nThen start the next.\n\nBase Sepolia\n\nUnichain Sepolia\n\n>\n\nAnnounce the close\n\nAsk the book to close\n\nUpdate balances &\n\nconfirm\n\nControlled test input\n\nPass the instruction along\n\nWhen trading runs across different blockchains, one side can\n\nThe trading book confirms\n\nthe result\n\nfinish before the other. AFTERHOURS waits for the last round\n\n\u00a2\n\nto finish and all money owed to be paid before the next round\n\nte\n\niin iti cama\n\ncan start.\n\nConfirmation goes back to Reactive\n\nSee the transaction proof\n\nWait for confirmation. Then check the funds.\n\nThe next round needs a confirmed close, no unpaid debt and enough money from\n\nboth traders.\n\nSee howitrecovers >\n\nAsking the book to close does not mean it has finished. The saved records link the two\n\nExplore recorded results from a controlled test\n\nrounds; Unichain checks the round, price, unpaid debt and available funds before opening.\n\nNo real trading or wallet needed. These controls send no transactions.\n\nTHE RISK\n\nTHE RULE\n\nTHE PROOF\n\nStarting a new round before everyone has\n\nFinish the old round. Pay what is owed.\n\nSee six transaction records showing round\n\nbeen paid.\n\npss three\n\nStarting the next one too soon can leave money unresolved.\n"
+    },
+    {
+      "scene": "networks",
+      "time": 28.37783303451538,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/02-networks.jpg",
+      "sourcePixelMeanError": 0.8691619674185463,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\nWwW AFTERHOURS\n\nBUILT WITH REACTIVE\n\nDEMO ON TEST NETWORKS\n\nThree test networks\n\nHow the handoff works\n\nFinish the old round.\n\n16\n\nA\n\nLS\n\nSs\n\ny\n\nReactive Lasna\n\nThen start the next.\n\nBase Sepolia\n\nUnichain Sepolia\n\n>\n\nAnnounce the close\n\nAsk the book to close\n\nUpdate balances &\n\nconfirm\n\nControlled test input\n\nPass the instruction along\n\nWhen trading runs across different blockchains, one side can\n\nThe trading book confirms\n\nthe result\n\nfinish before the other. AFTERHOURS waits for the last round\n\n\u00a2\n\nto finish and all money owed to be paid before the next round\n\nto\n\niin chi cman cat\n\ncan start.\n\nConfirmation goes back to Reactive\n\nSee the transaction proof\n\nWait for confirmation. Then check the funds.\n\nThe next round needs a confirmed close, no\n\nboth traders.\n\nSee howitrecovers >\n\npont debt and enough money from\n\nAsking the book to close does not mean it has finished. The saved records link the two\n\nExplore recorded results from a controlled test\n\nrounds; Unichain checks the round, price, unpaid debt and available funds before opening.\n\nNo real trading or wallet needed. These controls send no transactions.\n\nTHE RISK\n\nTHE RULE\n\nTHE PROOF\n\nStarting a new round before everyone has\n\nFinish the old round. Pay what is owed.\n\nSee six transaction records showing round\n\nbeen paid.\n\nound 5 opening across three\n\nThe next round waits for that confirmation.\n"
+    },
+    {
+      "scene": "local-test",
+      "time": 39.15383293724061,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/03-local-test.jpg",
+      "sourcePixelMeanError": 1.1027396616541354,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\na AFTERHOURS\n\nRECORDED CODE TEST\n\nNOTHING IS SENT\n\nDebt paid. Still blocked?\n\nFollow seven saved results. Paying the debt, adding trading funds and confirming the next round are\n\nseparate steps.\n\n3-Debt cleared\n\n5+ Funds added\n\n4-Open rejected\n\n6 - Open requested\n\n7-- Trading resumes\n\nRecorded outcome\n\naction 9\n\nUnpaid debt\n\nBuyer\u2019s funds\n\n5 MockUSD\n\nNotready\n\nThe round closes with money still owed.\n\nSeller\u2019s funds\n\nRound 1\n\nThe book confirms the close, but it owes more than it holds. Trading must wait until the\n\nNot ready\n\nPaused - money still owed\n\nmissing money is paid.\n\n> Why doesn't paying the debt restart trading?\n\nThis recording comes froma local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.\n\nChoose a\n\nailure case\n\nSaved code test\n\ncontrolled inputs\n\nno Live transaction\n\nThis is a recorded co\n\nract test, so clicking through it doesn't send money\n\nor create transactions.\n\nieee ee\n\naaa.\n\nBethe atam\n\naT ier et eae\n"
+    },
+    {
+      "scene": "missing-money",
+      "time": 52.593832960128786,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/04-missing-money.jpg",
+      "sourcePixelMeanError": 1.0713399122807017,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\n& AFTERHOURS\n\nEee\n\n1\n\nRECORDED CODE TEST\n\nNOTHING IS SENT\n\nae\n\nDebt paid. Still blocked?\n\nFollow seven saved results. Paying the debt, adding trading funds and confirming the next round are\n\nseparate steps.\n\n3-Debt cleared\n\n4- Open rejected\n\n5 - Funds added\n\n6 - Open requested\n\n7 Trading resumes\n\nRecorded outcome\n\naction 9\n\nUnpaid debt\n\nBuyer\u2019s funds\n\n5 MockUSD\n\nNotready\n\nThe round closes with money still owed\n\nSeller\u2019s funds\n\nRound 1\n\nThe book confirms the close, but it owes more than it holds. Trading must wait until the\n\nNotready\n\nmissing money is paid\n\nPaused - money s! aie\n\n> Why doesn\u2019t paying the debt restart trading?\n\nThis recording comes froma local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.\n\nChoose a failure case\n\nSaved code test\n\ncontrolled inputs\n\nno Live transaction\n\nThe system keeps that shortfall visible instead of pretending everything is\n\nfine\n\ncian lee ke\n\nee ae sete Sale\n\nPe eee\n\nRE aig epee peeEN\n"
+    },
+    {
+      "scene": "partial-payment",
+      "time": 62.21783301734924,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/05-partial-payment.jpg",
+      "sourcePixelMeanError": 1.0576356516290726,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong,\n\nEvidence\n\nPast rounds\n\nNetworks\n\n& AFTERHOURS\n\n1\n\nRECORDED CODE TEST\n\nNOTHING IS SENT\n\nDebt paid. Still blocked?\n\nFollow seven saved results. Paying the debt, adding trading funds and confirming the next round are\n\nseparate steps.\n\n2- Partial payment\n\n3- Debt cleared\n\n4-Open rejected\n\n5 - Funds added\n\n6 - Open requested\n\n1+Money is missing\n\n7- Trading resumes\n\nRecorded outcome\n\naction 15\n\nUnpaid debt\n\nBuyer\u2019s funds\n\n2MockUSD\n\nNotready\n\nPart paid. Still blocked.\n\n&\n\nSeller\u2019s funds\n\nRound 1\n\nA payment reduces the debt. That payment is used to cover what is missing; it does not\n\nNotready\n\nPaused - money still owed\n\nadd trading funds for either trader.\n\n> Why doesn't paying the debt restart trading?\n\nThis recording comes froma local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.\n\nChoose a failure case\n\nSaved code test\n\ncontrolled inputs\n\nno Live transaction\n\nOnly part of the debt is paid\n\nPaying part of the debt is not enough. Follow the payments and added funds that let trading restart.\n\nSo trading stays closed.\n\nae ey\n\niiesahineieaia ae\n\nB\u00e9thica atom\n\nEE pe oT eee\n"
+    },
+    {
+      "scene": "debt-cleared",
+      "time": 75.20283301734925,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/06-debt-cleared.jpg",
+      "sourcePixelMeanError": 1.058498746867168,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\n& AFTERHOURS\n\n1\n\nRECORDED CODE TEST\n\nNOTHING IS SENT\n\nDebt paid. Still blocked?\n\nFollow seven saved results. Paying the debt, adding trading funds and confirming the next round are\n\nseparate steps.\n\n1-Money is missing\n\n2- Partial payment\n\n3-Debt cleared\n\n4-Open rejected\n\n5 - Funds added\n\n6 - Open requested\n\n7+ Trading resumes\n\nRecorded outcome\n\naction 19\n\nUnpaid debt\n\nBuyer\u2019s funds\n\nOMockUSD\n\nRecorded ready\n\nZero debt is not enough.\n\nSeller\u2019s funds\n\nRound 1\n\nThe book refuses to open. The debt is paid, but a trader still has too little money for the\n\nNotready\n\nClosed\n\nnext round. The failed attempt changes no balances.\n\n> Why doesn't paying the debt restart trading?\n\nThis recording comes froma local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.\n\nChoose a failure case\n\nSaved code test\n\ncontrolled inputs\n\nno Live transaction\n\nOnly part of the debt is paid\n\nPaying part of the debt is not enough. Follow the payments and added funds that let trading restart.\n\nOne trader doesn't yet have enough money for the next round.\n\nae ey\n\nare\n\nBethie atam\n\nPe POA Sa eee Rp SE PON\n"
+    },
+    {
+      "scene": "request",
+      "time": 87.05883298492432,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/07-request.jpg",
+      "sourcePixelMeanError": 1.0878095238095238,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\n& AFTERHOURS\n\n1\n\nRECORDED CODE TEST\n\nNOTHING IS SENT\n\nDebt paid. Still blocked?\n\nFollow seven saved results. Paying the debt, adding trading funds and confirming the next round are\n\nseparate steps.\n\n1+Money is missing\n\n2- Partial payment\n\n3-Debt cleared\n\n4-Open rejected\n\n5 - Funds added\n\n6 - Open requested\n\n7+ Trading resumes\n\nRecorded outcome\n\naction 21\n\nUnpaid debt\n\nBuyer\u2019s funds\n\nOMockUSD\n\nRecorded ready\n\nReactive asks to open the next round.\n\nReactive has matching records for the close, the planned next round and both traders\u2019\n\nSeller\u2019s funds\n\nRound 1\n\nfunds. It automatically asks the book to open. The book still has to check the debt,\n\nRecorded ready\n\nClosed\n\navailable funds and deadline.\n\n> Why doesn\u2019t paying the debt restart trading?\n\nThis recording comes from a local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.\n\nChoose\n\na fail\n\nre case\n\nSaved code test\n\ncontrolled inputs\n\nno Live transaction\n\nOnly part of the debt is paid\n\ning restart.\n\nAn opening request still isn't an open market.\n"
+    },
+    {
+      "scene": "trading-resumes",
+      "time": 101.91483316993714,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/08-trading-resumes.jpg",
+      "sourcePixelMeanError": 1.0629110275689222,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\n& AFTERHOURS\n\n1\n\nRECORDED CODE TEST\n\nNOTHING IS SENT\n\nDebt paid. Still blocked?\n\nFollow seven saved results. Paying the debt, adding trading funds and confirming the next round are\n\nseparate steps.\n\n1Money is missing\n\n2- Partial payment\n\n3+ Debt cleared\n\n4-Open rejected\n\n5 - Funds added\n\nRecorded outcome\n\naction 22\n\nUnpaid debt\n\nBuyer\u2019s funds\n\nOMockUSD\n\nRecorded ready\n\nThe next round is open.\n\nSeller\u2019s funds\n\nRound 2\n\nThe book accepts the request and confirms that the next round is open. This is a saved\n\nRecorded ready\n\nActive\n\ncode-test result, not a new public transaction.\n\nSs\n\n> Why doesn't paying the debt restart trading?\n\nThis recording comes froma local code test, not the public round-4/round-5 run. Clicking a step sends no money or transactions. Asking to open and actually opening remain separate events.\n\nChoose a failure case\n\nSaved code test\n\ncontrolled inputs\n\nno Live transaction\n\nThat final check matters if someone withdraws money while the request is\n\ntravelling.\n\na ed\n\nsecs nee tele la:\n\nAb\u00e9hiiie atam\n\nPN te RRC\n"
+    },
+    {
+      "scene": "public-proof",
+      "time": 120.71483311080932,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/09-public-proof.jpg",
+      "sourcePixelMeanError": 0.9353073308270675,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\n[al AFTERHOURS\n\namet\n\nClose 4 observed\n\n1\n\n_\n\nStart\n\n8x07a9#549.\n\n55598\n\n>\n\nB\n\nSepoli\n\nSe\n\nsion 4\n\nClose 4requested\n\n02\n\n+0\n\nseconds\n\n0x75606947.\n\n774805\n\nla\n\nd 8 callt\n\n03\n\nClose 4 Boinowtecgeo\n\n+3\n\nseconds\n\nOx3eB53cbe.\n\nSfaf73\n\n>\n\nack:\n\n04\n\nOpen 5 observed\n\n+376\n\nseconds\n\n8x76c01080.\n\naban\n\n+\n\npol\n\ns\n\nssio\n\nopel\n\nded\n\nbarent\n\n5\n\n+0\n\nseconds\n\n0x3134d7b2,\n\neibF2p\n\n>\n\nOpen5 erosion\n\nReaci\n\nL\n\nul\n\ncallback\n\nque\n\n06\n\n+3\n\nseconds\n\n1%\n\nOpen5 echncatedeed\n\nc\n\na\n\nSepe\n\na\n\ne\n\n5\n\ni\n\nSUL\n\n382s\n\n600s\n\nPASS\n\nder\n\nec\n\nnce\n\nre\n\nSer\n\ne operator pairing/accour\n\nord\n\nairing facts\n\nacti\n\nEach link open\n\nhe original\n"
+    },
+    {
+      "scene": "honest-timing",
+      "time": 135.2828330631256,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/10-honest-timing.jpg",
+      "sourcePixelMeanError": 1.1603518170426066,
+      "ocr": "Overview\n\nDemo\n\nWhat can go wrong\n\nEvidence\n\nPast rounds\n\nNetworks\n\n[al AFTERHOURS\n\n06\n\nOpen 5 acknowledged\n\n+3 seconds\n\n0x6b54be05_bF!\n\nSessi\n\n382s\n\n600s\n\nPASS\n\nSepa\n\nlor pai\n\nunting r\n\n2-ex\n\nn report 2\n\njor\n\nrd receip\n\nvalidate\n\npairing facts\n\nPAIRED\n\n100e18\n\nsession\n\nund\n\npairedlot) =\n\nlong\n\ncsieia / 50e18\n\nt claim\n\nfee\n\n\"\n\n=\n\nSESSION 4 / ROUND 7 / ORDERS INCLUDED BEFORE CUTOFF\n\nLong ca coe aie\n\nSian ai : ae G 118\n\n0x585F8b8d_d79893 +\n\n6x84c55e47_12362\u00a2\n\nThe acknowledgement retumed to Reactive.\n\nTwo ad\n\nitional Lasna receipts record the exac\n\nUnichain acknov\n\ngements in the coordin\n\njournal. Queried\n\nNovember 30, 2026; sepa\n\nhe six forward receipts above. No n\n\ncy or finality claim\n\nCo ACK peered onLasna\n\noes ack poco \u2018on Lasna\n\n0x2339#13b_a337]\n\nSo this demonstrates t\n\nhandofi\n\not a six-seco\n\nspeed claim\n\nct_ raw ACK:\n"
+    },
+    {
+      "scene": "closing",
+      "time": 151.29283300209045,
+      "decodedFrame": "evidence/completion/narrated-demo-20261202/11-closing.jpg",
+      "sourcePixelMeanError": 6.876129072681704,
+      "ocr": "iA AFTERHOURS\n\nEy Demo  Whatcangowrong Evidence Pastrounds Networks\n\nBUILT WITH REACTIVE\n\nDEMO ON TEST NETWORKS\n\nHow the handoff works\n\nThree test networks\n\nFinish the old round\n\nS\n\nCS\n\n%\n\nA,\n\nBase Sepolia\n\nReactive Lasna\n\ninichain Sepolia\n\nThen start the next\n\n>\n\nAnnounce the close\n\nAsk the book to close\n\nUpdate balances &\n\nControlled test input\n\nPass the instruction along\n\nconfirm\n\nWhen trading runs across different blockchains, one side can\n\nThe trading book confirms\n\nhe result\n\nfinish before the other. AFTERHOURS waits for the last round\n\n'\n\nto finish and all money owed to be paid before the next round\n\npececbscseneateaaes\n\ncan start.\n\nConfirmation goes back to Reactive\n\nSee the transaction proof\n\nWait for confirmation. Then check the funds.\n\nThe next round needs a confirmed close, no unpaid debt and enough money from\n\nSee howit recovers >\n\nboth traders.\n\nAsking the book to close does not mean it has finished. The saved records link the two\n\nExplore recorded results from a controlled test\n\nrounds; Unichain checks the round, price, unpaid debt and available funds before opening.\n\nNo real trading or wallet needed. These controls send no transactions.\n\nTHE RISK\n\nTHE RULE\n\nTHE PROOF\n\nStarting\n\nfs The idea is simple: finish the old round, pay what's owed, check the funds,\n\nthen start the next.\n"
+    }
+  ],
+  "assertedStates": [
+    {
+      "time": 56.30583310127258,
+      "type": "verified-state",
+      "label": "2 \u00b7 Partial payment",
+      "phase": "PAUSED_INSOLVENT",
+      "debt": 2,
+      "state": "Recorded outcome \u00b7 action 15\nPart paid. Still blocked.\n\nA payment reduces the debt. That payment is used to cover what is missing; it does not add trading funds for either trader.\n\nUnpaid debt\n2 MockUSD\nBuyer\u2019s funds\nNot ready\nSeller\u2019s funds\nNot ready\nRound 1\nPaused \u00b7 money still owed"
+    },
+    {
+      "time": 66.051833152771,
+      "type": "verified-state",
+      "label": "3 \u00b7 Debt cleared",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome \u00b7 action 17\nDebt cleared. Still closed.\n\nNothing is left unpaid, but a trader still needs more money to trade. The old closing receipt stays unchanged and the next round stays closed.\n\nUnpaid debt\n0 MockUSD\nBuyer\u2019s funds\nRecorded ready\nSeller\u2019s funds\nNot ready\nRound 1\nClosed\nPaying the debt did not start the next round."
+    },
+    {
+      "time": 73.51883316040039,
+      "type": "verified-state",
+      "label": "4 \u00b7 Open rejected",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome \u00b7 action 19\nZero debt is not enough.\n\nThe book refuses to open. The debt is paid, but a trader still has too little money for the next round. The failed attempt changes no balances.\n\nUnpaid debt\n0 MockUSD\nBuyer\u2019s funds\nRecorded ready\nSeller\u2019s funds\nNot ready\nRound 1\nClosed"
+    },
+    {
+      "time": 78.91783308982849,
+      "type": "verified-state",
+      "label": "5 \u00b7 Funds added",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome \u00b7 action 20\nFunds added. Still closed.\n\nThe seller adds the missing funds; the buyer already has enough. Both are now funded, but adding money does not open trading. Reactive must still send the opening request.\n\nUnpaid debt\n0 MockUSD\nBuyer\u2019s funds\nRecorded ready\nSeller\u2019s funds\nRecorded ready\nRound 1\nClosed"
+    },
+    {
+      "time": 83.11983299255371,
+      "type": "verified-state",
+      "label": "6 \u00b7 Open requested",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome \u00b7 action 21\nReactive asks to open the next round.\n\nReactive has matching records for the close, the planned next round and both traders\u2019 funds. It automatically asks the book to open. The book still has to check the debt, available funds and deadline.\n\nUnpaid debt\n0 MockUSD\nBuyer\u2019s funds\nRecorded ready\nSeller\u2019s funds\nRecorded ready\nRound 1\nClosed"
+    },
+    {
+      "time": 94.65983295440674,
+      "type": "verified-state",
+      "label": "7 \u00b7 Trading resumes",
+      "phase": "ACTIVE",
+      "debt": 0,
+      "state": "Recorded outcome \u00b7 action 22\nThe next round is open.\n\nThe book accepts the request and confirms that the next round is open. This is a saved code-test result, not a new public transaction.\n\nUnpaid debt\n0 MockUSD\nBuyer\u2019s funds\nRecorded ready\nSeller\u2019s funds\nRecorded ready\nRound 2\nActive"
+    }
+  ],
+  "captionSegments": 33,
+  "audioVideoDurationDelta": -0.012667000000021744,
+  "sourceHashesMatch": true,
+  "status": "PASS"
+}

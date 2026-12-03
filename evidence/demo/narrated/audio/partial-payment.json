@@ -1,0 +1,80 @@
+{
+  "inputSha256": "3b30c7ea812b7830393969e32cee92ea60b19f60fffd4f66a9bd24d63b8aa354",
+  "words": [
+    {
+      "text": "Now",
+      "start": 0.1,
+      "duration": 0.3125
+    },
+    {
+      "text": "we",
+      "start": 0.426083,
+      "duration": 0.163041
+    },
+    {
+      "text": "pay",
+      "start": 0.602708,
+      "duration": 0.244583
+    },
+    {
+      "text": "three",
+      "start": 0.860875,
+      "duration": 0.502708
+    },
+    {
+      "text": "That",
+      "start": 2.305416,
+      "duration": 0.230958
+    },
+    {
+      "text": "helps",
+      "start": 2.55,
+      "duration": 0.475541
+    },
+    {
+      "text": "but",
+      "start": 3.229333,
+      "duration": 0.190208
+    },
+    {
+      "text": "two",
+      "start": 3.433166,
+      "duration": 0.298916
+    },
+    {
+      "text": "are",
+      "start": 3.745666,
+      "duration": 0.135875
+    },
+    {
+      "text": "still",
+      "start": 3.895125,
+      "duration": 0.35325
+    },
+    {
+      "text": "missing",
+      "start": 4.261958,
+      "duration": 0.502708
+    },
+    {
+      "text": "So",
+      "start": 5.702166,
+      "duration": 0.258166
+    },
+    {
+      "text": "trading",
+      "start": 5.973916,
+      "duration": 0.434791
+    },
+    {
+      "text": "stays",
+      "start": 6.422291,
+      "duration": 0.380416
+    },
+    {
+      "text": "closed",
+      "start": 6.816291,
+      "duration": 0.66575
+    }
+  ]
+}

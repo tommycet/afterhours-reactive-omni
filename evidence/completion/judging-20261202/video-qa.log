@@ -1,0 +1,12 @@
+01-overview 13.41 pixel MAE 0.876
+02-networks 28.38 pixel MAE 0.869
+03-local-test 39.15 pixel MAE 1.103
+04-missing-money 52.59 pixel MAE 1.071
+05-partial-payment 62.22 pixel MAE 1.058
+06-debt-cleared 75.2 pixel MAE 1.058
+07-request 87.06 pixel MAE 1.088
+08-trading-resumes 101.91 pixel MAE 1.063
+09-public-proof 120.71 pixel MAE 0.935
+10-honest-timing 135.28 pixel MAE 1.16
+11-closing 151.29 pixel MAE 6.876
+ENCODED FRAME AND TIMELINE VERIFICATION PASSED

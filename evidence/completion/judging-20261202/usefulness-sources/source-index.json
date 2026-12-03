@@ -1,0 +1,153 @@
+[
+  {
+    "source_url": "https://dev.reactive.network/callback-contracts",
+    "fetched_at": "2026-12-02T20:07:02.097913+00:00",
+    "status": 200,
+    "final_url": "https://dev.reactive.network/callback-contracts",
+    "bytes": 147133,
+    "sha256": "85a2155128543bf545f22d664a2c18c5547eb1bc149e52174cb9f86ffc060929",
+    "text_bytes": 7785,
+    "title": "Callback Contracts | Reactive Network",
+    "capture": ".scratch/judging-20261202/usefulness-sources/callback-contracts.meta.json"
+  },
+  {
+    "source_url": "https://r.jina.ai/https://dorahacks.io/hackathon/reactive-omni-buildathon/detail",
+    "fetched_at": "2026-12-02T20:07:12.519252+00:00",
+    "backend": "agent-reach documented Jina reader",
+    "status": 200,
+    "bytes": 2681,
+    "sha256": "91720284bdc3241496de805a49439f98f3fcde872d4c01e09d9b84472f8fa52e",
+    "capture": ".scratch/judging-20261202/usefulness-sources/dora-detail-jina.meta.json"
+  },
+  {
+    "source_url": "https://dorahacks.io/hackathon/reactive-omni-buildathon/detail",
+    "fetched_at": "2026-12-02T20:07:02.083653+00:00",
+    "status": 405,
+    "final_url": "https://dorahacks.io/hackathon/reactive-omni-buildathon/detail",
+    "bytes": 2557,
+    "sha256": "034d2608774a16db9d7ce0d1d982700241da38a838d7262d958553d29821e26b",
+    "text_bytes": 228,
+    "title": "Human Verification",
+    "capture": ".scratch/judging-20261202/usefulness-sources/dora-detail.meta.json"
+  },
+  {
+    "source_url": "https://r.jina.ai/https://dorahacks.io/hackathon/reactive-omni-buildathon/tracks",
+    "fetched_at": "2026-12-02T20:07:12.519704+00:00",
+    "backend": "agent-reach documented Jina reader",
+    "status": 200,
+    "bytes": 2637,
+    "sha256": "8da3c42e5932c0664484d6fd530a85ae4e70c9659b91b4d6e5086425dd09f25d",
+    "capture": ".scratch/judging-20261202/usefulness-sources/dora-tracks-jina.meta.json"
+  },
+  {
+    "source_url": "https://dorahacks.io/hackathon/reactive-omni-buildathon/tracks",
+    "fetched_at": "2026-12-02T20:07:02.086642+00:00",
+    "status": 405,
+    "final_url": "https://dorahacks.io/hackathon/reactive-omni-buildathon/tracks",
+    "bytes": 2557,
+    "sha256": "2373d961a9db2d4d74d6498edd215057f80e3d6ccd844eee3b098d6de90a6da3",
+    "text_bytes": 228,
+    "title": "Human Verification",
+    "capture": ".scratch/judging-20261202/usefulness-sources/dora-tracks.meta.json"
+  },
+  {
+    "source_url": "https://dev.reactive.network/economy",
+    "fetched_at": "2026-12-02T20:07:02.099879+00:00",
+    "status": 200,
+    "final_url": "https://dev.reactive.network/economy",
+    "bytes": 279556,
+    "sha256": "d42f28e8f0b98dffa96b0f6a69205b6490bf247062e886ed21a9c70240db1dc7",
+    "text_bytes": 13190,
+    "title": "Economy & System Interactions | Reactive Network",
+    "capture": ".scratch/judging-20261202/usefulness-sources/economy.meta.json"
+  },
+  {
+    "source_url": "https://dev.reactive.network/reactive-mainnet",
+    "fetched_at": "2026-12-02T20:07:02.110378+00:00",
+    "status": 200,
+    "final_url": "https://dev.reactive.network/reactive-mainnet",
+    "bytes": 108695,
+    "sha256": "a58b3cf98ce8b9da8c09f6413d2f24f7c2c2b392a862788e0fc93d2002b8b1e1",
+    "text_bytes": 2432,
+    "title": "Reactive Mainnet / Lasna Testnet | Reactive Network",
+    "capture": ".scratch/judging-20261202/usefulness-sources/mainnet.meta.json"
+  },
+  {
+    "source_url": "https://dev.reactive.network/origins-and-destinations",
+    "fetched_at": "2026-12-02T20:07:02.109161+00:00",
+    "status": 200,
+    "final_url": "https://dev.reactive.network/origins-and-destinations",
+    "bytes": 103969,
+    "sha256": "8c2f8304c53f86ccd8c919c1fe15e7eb8e63dc2bdd3ef2e70c52295f71c5fead",
+    "text_bytes": 3407,
+    "title": "Origins & Destinations | Reactive Network",
+    "capture": ".scratch/judging-20261202/usefulness-sources/networks.meta.json"
+  },
+  {
+    "source_url": "https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-what-one-second-buys/",
+    "fetched_at": "2026-12-02T20:07:02.087601+00:00",
+    "status": 200,
+    "final_url": "https://blog.reactive.network/reactive-omni-buildathon-thirty-days-to-find-out-what-one-second-buys/",
+    "bytes": 38966,
+    "sha256": "0071910e67cdc4ac254a6e89b1350d26b069478ab8c04ecb5f30733b4f49e4aa",
+    "text_bytes": 8538,
+    "title": "Reactive Omni Buildathon: Thirty Days to Find Out What One Second Buys",
+    "capture": ".scratch/judging-20261202/usefulness-sources/organizer-blog.meta.json"
+  },
+  {
+    "source_url": "https://blog.reactive.network/reactive-omni-buildathon-last-push-before-the-finish-line/",
+    "status": 200,
+    "fetched_at": "2026-12-02T20:07:46.412197+00:00",
+    "bytes": 36051,
+    "sha256": "17ad177b1445ceb3cd57e3cadf60bdab4fc2ad78496fde7186b19020185300b9",
+    "capture": ".scratch/judging-20261202/usefulness-sources/organizer-last-push.meta.json"
+  },
+  {
+    "source_url": "https://api.github.com/repos/tommycet/afterhours-reactive-omni/commits?per_page=3",
+    "backend": "agent-reach GitHub CLI",
+    "fetched_at": "2026-12-02T20:08:22.007567+00:00",
+    "exit_code": 0,
+    "capture": ".scratch/judging-20261202/usefulness-sources/public-source-commits.meta.json"
+  },
+  {
+    "source_url": "https://api.github.com/repos/tommycet/afterhours-reactive-omni/license",
+    "backend": "agent-reach GitHub CLI",
+    "fetched_at": "2026-12-02T20:08:21.477580+00:00",
+    "exit_code": 0,
+    "capture": ".scratch/judging-20261202/usefulness-sources/public-source-license.meta.json"
+  },
+  {
+    "source_url": "https://api.github.com/repos/tommycet/afterhours-reactive-omni",
+    "backend": "agent-reach GitHub CLI",
+    "fetched_at": "2026-12-02T20:08:20.906587+00:00",
+    "exit_code": 0,
+    "capture": ".scratch/judging-20261202/usefulness-sources/public-source.meta.json"
+  },
+  {
+    "source_url": "https://blog.reactive.network/reactive-circuit-incentive-program-for-working-integrations/",
+    "status": 200,
+    "fetched_at": "2026-12-02T20:08:22.869577+00:00",
+    "bytes": 39558,
+    "sha256": "9057c3afe101c3076ddeb75e5bc68c11cf134edab12f1a152782c8a9a3c1190a",
+    "capture": ".scratch/judging-20261202/usefulness-sources/reactive-circuit.meta.json"
+  },
+  {
+    "source_url": "https://dev.reactive.network/reactive-contracts",
+    "fetched_at": "2026-12-02T20:07:02.088286+00:00",
+    "status": 200,
+    "final_url": "https://dev.reactive.network/reactive-contracts",
+    "bytes": 323091,
+    "sha256": "1ec506549576a417552d1e641d2d5794a644ff28f91c1a3d65adf3af7eb142af",
+    "text_bytes": 18202,
+    "title": "Reactive Contracts | Reactive Network",
+    "capture": ".scratch/judging-20261202/usefulness-sources/reactive-contracts.meta.json"
+  },
+  {
+    "source_url": "https://blog.reactive.network/reactivexrobinhood/",
+    "status": 200,
+    "fetched_at": "2026-12-02T20:08:22.803879+00:00",
+    "bytes": 37201,
+    "sha256": "3c1ab896022dd4ac03804b0b2eeb3087b10e001f3c3f6641522bbbb52290d518",
+    "capture": ".scratch/judging-20261202/usefulness-sources/reactive-robinhood.meta.json"
+  }
+]

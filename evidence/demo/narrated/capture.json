@@ -1,0 +1,6279 @@
+{
+  "schemaVersion": 1,
+  "recordingType": "Continuous Chromium compositor capture with actual app interactions; no injected application state; AI narration",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "duration": 154.24583315849304,
+  "scenes": [
+    {
+      "id": "overview",
+      "text": "Here's the problem Afterhours handles. When trading runs across different blockchains, asking to close a round doesn't mean it's finished. Starting the next one too soon can leave money unresolved.",
+      "duration": 14.112,
+      "audio": "evidence/demo/narrated/audio/overview.mp3",
+      "words": [
+        {
+          "text": "Here's",
+          "start": 0.1,
+          "duration": 0.326083
+        },
+        {
+          "text": "the",
+          "start": 0.439666,
+          "duration": 0.095125
+        },
+        {
+          "text": "problem",
+          "start": 0.548375,
+          "duration": 0.407625
+        },
+        {
+          "text": "Afterhours",
+          "start": 0.969583,
+          "duration": 0.611416
+        },
+        {
+          "text": "handles",
+          "start": 1.594583,
+          "duration": 0.733708
+        },
+        {
+          "text": "When",
+          "start": 3.270125,
+          "duration": 0.27175
+        },
+        {
+          "text": "trading",
+          "start": 3.555416,
+          "duration": 0.448375
+        },
+        {
+          "text": "runs",
+          "start": 4.017375,
+          "duration": 0.258166
+        },
+        {
+          "text": "across",
+          "start": 4.289125,
+          "duration": 0.35325
+        },
+        {
+          "text": "different",
+          "start": 4.655958,
+          "duration": 0.394041
+        },
+        {
+          "text": "blockchains",
+          "start": 5.063583,
+          "duration": 0.679333
+        },
+        {
+          "text": "asking",
+          "start": 6.001083,
+          "duration": 0.407625
+        },
+        {
+          "text": "to",
+          "start": 6.422291,
+          "duration": 0.095125
+        },
+        {
+          "text": "close",
+          "start": 6.530958,
+          "duration": 0.35325
+        },
+        {
+          "text": "a",
+          "start": 6.897833,
+          "duration": 0.067916
+        },
+        {
+          "text": "round",
+          "start": 6.979333,
+          "duration": 0.407625
+        },
+        {
+          "text": "doesn't",
+          "start": 7.400541,
+          "duration": 0.298916
+        },
+        {
+          "text": "mean",
+          "start": 7.713041,
+          "duration": 0.203791
+        },
+        {
+          "text": "it's",
+          "start": 7.930416,
+          "duration": 0.149458
+        },
+        {
+          "text": "finished",
+          "start": 8.093458,
+          "duration": 0.557083
+        },
+        {
+          "text": "Starting",
+          "start": 9.588041,
+          "duration": 0.597833
+        },
+        {
+          "text": "the",
+          "start": 10.199458,
+          "duration": 0.095125
+        },
+        {
+          "text": "next",
+          "start": 10.308166,
+          "duration": 0.326083
+        },
+        {
+          "text": "one",
+          "start": 10.647833,
+          "duration": 0.298916
+        },
+        {
+          "text": "too",
+          "start": 10.960333,
+          "duration": 0.230958
+        },
+        {
+          "text": "soon",
+          "start": 11.204875,
+          "duration": 0.339666
+        },
+        {
+          "text": "can",
+          "start": 11.558166,
+          "duration": 0.176625
+        },
+        {
+          "text": "leave",
+          "start": 11.748375,
+          "duration": 0.27175
+        },
+        {
+          "text": "money",
+          "start": 12.033708,
+          "duration": 0.3125
+        },
+        {
+          "text": "unresolved",
+          "start": 12.359791,
+          "duration": 0.815208
+        }
+      ],
+      "start": 0.6028330802917481,
+      "end": 14.714833080291749
+    },
+    {
+      "id": "networks",
+      "text": "Base announces the change. Reactive passes the instruction along. Unichain updates the balances and confirms the result. The next round waits for that confirmation.",
+      "duration": 13.752,
+      "audio": "evidence/demo/narrated/audio/networks.mp3",
+      "words": [
+        {
+          "text": "Base",
+          "start": 0.1,
+          "duration": 0.326083
+        },
+        {
+          "text": "announces",
+          "start": 0.439666,
+          "duration": 0.543458
+        },
+        {
+          "text": "the",
+          "start": 0.99675,
+          "duration": 0.095125
+        },
+        {
+          "text": "change",
+          "start": 1.105416,
+          "duration": 0.692916
+        },
+        {
+          "text": "Reactive",
+          "start": 2.740208,
+          "duration": 0.638583
+        },
+        {
+          "text": "passes",
+          "start": 3.392375,
+          "duration": 0.448375
+        },
+        {
+          "text": "the",
+          "start": 3.854333,
+          "duration": 0.108708
+        },
+        {
+          "text": "instruction",
+          "start": 3.976625,
+          "duration": 0.611416
+        },
+        {
+          "text": "along",
+          "start": 4.601625,
+          "duration": 0.529875
+        },
+        {
+          "text": "Unichain",
+          "start": 6.069041,
+          "duration": 0.692916
+        },
+        {
+          "text": "updates",
+          "start": 6.775541,
+          "duration": 0.489125
+        },
+        {
+          "text": "the",
+          "start": 7.27825,
+          "duration": 0.108708
+        },
+        {
+          "text": "balances",
+          "start": 7.400541,
+          "duration": 0.58425
+        },
+        {
+          "text": "and",
+          "start": 7.998375,
+          "duration": 0.108708
+        },
+        {
+          "text": "confirms",
+          "start": 8.120666,
+          "duration": 0.679333
+        },
+        {
+          "text": "the",
+          "start": 8.813583,
+          "duration": 0.081541
+        },
+        {
+          "text": "result",
+          "start": 8.908708,
+          "duration": 0.625
+        },
+        {
+          "text": "The",
+          "start": 10.471208,
+          "duration": 0.149458
+        },
+        {
+          "text": "next",
+          "start": 10.63425,
+          "duration": 0.3125
+        },
+        {
+          "text": "round",
+          "start": 10.960333,
+          "duration": 0.298916
+        },
+        {
+          "text": "waits",
+          "start": 11.272833,
+          "duration": 0.326083
+        },
+        {
+          "text": "for",
+          "start": 11.6125,
+          "duration": 0.108708
+        },
+        {
+          "text": "that",
+          "start": 11.734791,
+          "duration": 0.217375
+        },
+        {
+          "text": "confirmation",
+          "start": 11.96575,
+          "duration": 0.842375
+        }
+      ],
+      "start": 15.925833034515382,
+      "end": 29.67783303451538
+    },
+    {
+      "id": "local-test",
+      "text": "Let me show you where that matters. This is a recorded contract test, so clicking through it doesn't send money or create transactions.",
+      "duration": 9.576,
+      "audio": "evidence/demo/narrated/audio/local-test.mp3",
+      "words": [
+        {
+          "text": "Let",
+          "start": 0.1,
+          "duration": 0.230958
+        },
+        {
+          "text": "me",
+          "start": 0.344583,
+          "duration": 0.095125
+        },
+        {
+          "text": "show",
+          "start": 0.45325,
+          "duration": 0.203791
+        },
+        {
+          "text": "you",
+          "start": 0.670666,
+          "duration": 0.190208
+        },
+        {
+          "text": "where",
+          "start": 0.874458,
+          "duration": 0.217375
+        },
+        {
+          "text": "that",
+          "start": 1.105416,
+          "duration": 0.230958
+        },
+        {
+          "text": "matters",
+          "start": 1.35,
+          "duration": 0.570666
+        },
+        {
+          "text": "This",
+          "start": 2.8625,
+          "duration": 0.27175
+        },
+        {
+          "text": "is",
+          "start": 3.147833,
+          "duration": 0.108708
+        },
+        {
+          "text": "a",
+          "start": 3.270125,
+          "duration": 0.054333
+        },
+        {
+          "text": "recorded",
+          "start": 3.338041,
+          "duration": 0.516291
+        },
+        {
+          "text": "contract",
+          "start": 3.867916,
+          "duration": 0.543458
+        },
+        {
+          "text": "test",
+          "start": 4.425,
+          "duration": 0.448375
+        },
+        {
+          "text": "so",
+          "start": 5.09075,
+          "duration": 0.122291
+        },
+        {
+          "text": "clicking",
+          "start": 5.226625,
+          "duration": 0.407625
+        },
+        {
+          "text": "through",
+          "start": 5.647833,
+          "duration": 0.258166
+        },
+        {
+          "text": "it",
+          "start": 5.919583,
+          "duration": 0.122291
+        },
+        {
+          "text": "doesn't",
+          "start": 6.055416,
+          "duration": 0.285333
+        },
+        {
+          "text": "send",
+          "start": 6.354333,
+          "duration": 0.3125
+        },
+        {
+          "text": "money",
+          "start": 6.680416,
+          "duration": 0.339666
+        },
+        {
+          "text": "or",
+          "start": 7.033708,
+          "duration": 0.135875
+        },
+        {
+          "text": "create",
+          "start": 7.183166,
+          "duration": 0.421208
+        },
+        {
+          "text": "transactions",
+          "start": 7.617916,
+          "duration": 1.005416
+        }
+      ],
+      "start": 30.8778329372406,
+      "end": 40.453832937240605
+    },
+    {
+      "id": "missing-money",
+      "text": "The round has closed, but five test dollars are still owed. Trading pauses. The system keeps that shortfall visible instead of pretending everything is fine.",
+      "duration": 12.24,
+      "audio": "evidence/demo/narrated/audio/missing-money.mp3",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.1,
+          "duration": 0.163041
+        },
+        {
+          "text": "round",
+          "start": 0.276625,
+          "duration": 0.298916
+        },
+        {
+          "text": "has",
+          "start": 0.589125,
+          "duration": 0.163041
+        },
+        {
+          "text": "closed",
+          "start": 0.76575,
+          "duration": 0.638583
+        },
+        {
+          "text": "but",
+          "start": 1.594583,
+          "duration": 0.135875
+        },
+        {
+          "text": "five",
+          "start": 1.744041,
+          "duration": 0.407625
+        },
+        {
+          "text": "test",
+          "start": 2.165208,
+          "duration": 0.298916
+        },
+        {
+          "text": "dollars",
+          "start": 2.477708,
+          "duration": 0.326083
+        },
+        {
+          "text": "are",
+          "start": 2.817375,
+          "duration": 0.122291
+        },
+        {
+          "text": "still",
+          "start": 2.95325,
+          "duration": 0.326083
+        },
+        {
+          "text": "owed",
+          "start": 3.292916,
+          "duration": 0.489125
+        },
+        {
+          "text": "Trading",
+          "start": 4.723916,
+          "duration": 0.529875
+        },
+        {
+          "text": "pauses",
+          "start": 5.267375,
+          "duration": 0.66575
+        },
+        {
+          "text": "The",
+          "start": 6.870666,
+          "duration": 0.163041
+        },
+        {
+          "text": "system",
+          "start": 7.047291,
+          "duration": 0.421208
+        },
+        {
+          "text": "keeps",
+          "start": 7.482083,
+          "duration": 0.339666
+        },
+        {
+          "text": "that",
+          "start": 7.835333,
+          "duration": 0.176625
+        },
+        {
+          "text": "shortfall",
+          "start": 8.025541,
+          "duration": 0.570666
+        },
+        {
+          "text": "visible",
+          "start": 8.609791,
+          "duration": 0.448375
+        },
+        {
+          "text": "instead",
+          "start": 9.07175,
+          "duration": 0.339666
+        },
+        {
+          "text": "of",
+          "start": 9.425,
+          "duration": 0.081541
+        },
+        {
+          "text": "pretending",
+          "start": 9.520125,
+          "duration": 0.58425
+        },
+        {
+          "text": "everything",
+          "start": 10.117916,
+          "duration": 0.475541
+        },
+        {
+          "text": "is",
+          "start": 10.607083,
+          "duration": 0.122291
+        },
+        {
+          "text": "fine",
+          "start": 10.742916,
+          "duration": 0.543458
+        }
+      ],
+      "start": 41.65383296012878,
+      "end": 53.89383296012878
+    },
+    {
+      "id": "partial-payment",
+      "text": "Now we pay three. That helps, but two are still missing. So trading stays closed.",
+      "duration": 8.424,
+      "audio": "evidence/demo/narrated/audio/partial-payment.mp3",
+      "words": [
+        {
+          "text": "Now",
+          "start": 0.1,
+          "duration": 0.3125
+        },
+        {
+          "text": "we",
+          "start": 0.426083,
+          "duration": 0.163041
+        },
+        {
+          "text": "pay",
+          "start": 0.602708,
+          "duration": 0.244583
+        },
+        {
+          "text": "three",
+          "start": 0.860875,
+          "duration": 0.502708
+        },
+        {
+          "text": "That",
+          "start": 2.305416,
+          "duration": 0.230958
+        },
+        {
+          "text": "helps",
+          "start": 2.55,
+          "duration": 0.475541
+        },
+        {
+          "text": "but",
+          "start": 3.229333,
+          "duration": 0.190208
+        },
+        {
+          "text": "two",
+          "start": 3.433166,
+          "duration": 0.298916
+        },
+        {
+          "text": "are",
+          "start": 3.745666,
+          "duration": 0.135875
+        },
+        {
+          "text": "still",
+          "start": 3.895125,
+          "duration": 0.35325
+        },
+        {
+          "text": "missing",
+          "start": 4.261958,
+          "duration": 0.502708
+        },
+        {
+          "text": "So",
+          "start": 5.702166,
+          "duration": 0.258166
+        },
+        {
+          "text": "trading",
+          "start": 5.973916,
+          "duration": 0.434791
+        },
+        {
+          "text": "stays",
+          "start": 6.422291,
+          "duration": 0.380416
+        },
+        {
+          "text": "closed",
+          "start": 6.816291,
+          "duration": 0.66575
+        }
+      ],
+      "start": 55.09383301734924,
+      "end": 63.51783301734924
+    },
+    {
+      "id": "debt-cleared",
+      "text": "Let's pay the rest. The debt's gone. But notice, trading is still closed. One trader doesn't yet have enough money for the next round.",
+      "duration": 11.784,
+      "audio": "evidence/demo/narrated/audio/debt-cleared.mp3",
+      "words": [
+        {
+          "text": "Let's",
+          "start": 0.1,
+          "duration": 0.298916
+        },
+        {
+          "text": "pay",
+          "start": 0.4125,
+          "duration": 0.230958
+        },
+        {
+          "text": "the",
+          "start": 0.657083,
+          "duration": 0.122291
+        },
+        {
+          "text": "rest",
+          "start": 0.792916,
+          "duration": 0.502708
+        },
+        {
+          "text": "The",
+          "start": 2.2375,
+          "duration": 0.190208
+        },
+        {
+          "text": "debt's",
+          "start": 2.441291,
+          "duration": 0.285333
+        },
+        {
+          "text": "gone",
+          "start": 2.740208,
+          "duration": 0.461958
+        },
+        {
+          "text": "But",
+          "start": 4.139666,
+          "duration": 0.190208
+        },
+        {
+          "text": "notice",
+          "start": 4.343458,
+          "duration": 0.625
+        },
+        {
+          "text": "trading",
+          "start": 5.199458,
+          "duration": 0.475541
+        },
+        {
+          "text": "is",
+          "start": 5.688583,
+          "duration": 0.108708
+        },
+        {
+          "text": "still",
+          "start": 5.810875,
+          "duration": 0.298916
+        },
+        {
+          "text": "closed",
+          "start": 6.123375,
+          "duration": 0.692916
+        },
+        {
+          "text": "One",
+          "start": 7.753791,
+          "duration": 0.298916
+        },
+        {
+          "text": "trader",
+          "start": 8.066291,
+          "duration": 0.35325
+        },
+        {
+          "text": "doesn't",
+          "start": 8.433166,
+          "duration": 0.298916
+        },
+        {
+          "text": "yet",
+          "start": 8.745666,
+          "duration": 0.203791
+        },
+        {
+          "text": "have",
+          "start": 8.963041,
+          "duration": 0.122291
+        },
+        {
+          "text": "enough",
+          "start": 9.098916,
+          "duration": 0.326083
+        },
+        {
+          "text": "money",
+          "start": 9.438583,
+          "duration": 0.27175
+        },
+        {
+          "text": "for",
+          "start": 9.723916,
+          "duration": 0.122291
+        },
+        {
+          "text": "the",
+          "start": 9.859791,
+          "duration": 0.081541
+        },
+        {
+          "text": "next",
+          "start": 9.954875,
+          "duration": 0.3125
+        },
+        {
+          "text": "round",
+          "start": 10.280958,
+          "duration": 0.557083
+        }
+      ],
+      "start": 64.71883301734924,
+      "end": 76.50283301734925
+    },
+    {
+      "id": "request",
+      "text": "We add the missing funds. Reactive now has the records it needs and asks to open. An opening request still isn't an open market.",
+      "duration": 10.656,
+      "audio": "evidence/demo/narrated/audio/request.mp3",
+      "words": [
+        {
+          "text": "We",
+          "start": 0.1,
+          "duration": 0.27175
+        },
+        {
+          "text": "add",
+          "start": 0.385333,
+          "duration": 0.135875
+        },
+        {
+          "text": "the",
+          "start": 0.534791,
+          "duration": 0.081541
+        },
+        {
+          "text": "missing",
+          "start": 0.629875,
+          "duration": 0.380416
+        },
+        {
+          "text": "funds",
+          "start": 1.023916,
+          "duration": 0.638583
+        },
+        {
+          "text": "Reactive",
+          "start": 2.604333,
+          "duration": 0.611416
+        },
+        {
+          "text": "now",
+          "start": 3.229333,
+          "duration": 0.285333
+        },
+        {
+          "text": "has",
+          "start": 3.52825,
+          "duration": 0.203791
+        },
+        {
+          "text": "the",
+          "start": 3.745666,
+          "duration": 0.108708
+        },
+        {
+          "text": "records",
+          "start": 3.867916,
+          "duration": 0.448375
+        },
+        {
+          "text": "it",
+          "start": 4.329875,
+          "duration": 0.122291
+        },
+        {
+          "text": "needs",
+          "start": 4.46575,
+          "duration": 0.380416
+        },
+        {
+          "text": "and",
+          "start": 4.859791,
+          "duration": 0.122291
+        },
+        {
+          "text": "asks",
+          "start": 4.995666,
+          "duration": 0.461958
+        },
+        {
+          "text": "to",
+          "start": 5.471208,
+          "duration": 0.122291
+        },
+        {
+          "text": "open",
+          "start": 5.607083,
+          "duration": 0.475541
+        },
+        {
+          "text": "An",
+          "start": 7.020125,
+          "duration": 0.203791
+        },
+        {
+          "text": "opening",
+          "start": 7.2375,
+          "duration": 0.366833
+        },
+        {
+          "text": "request",
+          "start": 7.617916,
+          "duration": 0.434791
+        },
+        {
+          "text": "still",
+          "start": 8.066291,
+          "duration": 0.298916
+        },
+        {
+          "text": "isn't",
+          "start": 8.378791,
+          "duration": 0.258166
+        },
+        {
+          "text": "an",
+          "start": 8.650541,
+          "duration": 0.135875
+        },
+        {
+          "text": "open",
+          "start": 8.8,
+          "duration": 0.326083
+        },
+        {
+          "text": "market",
+          "start": 9.139666,
+          "duration": 0.570666
+        }
+      ],
+      "start": 77.70283298492431,
+      "end": 88.35883298492432
+    },
+    {
+      "id": "trading-resumes",
+      "text": "The trading book checks the money again when the request arrives. This time it passes, and the next round opens. That final check matters if someone withdraws money while the request is travelling.",
+      "duration": 13.656,
+      "audio": "evidence/demo/narrated/audio/trading-resumes.mp3",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.1,
+          "duration": 0.163041
+        },
+        {
+          "text": "trading",
+          "start": 0.276625,
+          "duration": 0.448375
+        },
+        {
+          "text": "book",
+          "start": 0.738583,
+          "duration": 0.230958
+        },
+        {
+          "text": "checks",
+          "start": 0.983166,
+          "duration": 0.298916
+        },
+        {
+          "text": "the",
+          "start": 1.295666,
+          "duration": 0.095125
+        },
+        {
+          "text": "money",
+          "start": 1.404333,
+          "duration": 0.3125
+        },
+        {
+          "text": "again",
+          "start": 1.730416,
+          "duration": 0.326083
+        },
+        {
+          "text": "when",
+          "start": 2.070125,
+          "duration": 0.176625
+        },
+        {
+          "text": "the",
+          "start": 2.260333,
+          "duration": 0.081541
+        },
+        {
+          "text": "request",
+          "start": 2.355416,
+          "duration": 0.475541
+        },
+        {
+          "text": "arrives",
+          "start": 2.844583,
+          "duration": 0.652166
+        },
+        {
+          "text": "This",
+          "start": 4.438583,
+          "duration": 0.3125
+        },
+        {
+          "text": "time",
+          "start": 4.764666,
+          "duration": 0.258166
+        },
+        {
+          "text": "it",
+          "start": 5.036416,
+          "duration": 0.108708
+        },
+        {
+          "text": "passes",
+          "start": 5.158708,
+          "duration": 0.543458
+        },
+        {
+          "text": "and",
+          "start": 5.905958,
+          "duration": 0.108708
+        },
+        {
+          "text": "the",
+          "start": 6.02825,
+          "duration": 0.067916
+        },
+        {
+          "text": "next",
+          "start": 6.109791,
+          "duration": 0.3125
+        },
+        {
+          "text": "round",
+          "start": 6.435875,
+          "duration": 0.35325
+        },
+        {
+          "text": "opens",
+          "start": 6.802708,
+          "duration": 0.652166
+        },
+        {
+          "text": "That",
+          "start": 8.392375,
+          "duration": 0.27175
+        },
+        {
+          "text": "final",
+          "start": 8.677708,
+          "duration": 0.407625
+        },
+        {
+          "text": "check",
+          "start": 9.098916,
+          "duration": 0.27175
+        },
+        {
+          "text": "matters",
+          "start": 9.38425,
+          "duration": 0.366833
+        },
+        {
+          "text": "if",
+          "start": 9.764666,
+          "duration": 0.108708
+        },
+        {
+          "text": "someone",
+          "start": 9.886958,
+          "duration": 0.366833
+        },
+        {
+          "text": "withdraws",
+          "start": 10.267375,
+          "duration": 0.516291
+        },
+        {
+          "text": "money",
+          "start": 10.797291,
+          "duration": 0.27175
+        },
+        {
+          "text": "while",
+          "start": 11.082625,
+          "duration": 0.230958
+        },
+        {
+          "text": "the",
+          "start": 11.327166,
+          "duration": 0.095125
+        },
+        {
+          "text": "request",
+          "start": 11.435875,
+          "duration": 0.489125
+        },
+        {
+          "text": "is",
+          "start": 11.938583,
+          "duration": 0.122291
+        },
+        {
+          "text": "travelling",
+          "start": 12.074458,
+          "duration": 0.625
+        }
+      ],
+      "start": 89.55883316993713,
+      "end": 103.21483316993714
+    },
+    {
+      "id": "public-proof",
+      "text": "There's also a public test-network run you can inspect. These six transaction records show round four closing and round five opening across the three networks. Each link opens the original transaction.",
+      "duration": 14.544,
+      "audio": "evidence/demo/narrated/audio/public-proof.mp3",
+      "words": [
+        {
+          "text": "There's",
+          "start": 0.1,
+          "duration": 0.258166
+        },
+        {
+          "text": "also",
+          "start": 0.37175,
+          "duration": 0.3125
+        },
+        {
+          "text": "a",
+          "start": 0.697833,
+          "duration": 0.067916
+        },
+        {
+          "text": "public",
+          "start": 0.779333,
+          "duration": 0.407625
+        },
+        {
+          "text": "test-network",
+          "start": 1.200541,
+          "duration": 0.828791
+        },
+        {
+          "text": "run",
+          "start": 2.042916,
+          "duration": 0.230958
+        },
+        {
+          "text": "you",
+          "start": 2.2875,
+          "duration": 0.149458
+        },
+        {
+          "text": "can",
+          "start": 2.450541,
+          "duration": 0.163041
+        },
+        {
+          "text": "inspect",
+          "start": 2.627166,
+          "duration": 0.611416
+        },
+        {
+          "text": "These",
+          "start": 4.180416,
+          "duration": 0.339666
+        },
+        {
+          "text": "six",
+          "start": 4.533708,
+          "duration": 0.258166
+        },
+        {
+          "text": "transaction",
+          "start": 4.805416,
+          "duration": 0.706541
+        },
+        {
+          "text": "records",
+          "start": 5.525541,
+          "duration": 0.461958
+        },
+        {
+          "text": "show",
+          "start": 6.001083,
+          "duration": 0.230958
+        },
+        {
+          "text": "round",
+          "start": 6.245666,
+          "duration": 0.35325
+        },
+        {
+          "text": "four",
+          "start": 6.6125,
+          "duration": 0.122291
+        },
+        {
+          "text": "closing",
+          "start": 6.748375,
+          "duration": 0.529875
+        },
+        {
+          "text": "and",
+          "start": 7.291833,
+          "duration": 0.135875
+        },
+        {
+          "text": "round",
+          "start": 7.441291,
+          "duration": 0.326083
+        },
+        {
+          "text": "five",
+          "start": 7.780958,
+          "duration": 0.380416
+        },
+        {
+          "text": "opening",
+          "start": 8.175,
+          "duration": 0.448375
+        },
+        {
+          "text": "across",
+          "start": 8.636958,
+          "duration": 0.380416
+        },
+        {
+          "text": "the",
+          "start": 9.030958,
+          "duration": 0.095125
+        },
+        {
+          "text": "three",
+          "start": 9.139666,
+          "duration": 0.298916
+        },
+        {
+          "text": "networks",
+          "start": 9.452166,
+          "duration": 0.747291
+        },
+        {
+          "text": "Each",
+          "start": 11.136958,
+          "duration": 0.298916
+        },
+        {
+          "text": "link",
+          "start": 11.449458,
+          "duration": 0.244583
+        },
+        {
+          "text": "opens",
+          "start": 11.707625,
+          "duration": 0.380416
+        },
+        {
+          "text": "the",
+          "start": 12.101625,
+          "duration": 0.122291
+        },
+        {
+          "text": "original",
+          "start": 12.2375,
+          "duration": 0.489125
+        },
+        {
+          "text": "transaction",
+          "start": 12.740208,
+          "duration": 0.855958
+        }
+      ],
+      "start": 107.47083311080932,
+      "end": 122.01483311080932
+    },
+    {
+      "id": "honest-timing",
+      "text": "That run took three hundred and eighty-two seconds, including three hundred and seventy-six seconds of manual work. So this demonstrates the handoff, not a six-second speed claim.",
+      "duration": 12.312,
+      "audio": "evidence/demo/narrated/audio/honest-timing.mp3",
+      "words": [
+        {
+          "text": "That",
+          "start": 0.1,
+          "duration": 0.326083
+        },
+        {
+          "text": "run",
+          "start": 0.439666,
+          "duration": 0.230958
+        },
+        {
+          "text": "took",
+          "start": 0.68425,
+          "duration": 0.190208
+        },
+        {
+          "text": "three",
+          "start": 0.888041,
+          "duration": 0.285333
+        },
+        {
+          "text": "hundred",
+          "start": 1.186958,
+          "duration": 0.298916
+        },
+        {
+          "text": "and",
+          "start": 1.499458,
+          "duration": 0.122291
+        },
+        {
+          "text": "eighty-two",
+          "start": 1.635333,
+          "duration": 0.516291
+        },
+        {
+          "text": "seconds",
+          "start": 2.165208,
+          "duration": 0.557083
+        },
+        {
+          "text": "including",
+          "start": 2.994041,
+          "duration": 0.543458
+        },
+        {
+          "text": "three",
+          "start": 3.551083,
+          "duration": 0.27175
+        },
+        {
+          "text": "hundred",
+          "start": 3.836416,
+          "duration": 0.3125
+        },
+        {
+          "text": "and",
+          "start": 4.1625,
+          "duration": 0.095125
+        },
+        {
+          "text": "seventy-six",
+          "start": 4.271208,
+          "duration": 0.706541
+        },
+        {
+          "text": "seconds",
+          "start": 4.991291,
+          "duration": 0.407625
+        },
+        {
+          "text": "of",
+          "start": 5.4125,
+          "duration": 0.095125
+        },
+        {
+          "text": "manual",
+          "start": 5.521208,
+          "duration": 0.421208
+        },
+        {
+          "text": "work",
+          "start": 5.955958,
+          "duration": 0.461958
+        },
+        {
+          "text": "So",
+          "start": 7.359791,
+          "duration": 0.244583
+        },
+        {
+          "text": "this",
+          "start": 7.617916,
+          "duration": 0.258166
+        },
+        {
+          "text": "demonstrates",
+          "start": 7.889666,
+          "duration": 0.692916
+        },
+        {
+          "text": "the",
+          "start": 8.596208,
+          "duration": 0.081541
+        },
+        {
+          "text": "handoff",
+          "start": 8.691291,
+          "duration": 0.638583
+        },
+        {
+          "text": "not",
+          "start": 9.506541,
+          "duration": 0.176625
+        },
+        {
+          "text": "a",
+          "start": 9.69675,
+          "duration": 0.067916
+        },
+        {
+          "text": "six-second",
+          "start": 9.77825,
+          "duration": 0.679333
+        },
+        {
+          "text": "speed",
+          "start": 10.471208,
+          "duration": 0.326083
+        },
+        {
+          "text": "claim",
+          "start": 10.810875,
+          "duration": 0.543458
+        }
+      ],
+      "start": 124.27083306312561,
+      "end": 136.5828330631256
+    },
+    {
+      "id": "closing",
+      "text": "The newer recovery flow is tested locally. Those public transactions show the earlier deployment. The idea is simple: finish the old round, pay what's owed, check the funds, then start the next.",
+      "duration": 14.808,
+      "audio": "evidence/demo/narrated/audio/closing.mp3",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.1,
+          "duration": 0.176625
+        },
+        {
+          "text": "newer",
+          "start": 0.290208,
+          "duration": 0.339666
+        },
+        {
+          "text": "recovery",
+          "start": 0.643458,
+          "duration": 0.502708
+        },
+        {
+          "text": "flow",
+          "start": 1.159791,
+          "duration": 0.326083
+        },
+        {
+          "text": "is",
+          "start": 1.499458,
+          "duration": 0.176625
+        },
+        {
+          "text": "tested",
+          "start": 1.689666,
+          "duration": 0.421208
+        },
+        {
+          "text": "locally",
+          "start": 2.124458,
+          "duration": 0.516291
+        },
+        {
+          "text": "Those",
+          "start": 3.582625,
+          "duration": 0.339666
+        },
+        {
+          "text": "public",
+          "start": 3.935875,
+          "duration": 0.35325
+        },
+        {
+          "text": "transactions",
+          "start": 4.302708,
+          "duration": 0.733708
+        },
+        {
+          "text": "show",
+          "start": 5.05,
+          "duration": 0.217375
+        },
+        {
+          "text": "the",
+          "start": 5.280958,
+          "duration": 0.163041
+        },
+        {
+          "text": "earlier",
+          "start": 5.457625,
+          "duration": 0.35325
+        },
+        {
+          "text": "deployment",
+          "start": 5.824458,
+          "duration": 0.733708
+        },
+        {
+          "text": "The",
+          "start": 7.495666,
+          "duration": 0.190208
+        },
+        {
+          "text": "idea",
+          "start": 7.699458,
+          "duration": 0.489125
+        },
+        {
+          "text": "is",
+          "start": 8.202166,
+          "duration": 0.190208
+        },
+        {
+          "text": "simple",
+          "start": 8.405958,
+          "duration": 0.407625
+        },
+        {
+          "text": "finish",
+          "start": 9.044583,
+          "duration": 0.298916
+        },
+        {
+          "text": "the",
+          "start": 9.357083,
+          "duration": 0.149458
+        },
+        {
+          "text": "old",
+          "start": 9.520125,
+          "duration": 0.203791
+        },
+        {
+          "text": "round",
+          "start": 9.7375,
+          "duration": 0.448375
+        },
+        {
+          "text": "pay",
+          "start": 10.40325,
+          "duration": 0.230958
+        },
+        {
+          "text": "what's",
+          "start": 10.647833,
+          "duration": 0.298916
+        },
+        {
+          "text": "owed",
+          "start": 10.960333,
+          "duration": 0.35325
+        },
+        {
+          "text": "check",
+          "start": 11.585333,
+          "duration": 0.244583
+        },
+        {
+          "text": "the",
+          "start": 11.843458,
+          "duration": 0.081541
+        },
+        {
+          "text": "funds",
+          "start": 11.938583,
+          "duration": 0.461958
+        },
+        {
+          "text": "then",
+          "start": 12.699458,
+          "duration": 0.163041
+        },
+        {
+          "text": "start",
+          "start": 12.876083,
+          "duration": 0.35325
+        },
+        {
+          "text": "the",
+          "start": 13.242916,
+          "duration": 0.081541
+        },
+        {
+          "text": "next",
+          "start": 13.338041,
+          "duration": 0.529875
+        }
+      ],
+      "start": 137.78483300209047,
+      "end": 152.59283300209046
+    }
+  ],
+  "actions": [
+    {
+      "time": 15.926833152770996,
+      "type": "speech-cue",
+      "scene": "networks",
+      "phrase": "Base"
+    },
+    {
+      "time": 18.316833019256592,
+      "type": "speech-cue",
+      "scene": "networks",
+      "phrase": "Reactive"
+    },
+    {
+      "time": 21.646832942962646,
+      "type": "speech-cue",
+      "scene": "networks",
+      "phrase": "Unichain"
+    },
+    {
+      "time": 26.146832942962646,
+      "type": "speech-cue",
+      "scene": "networks",
+      "phrase": "The next round"
+    },
+    {
+      "time": 30.978832960128784,
+      "type": "speech-cue",
+      "scene": "local-test",
+      "phrase": "Let me"
+    },
+    {
+      "time": 32.246833086013794,
+      "type": "click",
+      "label": "See how it recovers"
+    },
+    {
+      "time": 34.49283313751221,
+      "type": "scroll",
+      "from": 33.3348331451416,
+      "to": 3656
+    },
+    {
+      "time": 35.7488329410553,
+      "type": "click",
+      "label": "View the recovery proof"
+    },
+    {
+      "time": 43.098833084106445,
+      "type": "speech-cue",
+      "scene": "missing-money",
+      "phrase": "five test dollars"
+    },
+    {
+      "time": 46.1788330078125,
+      "type": "speech-cue",
+      "scene": "missing-money",
+      "phrase": "Trading pauses"
+    },
+    {
+      "time": 55.044832944869995,
+      "type": "speech-cue",
+      "scene": "partial-payment",
+      "phrase": "Now we pay"
+    },
+    {
+      "time": 56.217833042144775,
+      "type": "click",
+      "label": "2 · Partial payment"
+    },
+    {
+      "time": 56.30583310127258,
+      "type": "verified-state",
+      "label": "2 · Partial payment",
+      "phase": "PAUSED_INSOLVENT",
+      "debt": 2,
+      "state": "Recorded outcome · action 15\nPart paid. Still blocked.\n\nA payment reduces the debt. That payment is used to cover what is missing; it does not add trading funds for either trader.\n\nUnpaid debt\n2 MockUSD\nBuyer’s funds\nNot ready\nSeller’s funds\nNot ready\nRound 1\nPaused · money still owed"
+    },
+    {
+      "time": 58.277832984924316,
+      "type": "speech-cue",
+      "scene": "partial-payment",
+      "phrase": "two are"
+    },
+    {
+      "time": 64.66883301734924,
+      "type": "speech-cue",
+      "scene": "debt-cleared",
+      "phrase": "Let's pay"
+    },
+    {
+      "time": 65.83283305168152,
+      "type": "click",
+      "label": "3 · Debt cleared"
+    },
+    {
+      "time": 66.051833152771,
+      "type": "verified-state",
+      "label": "3 · Debt cleared",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome · action 17\nDebt cleared. Still closed.\n\nNothing is left unpaid, but a trader still needs more money to trade. The old closing receipt stays unchanged and the next round stays closed.\n\nUnpaid debt\n0 MockUSD\nBuyer’s funds\nRecorded ready\nSeller’s funds\nNot ready\nRound 1\nClosed\nPaying the debt did not start the next round."
+    },
+    {
+      "time": 69.61883306503296,
+      "type": "speech-cue",
+      "scene": "debt-cleared",
+      "phrase": "trading is still closed"
+    },
+    {
+      "time": 72.32383298873901,
+      "type": "speech-cue",
+      "scene": "debt-cleared",
+      "phrase": "One trader"
+    },
+    {
+      "time": 73.34583306312561,
+      "type": "click",
+      "label": "4 · Open rejected"
+    },
+    {
+      "time": 73.51883316040039,
+      "type": "verified-state",
+      "label": "4 · Open rejected",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome · action 19\nZero debt is not enough.\n\nThe book refuses to open. The debt is paid, but a trader still has too little money for the next round. The failed attempt changes no balances.\n\nUnpaid debt\n0 MockUSD\nBuyer’s funds\nRecorded ready\nSeller’s funds\nNot ready\nRound 1\nClosed"
+    },
+    {
+      "time": 77.7028329372406,
+      "type": "speech-cue",
+      "scene": "request",
+      "phrase": "We add"
+    },
+    {
+      "time": 78.75383305549622,
+      "type": "click",
+      "label": "5 · Funds added"
+    },
+    {
+      "time": 78.91783308982849,
+      "type": "verified-state",
+      "label": "5 · Funds added",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome · action 20\nFunds added. Still closed.\n\nThe seller adds the missing funds; the buyer already has enough. Both are now funded, but adding money does not open trading. Reactive must still send the opening request.\n\nUnpaid debt\n0 MockUSD\nBuyer’s funds\nRecorded ready\nSeller’s funds\nRecorded ready\nRound 1\nClosed"
+    },
+    {
+      "time": 81.76183295249939,
+      "type": "speech-cue",
+      "scene": "request",
+      "phrase": "and asks to open"
+    },
+    {
+      "time": 83.03583312034607,
+      "type": "click",
+      "label": "6 · Open requested"
+    },
+    {
+      "time": 83.11983299255371,
+      "type": "verified-state",
+      "label": "6 · Open requested",
+      "phase": "CLOSED",
+      "debt": 0,
+      "state": "Recorded outcome · action 21\nReactive asks to open the next round.\n\nReactive has matching records for the close, the planned next round and both traders’ funds. It automatically asks the book to open. The book still has to check the debt, available funds and deadline.\n\nUnpaid debt\n0 MockUSD\nBuyer’s funds\nRecorded ready\nSeller’s funds\nRecorded ready\nRound 1\nClosed"
+    },
+    {
+      "time": 84.52383303642273,
+      "type": "speech-cue",
+      "scene": "request",
+      "phrase": "An opening request"
+    },
+    {
+      "time": 93.49783301353455,
+      "type": "speech-cue",
+      "scene": "trading-resumes",
+      "phrase": "This time"
+    },
+    {
+      "time": 94.46383309364319,
+      "type": "click",
+      "label": "7 · Trading resumes"
+    },
+    {
+      "time": 94.65983295440674,
+      "type": "verified-state",
+      "label": "7 · Trading resumes",
+      "phase": "ACTIVE",
+      "debt": 0,
+      "state": "Recorded outcome · action 22\nThe next round is open.\n\nThe book accepts the request and confirms that the next round is open. This is a saved code-test result, not a new public transaction.\n\nUnpaid debt\n0 MockUSD\nBuyer’s funds\nRecorded ready\nSeller’s funds\nRecorded ready\nRound 2\nActive"
+    },
+    {
+      "time": 95.33783316612244,
+      "type": "speech-cue",
+      "scene": "trading-resumes",
+      "phrase": "the next round opens"
+    },
+    {
+      "time": 104.88883304595947,
+      "type": "click",
+      "label": "Evidence navigation"
+    },
+    {
+      "time": 106.91883301734924,
+      "type": "scroll",
+      "from": 105.80283308029175,
+      "to": 2640
+    },
+    {
+      "time": 111.05283308029175,
+      "type": "speech-cue",
+      "scene": "public-proof",
+      "phrase": "These six"
+    },
+    {
+      "time": 112.08783316612244,
+      "type": "click",
+      "label": "See all six transactions and balances"
+    },
+    {
+      "time": 113.34883308410645,
+      "type": "scroll",
+      "from": 112.27383303642273,
+      "to": 3220
+    },
+    {
+      "time": 114.61283302307129,
+      "type": "speech-cue",
+      "scene": "public-proof",
+      "phrase": "round five opening"
+    },
+    {
+      "time": 118.40783309936523,
+      "type": "speech-cue",
+      "scene": "public-proof",
+      "phrase": "Each link"
+    },
+    {
+      "time": 123.7008330821991,
+      "type": "scroll",
+      "from": 122.68083310127258,
+      "to": 3688
+    },
+    {
+      "time": 124.22183299064636,
+      "type": "speech-cue",
+      "scene": "honest-timing",
+      "phrase": "That run took"
+    },
+    {
+      "time": 129.4928331375122,
+      "type": "speech-cue",
+      "scene": "honest-timing",
+      "phrase": "manual work"
+    },
+    {
+      "time": 142.2798330783844,
+      "type": "speech-cue",
+      "scene": "closing",
+      "phrase": "The idea is simple"
+    },
+    {
+      "time": 143.18183302879333,
+      "type": "click",
+      "label": "Overview navigation"
+    },
+    {
+      "time": 144.7998330593109,
+      "type": "scroll",
+      "from": 143.8828330039978,
+      "to": 0
+    }
+  ],
+  "frames": [
+    {
+      "timestamp": 1796232279.542167,
+      "elapsed": 0,
+      "file": "000000.jpg"
+    },
+    {
+      "timestamp": 1796232295.512944,
+      "elapsed": 15.970777034759521,
+      "file": "000001.jpg"
+    },
+    {
+      "timestamp": 1796232295.546276,
+      "elapsed": 16.004109144210815,
+      "file": "000002.jpg"
+    },
+    {
+      "timestamp": 1796232295.579609,
+      "elapsed": 16.037441968917847,
+      "file": "000003.jpg"
+    },
+    {
+      "timestamp": 1796232295.612941,
+      "elapsed": 16.07077407836914,
+      "file": "000004.jpg"
+    },
+    {
+      "timestamp": 1796232295.679604,
+      "elapsed": 16.137437105178833,
+      "file": "000005.jpg"
+    },
+    {
+      "timestamp": 1796232295.696271,
+      "elapsed": 16.154103994369507,
+      "file": "000006.jpg"
+    },
+    {
+      "timestamp": 1796232295.729602,
+      "elapsed": 16.187435150146484,
+      "file": "000007.jpg"
+    },
+    {
+      "timestamp": 1796232295.762934,
+      "elapsed": 16.2207670211792,
+      "file": "000008.jpg"
+    },
+    {
+      "timestamp": 1796232295.796267,
+      "elapsed": 16.25410008430481,
+      "file": "000009.jpg"
+    },
+    {
+      "timestamp": 1796232295.812932,
+      "elapsed": 16.27076506614685,
+      "file": "000010.jpg"
+    },
+    {
+      "timestamp": 1796232295.86293,
+      "elapsed": 16.320763111114502,
+      "file": "000011.jpg"
+    },
+    {
+      "timestamp": 1796232295.912928,
+      "elapsed": 16.370761156082153,
+      "file": "000012.jpg"
+    },
+    {
+      "timestamp": 1796232295.94626,
+      "elapsed": 16.404093027114868,
+      "file": "000013.jpg"
+    },
+    {
+      "timestamp": 1796232295.996259,
+      "elapsed": 16.454092025756836,
+      "file": "000014.jpg"
+    },
+    {
+      "timestamp": 1796232296.046256,
+      "elapsed": 16.50408911705017,
+      "file": "000015.jpg"
+    },
+    {
+      "timestamp": 1796232296.096255,
+      "elapsed": 16.55408811569214,
+      "file": "000016.jpg"
+    },
+    {
+      "timestamp": 1796232296.129586,
+      "elapsed": 16.587419033050537,
+      "file": "000017.jpg"
+    },
+    {
+      "timestamp": 1796232296.162918,
+      "elapsed": 16.62075114250183,
+      "file": "000018.jpg"
+    },
+    {
+      "timestamp": 1796232296.196251,
+      "elapsed": 16.654083967208862,
+      "file": "000019.jpg"
+    },
+    {
+      "timestamp": 1796232296.229582,
+      "elapsed": 16.68741512298584,
+      "file": "000020.jpg"
+    },
+    {
+      "timestamp": 1796232296.246248,
+      "elapsed": 16.704081058502197,
+      "file": "000021.jpg"
+    },
+    {
+      "timestamp": 1796232296.296246,
+      "elapsed": 16.75407910346985,
+      "file": "000022.jpg"
+    },
+    {
+      "timestamp": 1796232296.329578,
+      "elapsed": 16.787410974502563,
+      "file": "000023.jpg"
+    },
+    {
+      "timestamp": 1796232296.346244,
+      "elapsed": 16.8040771484375,
+      "file": "000024.jpg"
+    },
+    {
+      "timestamp": 1796232297.896182,
+      "elapsed": 18.354015111923218,
+      "file": "000025.jpg"
+    },
+    {
+      "timestamp": 1796232297.912848,
+      "elapsed": 18.370681047439575,
+      "file": "000026.jpg"
+    },
+    {
+      "timestamp": 1796232297.946181,
+      "elapsed": 18.404014110565186,
+      "file": "000027.jpg"
+    },
+    {
+      "timestamp": 1796232297.996178,
+      "elapsed": 18.45401096343994,
+      "file": "000028.jpg"
+    },
+    {
+      "timestamp": 1796232298.046176,
+      "elapsed": 18.504009008407593,
+      "file": "000029.jpg"
+    },
+    {
+      "timestamp": 1796232298.079509,
+      "elapsed": 18.537342071533203,
+      "file": "000030.jpg"
+    },
+    {
+      "timestamp": 1796232298.129506,
+      "elapsed": 18.587339162826538,
+      "file": "000031.jpg"
+    },
+    {
+      "timestamp": 1796232298.146172,
+      "elapsed": 18.604005098342896,
+      "file": "000032.jpg"
+    },
+    {
+      "timestamp": 1796232298.19617,
+      "elapsed": 18.654003143310547,
+      "file": "000033.jpg"
+    },
+    {
+      "timestamp": 1796232298.229503,
+      "elapsed": 18.687335968017578,
+      "file": "000034.jpg"
+    },
+    {
+      "timestamp": 1796232298.2795,
+      "elapsed": 18.737333059310913,
+      "file": "000035.jpg"
+    },
+    {
+      "timestamp": 1796232298.296167,
+      "elapsed": 18.753999948501587,
+      "file": "000036.jpg"
+    },
+    {
+      "timestamp": 1796232298.36283,
+      "elapsed": 18.82066297531128,
+      "file": "000037.jpg"
+    },
+    {
+      "timestamp": 1796232298.412829,
+      "elapsed": 18.870661973953247,
+      "file": "000038.jpg"
+    },
+    {
+      "timestamp": 1796232298.446161,
+      "elapsed": 18.90399408340454,
+      "file": "000039.jpg"
+    },
+    {
+      "timestamp": 1796232298.479493,
+      "elapsed": 18.937325954437256,
+      "file": "000040.jpg"
+    },
+    {
+      "timestamp": 1796232298.512825,
+      "elapsed": 18.97065806388855,
+      "file": "000041.jpg"
+    },
+    {
+      "timestamp": 1796232298.562822,
+      "elapsed": 19.020655155181885,
+      "file": "000042.jpg"
+    },
+    {
+      "timestamp": 1796232298.579488,
+      "elapsed": 19.037321090698242,
+      "file": "000043.jpg"
+    },
+    {
+      "timestamp": 1796232298.612821,
+      "elapsed": 19.070654153823853,
+      "file": "000044.jpg"
+    },
+    {
+      "timestamp": 1796232298.662818,
+      "elapsed": 19.12065100669861,
+      "file": "000045.jpg"
+    },
+    {
+      "timestamp": 1796232298.712817,
+      "elapsed": 19.170650005340576,
+      "file": "000046.jpg"
+    },
+    {
+      "timestamp": 1796232298.746148,
+      "elapsed": 19.203981161117554,
+      "file": "000047.jpg"
+    },
+    {
+      "timestamp": 1796232298.762814,
+      "elapsed": 19.22064709663391,
+      "file": "000048.jpg"
+    },
+    {
+      "timestamp": 1796232301.212717,
+      "elapsed": 21.670550107955933,
+      "file": "000049.jpg"
+    },
+    {
+      "timestamp": 1796232301.262715,
+      "elapsed": 21.720548152923584,
+      "file": "000050.jpg"
+    },
+    {
+      "timestamp": 1796232301.27938,
+      "elapsed": 21.737213134765625,
+      "file": "000051.jpg"
+    },
+    {
+      "timestamp": 1796232301.346045,
+      "elapsed": 21.80387806892395,
+      "file": "000052.jpg"
+    },
+    {
+      "timestamp": 1796232301.412709,
+      "elapsed": 21.87054204940796,
+      "file": "000053.jpg"
+    },
+    {
+      "timestamp": 1796232301.479372,
+      "elapsed": 21.93720507621765,
+      "file": "000054.jpg"
+    },
+    {
+      "timestamp": 1796232301.512704,
+      "elapsed": 21.970536947250366,
+      "file": "000055.jpg"
+    },
+    {
+      "timestamp": 1796232301.52937,
+      "elapsed": 21.987203121185303,
+      "file": "000056.jpg"
+    },
+    {
+      "timestamp": 1796232301.579368,
+      "elapsed": 22.037201166152954,
+      "file": "000057.jpg"
+    },
+    {
+      "timestamp": 1796232301.612701,
+      "elapsed": 22.070533990859985,
+      "file": "000058.jpg"
+    },
+    {
+      "timestamp": 1796232301.646032,
+      "elapsed": 22.103865146636963,
+      "file": "000059.jpg"
+    },
+    {
+      "timestamp": 1796232301.662699,
+      "elapsed": 22.120532035827637,
+      "file": "000060.jpg"
+    },
+    {
+      "timestamp": 1796232301.729363,
+      "elapsed": 22.187196016311646,
+      "file": "000061.jpg"
+    },
+    {
+      "timestamp": 1796232301.762694,
+      "elapsed": 22.220526933670044,
+      "file": "000062.jpg"
+    },
+    {
+      "timestamp": 1796232301.796027,
+      "elapsed": 22.253859996795654,
+      "file": "000063.jpg"
+    },
+    {
+      "timestamp": 1796232301.829358,
+      "elapsed": 22.287191152572632,
+      "file": "000064.jpg"
+    },
+    {
+      "timestamp": 1796232301.879357,
+      "elapsed": 22.3371901512146,
+      "file": "000065.jpg"
+    },
+    {
+      "timestamp": 1796232301.912688,
+      "elapsed": 22.370521068572998,
+      "file": "000066.jpg"
+    },
+    {
+      "timestamp": 1796232301.929353,
+      "elapsed": 22.38718605041504,
+      "file": "000067.jpg"
+    },
+    {
+      "timestamp": 1796232301.979352,
+      "elapsed": 22.437185049057007,
+      "file": "000068.jpg"
+    },
+    {
+      "timestamp": 1796232301.996018,
+      "elapsed": 22.453850984573364,
+      "file": "000069.jpg"
+    },
+    {
+      "timestamp": 1796232302.046016,
+      "elapsed": 22.503849029541016,
+      "file": "000070.jpg"
+    },
+    {
+      "timestamp": 1796232302.096014,
+      "elapsed": 22.553847074508667,
+      "file": "000071.jpg"
+    },
+    {
+      "timestamp": 1796232302.11268,
+      "elapsed": 22.570513010025024,
+      "file": "000072.jpg"
+    },
+    {
+      "timestamp": 1796232305.712536,
+      "elapsed": 26.170369148254395,
+      "file": "000073.jpg"
+    },
+    {
+      "timestamp": 1796232305.745869,
+      "elapsed": 26.203701972961426,
+      "file": "000074.jpg"
+    },
+    {
+      "timestamp": 1796232305.795866,
+      "elapsed": 26.25369906425476,
+      "file": "000075.jpg"
+    },
+    {
+      "timestamp": 1796232305.829198,
+      "elapsed": 26.287030935287476,
+      "file": "000076.jpg"
+    },
+    {
+      "timestamp": 1796232305.845865,
+      "elapsed": 26.30369806289673,
+      "file": "000077.jpg"
+    },
+    {
+      "timestamp": 1796232305.895862,
+      "elapsed": 26.353695154190063,
+      "file": "000078.jpg"
+    },
+    {
+      "timestamp": 1796232305.912528,
+      "elapsed": 26.37036108970642,
+      "file": "000079.jpg"
+    },
+    {
+      "timestamp": 1796232305.962526,
+      "elapsed": 26.420359134674072,
+      "file": "000080.jpg"
+    },
+    {
+      "timestamp": 1796232305.979192,
+      "elapsed": 26.43702507019043,
+      "file": "000081.jpg"
+    },
+    {
+      "timestamp": 1796232306.012525,
+      "elapsed": 26.47035813331604,
+      "file": "000082.jpg"
+    },
+    {
+      "timestamp": 1796232306.095854,
+      "elapsed": 26.55368709564209,
+      "file": "000083.jpg"
+    },
+    {
+      "timestamp": 1796232306.062522,
+      "elapsed": 26.520354986190796,
+      "file": "000084.jpg"
+    },
+    {
+      "timestamp": 1796232306.145852,
+      "elapsed": 26.60368514060974,
+      "file": "000085.jpg"
+    },
+    {
+      "timestamp": 1796232306.19585,
+      "elapsed": 26.653682947158813,
+      "file": "000086.jpg"
+    },
+    {
+      "timestamp": 1796232306.229183,
+      "elapsed": 26.687016010284424,
+      "file": "000087.jpg"
+    },
+    {
+      "timestamp": 1796232306.295847,
+      "elapsed": 26.753679990768433,
+      "file": "000088.jpg"
+    },
+    {
+      "timestamp": 1796232306.262514,
+      "elapsed": 26.7203471660614,
+      "file": "000089.jpg"
+    },
+    {
+      "timestamp": 1796232306.395842,
+      "elapsed": 26.85367512702942,
+      "file": "000090.jpg"
+    },
+    {
+      "timestamp": 1796232306.429174,
+      "elapsed": 26.887006998062134,
+      "file": "000091.jpg"
+    },
+    {
+      "timestamp": 1796232306.462506,
+      "elapsed": 26.920339107513428,
+      "file": "000092.jpg"
+    },
+    {
+      "timestamp": 1796232306.512504,
+      "elapsed": 26.97033715248108,
+      "file": "000093.jpg"
+    },
+    {
+      "timestamp": 1796232306.562502,
+      "elapsed": 27.02033495903015,
+      "file": "000094.jpg"
+    },
+    {
+      "timestamp": 1796232306.595834,
+      "elapsed": 27.053667068481445,
+      "file": "000095.jpg"
+    },
+    {
+      "timestamp": 1796232306.629167,
+      "elapsed": 27.087000131607056,
+      "file": "000096.jpg"
+    },
+    {
+      "timestamp": 1796232310.595675,
+      "elapsed": 31.053508043289185,
+      "file": "000097.jpg"
+    },
+    {
+      "timestamp": 1796232310.645672,
+      "elapsed": 31.10350513458252,
+      "file": "000098.jpg"
+    },
+    {
+      "timestamp": 1796232310.662338,
+      "elapsed": 31.120171070098877,
+      "file": "000099.jpg"
+    },
+    {
+      "timestamp": 1796232310.712336,
+      "elapsed": 31.17016911506653,
+      "file": "000100.jpg"
+    },
+    {
+      "timestamp": 1796232310.762334,
+      "elapsed": 31.22016716003418,
+      "file": "000101.jpg"
+    },
+    {
+      "timestamp": 1796232310.779001,
+      "elapsed": 31.236834049224854,
+      "file": "000102.jpg"
+    },
+    {
+      "timestamp": 1796232310.828998,
+      "elapsed": 31.28683114051819,
+      "file": "000103.jpg"
+    },
+    {
+      "timestamp": 1796232310.878996,
+      "elapsed": 31.33682894706726,
+      "file": "000104.jpg"
+    },
+    {
+      "timestamp": 1796232310.928994,
+      "elapsed": 31.386826992034912,
+      "file": "000105.jpg"
+    },
+    {
+      "timestamp": 1796232310.912329,
+      "elapsed": 31.37016201019287,
+      "file": "000106.jpg"
+    },
+    {
+      "timestamp": 1796232310.995658,
+      "elapsed": 31.45349097251892,
+      "file": "000107.jpg"
+    },
+    {
+      "timestamp": 1796232311.045656,
+      "elapsed": 31.503489017486572,
+      "file": "000108.jpg"
+    },
+    {
+      "timestamp": 1796232311.062322,
+      "elapsed": 31.52015495300293,
+      "file": "000109.jpg"
+    },
+    {
+      "timestamp": 1796232311.11232,
+      "elapsed": 31.57015299797058,
+      "file": "000110.jpg"
+    },
+    {
+      "timestamp": 1796232311.145652,
+      "elapsed": 31.603485107421875,
+      "file": "000111.jpg"
+    },
+    {
+      "timestamp": 1796232311.178984,
+      "elapsed": 31.63681697845459,
+      "file": "000112.jpg"
+    },
+    {
+      "timestamp": 1796232311.212316,
+      "elapsed": 31.670149087905884,
+      "file": "000113.jpg"
+    },
+    {
+      "timestamp": 1796232311.228983,
+      "elapsed": 31.686815977096558,
+      "file": "000114.jpg"
+    },
+    {
+      "timestamp": 1796232311.27898,
+      "elapsed": 31.736813068389893,
+      "file": "000115.jpg"
+    },
+    {
+      "timestamp": 1796232311.312312,
+      "elapsed": 31.770144939422607,
+      "file": "000116.jpg"
+    },
+    {
+      "timestamp": 1796232311.36231,
+      "elapsed": 31.82014298439026,
+      "file": "000117.jpg"
+    },
+    {
+      "timestamp": 1796232311.478973,
+      "elapsed": 31.936805963516235,
+      "file": "000118.jpg"
+    },
+    {
+      "timestamp": 1796232311.412308,
+      "elapsed": 31.87014102935791,
+      "file": "000119.jpg"
+    },
+    {
+      "timestamp": 1796232311.612301,
+      "elapsed": 32.07013416290283,
+      "file": "000120.jpg"
+    },
+    {
+      "timestamp": 1796232311.545636,
+      "elapsed": 32.00346899032593,
+      "file": "000121.jpg"
+    },
+    {
+      "timestamp": 1796232311.662299,
+      "elapsed": 32.120131969451904,
+      "file": "000122.jpg"
+    },
+    {
+      "timestamp": 1796232311.69563,
+      "elapsed": 32.15346312522888,
+      "file": "000123.jpg"
+    },
+    {
+      "timestamp": 1796232311.762294,
+      "elapsed": 32.22012710571289,
+      "file": "000124.jpg"
+    },
+    {
+      "timestamp": 1796232311.645633,
+      "elapsed": 32.10346603393555,
+      "file": "000125.jpg"
+    },
+    {
+      "timestamp": 1796232311.795626,
+      "elapsed": 32.253458976745605,
+      "file": "000126.jpg"
+    },
+    {
+      "timestamp": 1796232311.862291,
+      "elapsed": 32.32012414932251,
+      "file": "000127.jpg"
+    },
+    {
+      "timestamp": 1796232311.912289,
+      "elapsed": 32.37012195587158,
+      "file": "000128.jpg"
+    },
+    {
+      "timestamp": 1796232312.045617,
+      "elapsed": 32.50345015525818,
+      "file": "000129.jpg"
+    },
+    {
+      "timestamp": 1796232312.095615,
+      "elapsed": 32.55344796180725,
+      "file": "000130.jpg"
+    },
+    {
+      "timestamp": 1796232312.262275,
+      "elapsed": 32.72010803222656,
+      "file": "000131.jpg"
+    },
+    {
+      "timestamp": 1796232312.295607,
+      "elapsed": 32.753440141677856,
+      "file": "000132.jpg"
+    },
+    {
+      "timestamp": 1796232312.345604,
+      "elapsed": 32.80343699455261,
+      "file": "000133.jpg"
+    },
+    {
+      "timestamp": 1796232312.178945,
+      "elapsed": 32.636778116226196,
+      "file": "000134.jpg"
+    },
+    {
+      "timestamp": 1796232312.378936,
+      "elapsed": 32.836769104003906,
+      "file": "000135.jpg"
+    },
+    {
+      "timestamp": 1796232312.412269,
+      "elapsed": 32.87010216712952,
+      "file": "000136.jpg"
+    },
+    {
+      "timestamp": 1796232312.612261,
+      "elapsed": 33.07009410858154,
+      "file": "000137.jpg"
+    },
+    {
+      "timestamp": 1796232312.628926,
+      "elapsed": 33.086759090423584,
+      "file": "000138.jpg"
+    },
+    {
+      "timestamp": 1796232312.545596,
+      "elapsed": 33.00342893600464,
+      "file": "000139.jpg"
+    },
+    {
+      "timestamp": 1796232312.712257,
+      "elapsed": 33.17008996009827,
+      "file": "000140.jpg"
+    },
+    {
+      "timestamp": 1796232312.728922,
+      "elapsed": 33.18675494194031,
+      "file": "000141.jpg"
+    },
+    {
+      "timestamp": 1796232312.745588,
+      "elapsed": 33.203421115875244,
+      "file": "000142.jpg"
+    },
+    {
+      "timestamp": 1796232312.978913,
+      "elapsed": 33.43674612045288,
+      "file": "000143.jpg"
+    },
+    {
+      "timestamp": 1796232313.02891,
+      "elapsed": 33.48674297332764,
+      "file": "000144.jpg"
+    },
+    {
+      "timestamp": 1796232313.045576,
+      "elapsed": 33.50340914726257,
+      "file": "000145.jpg"
+    },
+    {
+      "timestamp": 1796232313.062242,
+      "elapsed": 33.52007508277893,
+      "file": "000146.jpg"
+    },
+    {
+      "timestamp": 1796232313.095575,
+      "elapsed": 33.55340814590454,
+      "file": "000147.jpg"
+    },
+    {
+      "timestamp": 1796232313.128906,
+      "elapsed": 33.58673906326294,
+      "file": "000148.jpg"
+    },
+    {
+      "timestamp": 1796232313.145572,
+      "elapsed": 33.6034049987793,
+      "file": "000149.jpg"
+    },
+    {
+      "timestamp": 1796232313.162238,
+      "elapsed": 33.620070934295654,
+      "file": "000150.jpg"
+    },
+    {
+      "timestamp": 1796232313.228903,
+      "elapsed": 33.68673610687256,
+      "file": "000151.jpg"
+    },
+    {
+      "timestamp": 1796232313.278901,
+      "elapsed": 33.73673415184021,
+      "file": "000152.jpg"
+    },
+    {
+      "timestamp": 1796232313.295567,
+      "elapsed": 33.75340008735657,
+      "file": "000153.jpg"
+    },
+    {
+      "timestamp": 1796232313.345564,
+      "elapsed": 33.80339694023132,
+      "file": "000154.jpg"
+    },
+    {
+      "timestamp": 1796232313.378896,
+      "elapsed": 33.83672904968262,
+      "file": "000155.jpg"
+    },
+    {
+      "timestamp": 1796232313.412228,
+      "elapsed": 33.87006115913391,
+      "file": "000156.jpg"
+    },
+    {
+      "timestamp": 1796232313.428895,
+      "elapsed": 33.886728048324585,
+      "file": "000157.jpg"
+    },
+    {
+      "timestamp": 1796232313.478892,
+      "elapsed": 33.93672513961792,
+      "file": "000158.jpg"
+    },
+    {
+      "timestamp": 1796232313.512224,
+      "elapsed": 33.970057010650635,
+      "file": "000159.jpg"
+    },
+    {
+      "timestamp": 1796232313.52889,
+      "elapsed": 33.98672294616699,
+      "file": "000160.jpg"
+    },
+    {
+      "timestamp": 1796232313.545556,
+      "elapsed": 34.00338912010193,
+      "file": "000161.jpg"
+    },
+    {
+      "timestamp": 1796232313.612221,
+      "elapsed": 34.070054054260254,
+      "file": "000162.jpg"
+    },
+    {
+      "timestamp": 1796232313.628886,
+      "elapsed": 34.086719036102295,
+      "file": "000163.jpg"
+    },
+    {
+      "timestamp": 1796232313.678884,
+      "elapsed": 34.136717081069946,
+      "file": "000164.jpg"
+    },
+    {
+      "timestamp": 1796232313.762215,
+      "elapsed": 34.22004795074463,
+      "file": "000165.jpg"
+    },
+    {
+      "timestamp": 1796232313.728882,
+      "elapsed": 34.1867151260376,
+      "file": "000166.jpg"
+    },
+    {
+      "timestamp": 1796232313.77888,
+      "elapsed": 34.23671293258667,
+      "file": "000167.jpg"
+    },
+    {
+      "timestamp": 1796232313.845544,
+      "elapsed": 34.30337715148926,
+      "file": "000168.jpg"
+    },
+    {
+      "timestamp": 1796232313.812213,
+      "elapsed": 34.27004599571228,
+      "file": "000169.jpg"
+    },
+    {
+      "timestamp": 1796232313.878876,
+      "elapsed": 34.33670902252197,
+      "file": "000170.jpg"
+    },
+    {
+      "timestamp": 1796232313.912208,
+      "elapsed": 34.37004113197327,
+      "file": "000171.jpg"
+    },
+    {
+      "timestamp": 1796232313.945541,
+      "elapsed": 34.4033739566803,
+      "file": "000172.jpg"
+    },
+    {
+      "timestamp": 1796232313.978873,
+      "elapsed": 34.43670606613159,
+      "file": "000173.jpg"
+    },
+    {
+      "timestamp": 1796232313.995538,
+      "elapsed": 34.45337104797363,
+      "file": "000174.jpg"
+    },
+    {
+      "timestamp": 1796232314.278861,
+      "elapsed": 34.73669409751892,
+      "file": "000175.jpg"
+    },
+    {
+      "timestamp": 1796232314.295526,
+      "elapsed": 34.75335907936096,
+      "file": "000176.jpg"
+    },
+    {
+      "timestamp": 1796232314.345524,
+      "elapsed": 34.80335712432861,
+      "file": "000177.jpg"
+    },
+    {
+      "timestamp": 1796232314.378857,
+      "elapsed": 34.836689949035645,
+      "file": "000178.jpg"
+    },
+    {
+      "timestamp": 1796232314.395523,
+      "elapsed": 34.85335612297058,
+      "file": "000179.jpg"
+    },
+    {
+      "timestamp": 1796232314.428854,
+      "elapsed": 34.88668704032898,
+      "file": "000180.jpg"
+    },
+    {
+      "timestamp": 1796232314.462187,
+      "elapsed": 34.92002010345459,
+      "file": "000181.jpg"
+    },
+    {
+      "timestamp": 1796232314.512184,
+      "elapsed": 34.970016956329346,
+      "file": "000182.jpg"
+    },
+    {
+      "timestamp": 1796232314.545516,
+      "elapsed": 35.00334906578064,
+      "file": "000183.jpg"
+    },
+    {
+      "timestamp": 1796232314.578849,
+      "elapsed": 35.03668212890625,
+      "file": "000184.jpg"
+    },
+    {
+      "timestamp": 1796232314.61218,
+      "elapsed": 35.07001304626465,
+      "file": "000185.jpg"
+    },
+    {
+      "timestamp": 1796232314.662179,
+      "elapsed": 35.120012044906616,
+      "file": "000186.jpg"
+    },
+    {
+      "timestamp": 1796232314.712176,
+      "elapsed": 35.17000913619995,
+      "file": "000187.jpg"
+    },
+    {
+      "timestamp": 1796232314.745508,
+      "elapsed": 35.203341007232666,
+      "file": "000188.jpg"
+    },
+    {
+      "timestamp": 1796232314.778841,
+      "elapsed": 35.236674070358276,
+      "file": "000189.jpg"
+    },
+    {
+      "timestamp": 1796232314.812172,
+      "elapsed": 35.270004987716675,
+      "file": "000190.jpg"
+    },
+    {
+      "timestamp": 1796232314.845504,
+      "elapsed": 35.30333709716797,
+      "file": "000191.jpg"
+    },
+    {
+      "timestamp": 1796232314.878836,
+      "elapsed": 35.336668968200684,
+      "file": "000192.jpg"
+    },
+    {
+      "timestamp": 1796232314.912168,
+      "elapsed": 35.37000107765198,
+      "file": "000193.jpg"
+    },
+    {
+      "timestamp": 1796232314.928834,
+      "elapsed": 35.386667013168335,
+      "file": "000194.jpg"
+    },
+    {
+      "timestamp": 1796232314.995498,
+      "elapsed": 35.453330993652344,
+      "file": "000195.jpg"
+    },
+    {
+      "timestamp": 1796232315.062162,
+      "elapsed": 35.51999497413635,
+      "file": "000196.jpg"
+    },
+    {
+      "timestamp": 1796232315.045496,
+      "elapsed": 35.503329038619995,
+      "file": "000197.jpg"
+    },
+    {
+      "timestamp": 1796232315.095495,
+      "elapsed": 35.55332803726196,
+      "file": "000198.jpg"
+    },
+    {
+      "timestamp": 1796232315.212156,
+      "elapsed": 35.66998910903931,
+      "file": "000199.jpg"
+    },
+    {
+      "timestamp": 1796232315.245489,
+      "elapsed": 35.70332193374634,
+      "file": "000200.jpg"
+    },
+    {
+      "timestamp": 1796232315.178825,
+      "elapsed": 35.63665795326233,
+      "file": "000201.jpg"
+    },
+    {
+      "timestamp": 1796232315.27882,
+      "elapsed": 35.736653089523315,
+      "file": "000202.jpg"
+    },
+    {
+      "timestamp": 1796232315.345484,
+      "elapsed": 35.803317070007324,
+      "file": "000203.jpg"
+    },
+    {
+      "timestamp": 1796232315.378817,
+      "elapsed": 35.836650133132935,
+      "file": "000204.jpg"
+    },
+    {
+      "timestamp": 1796232315.412148,
+      "elapsed": 35.86998105049133,
+      "file": "000205.jpg"
+    },
+    {
+      "timestamp": 1796232315.395482,
+      "elapsed": 35.853315114974976,
+      "file": "000206.jpg"
+    },
+    {
+      "timestamp": 1796232315.44548,
+      "elapsed": 35.90331315994263,
+      "file": "000207.jpg"
+    },
+    {
+      "timestamp": 1796232315.478813,
+      "elapsed": 35.93664598464966,
+      "file": "000208.jpg"
+    },
+    {
+      "timestamp": 1796232315.512144,
+      "elapsed": 35.969977140426636,
+      "file": "000209.jpg"
+    },
+    {
+      "timestamp": 1796232322.661859,
+      "elapsed": 43.11969208717346,
+      "file": "000210.jpg"
+    },
+    {
+      "timestamp": 1796232322.711856,
+      "elapsed": 43.16968894004822,
+      "file": "000211.jpg"
+    },
+    {
+      "timestamp": 1796232322.761854,
+      "elapsed": 43.21968698501587,
+      "file": "000212.jpg"
+    },
+    {
+      "timestamp": 1796232322.778521,
+      "elapsed": 43.23635411262512,
+      "file": "000213.jpg"
+    },
+    {
+      "timestamp": 1796232322.811852,
+      "elapsed": 43.26968502998352,
+      "file": "000214.jpg"
+    },
+    {
+      "timestamp": 1796232322.845184,
+      "elapsed": 43.303017139434814,
+      "file": "000215.jpg"
+    },
+    {
+      "timestamp": 1796232322.861851,
+      "elapsed": 43.31968402862549,
+      "file": "000216.jpg"
+    },
+    {
+      "timestamp": 1796232322.895182,
+      "elapsed": 43.35301494598389,
+      "file": "000217.jpg"
+    },
+    {
+      "timestamp": 1796232322.928514,
+      "elapsed": 43.38634705543518,
+      "file": "000218.jpg"
+    },
+    {
+      "timestamp": 1796232322.995179,
+      "elapsed": 43.453011989593506,
+      "file": "000219.jpg"
+    },
+    {
+      "timestamp": 1796232322.961847,
+      "elapsed": 43.41968011856079,
+      "file": "000220.jpg"
+    },
+    {
+      "timestamp": 1796232323.028511,
+      "elapsed": 43.4863440990448,
+      "file": "000221.jpg"
+    },
+    {
+      "timestamp": 1796232323.061842,
+      "elapsed": 43.5196750164032,
+      "file": "000222.jpg"
+    },
+    {
+      "timestamp": 1796232323.095175,
+      "elapsed": 43.55300807952881,
+      "file": "000223.jpg"
+    },
+    {
+      "timestamp": 1796232323.11184,
+      "elapsed": 43.56967306137085,
+      "file": "000224.jpg"
+    },
+    {
+      "timestamp": 1796232323.161838,
+      "elapsed": 43.6196711063385,
+      "file": "000225.jpg"
+    },
+    {
+      "timestamp": 1796232323.19517,
+      "elapsed": 43.653002977371216,
+      "file": "000226.jpg"
+    },
+    {
+      "timestamp": 1796232323.261834,
+      "elapsed": 43.719666957855225,
+      "file": "000227.jpg"
+    },
+    {
+      "timestamp": 1796232323.295166,
+      "elapsed": 43.75299906730652,
+      "file": "000228.jpg"
+    },
+    {
+      "timestamp": 1796232323.395162,
+      "elapsed": 43.85299515724182,
+      "file": "000229.jpg"
+    },
+    {
+      "timestamp": 1796232323.428494,
+      "elapsed": 43.886327028274536,
+      "file": "000230.jpg"
+    },
+    {
+      "timestamp": 1796232323.511824,
+      "elapsed": 43.9696569442749,
+      "file": "000231.jpg"
+    },
+    {
+      "timestamp": 1796232323.545157,
+      "elapsed": 44.00299000740051,
+      "file": "000232.jpg"
+    },
+    {
+      "timestamp": 1796232323.578489,
+      "elapsed": 44.03632211685181,
+      "file": "000233.jpg"
+    },
+    {
+      "timestamp": 1796232323.61182,
+      "elapsed": 44.069653034210205,
+      "file": "000234.jpg"
+    },
+    {
+      "timestamp": 1796232323.645152,
+      "elapsed": 44.1029851436615,
+      "file": "000235.jpg"
+    },
+    {
+      "timestamp": 1796232323.678485,
+      "elapsed": 44.13631796836853,
+      "file": "000236.jpg"
+    },
+    {
+      "timestamp": 1796232323.711816,
+      "elapsed": 44.16964912414551,
+      "file": "000237.jpg"
+    },
+    {
+      "timestamp": 1796232325.745068,
+      "elapsed": 46.202901124954224,
+      "file": "000238.jpg"
+    },
+    {
+      "timestamp": 1796232325.7784,
+      "elapsed": 46.23623299598694,
+      "file": "000239.jpg"
+    },
+    {
+      "timestamp": 1796232325.795066,
+      "elapsed": 46.252899169921875,
+      "file": "000240.jpg"
+    },
+    {
+      "timestamp": 1796232325.828398,
+      "elapsed": 46.28623104095459,
+      "file": "000241.jpg"
+    },
+    {
+      "timestamp": 1796232325.878396,
+      "elapsed": 46.33622908592224,
+      "file": "000242.jpg"
+    },
+    {
+      "timestamp": 1796232325.895062,
+      "elapsed": 46.3528950214386,
+      "file": "000243.jpg"
+    },
+    {
+      "timestamp": 1796232325.961726,
+      "elapsed": 46.41955900192261,
+      "file": "000244.jpg"
+    },
+    {
+      "timestamp": 1796232326.028391,
+      "elapsed": 46.48622393608093,
+      "file": "000245.jpg"
+    },
+    {
+      "timestamp": 1796232326.045056,
+      "elapsed": 46.50288915634155,
+      "file": "000246.jpg"
+    },
+    {
+      "timestamp": 1796232326.095054,
+      "elapsed": 46.552886962890625,
+      "file": "000247.jpg"
+    },
+    {
+      "timestamp": 1796232326.128386,
+      "elapsed": 46.58621907234192,
+      "file": "000248.jpg"
+    },
+    {
+      "timestamp": 1796232326.19505,
+      "elapsed": 46.65288305282593,
+      "file": "000249.jpg"
+    },
+    {
+      "timestamp": 1796232326.245048,
+      "elapsed": 46.70288109779358,
+      "file": "000250.jpg"
+    },
+    {
+      "timestamp": 1796232326.295046,
+      "elapsed": 46.75287914276123,
+      "file": "000251.jpg"
+    },
+    {
+      "timestamp": 1796232326.361711,
+      "elapsed": 46.819544076919556,
+      "file": "000252.jpg"
+    },
+    {
+      "timestamp": 1796232326.395042,
+      "elapsed": 46.852874994277954,
+      "file": "000253.jpg"
+    },
+    {
+      "timestamp": 1796232326.44504,
+      "elapsed": 46.902873039245605,
+      "file": "000254.jpg"
+    },
+    {
+      "timestamp": 1796232326.495038,
+      "elapsed": 46.95287108421326,
+      "file": "000255.jpg"
+    },
+    {
+      "timestamp": 1796232326.528371,
+      "elapsed": 46.98620414733887,
+      "file": "000256.jpg"
+    },
+    {
+      "timestamp": 1796232326.578368,
+      "elapsed": 47.03620100021362,
+      "file": "000257.jpg"
+    },
+    {
+      "timestamp": 1796232326.611701,
+      "elapsed": 47.06953406333923,
+      "file": "000258.jpg"
+    },
+    {
+      "timestamp": 1796232326.645032,
+      "elapsed": 47.10286498069763,
+      "file": "000259.jpg"
+    },
+    {
+      "timestamp": 1796232326.678364,
+      "elapsed": 47.136197090148926,
+      "file": "000260.jpg"
+    },
+    {
+      "timestamp": 1796232326.711696,
+      "elapsed": 47.16952896118164,
+      "file": "000261.jpg"
+    },
+    {
+      "timestamp": 1796232334.628047,
+      "elapsed": 55.08588004112244,
+      "file": "000262.jpg"
+    },
+    {
+      "timestamp": 1796232334.678045,
+      "elapsed": 55.13587808609009,
+      "file": "000263.jpg"
+    },
+    {
+      "timestamp": 1796232334.694711,
+      "elapsed": 55.152544021606445,
+      "file": "000264.jpg"
+    },
+    {
+      "timestamp": 1796232334.728042,
+      "elapsed": 55.185874938964844,
+      "file": "000265.jpg"
+    },
+    {
+      "timestamp": 1796232334.794706,
+      "elapsed": 55.25253915786743,
+      "file": "000266.jpg"
+    },
+    {
+      "timestamp": 1796232334.828038,
+      "elapsed": 55.28587102890015,
+      "file": "000267.jpg"
+    },
+    {
+      "timestamp": 1796232334.878036,
+      "elapsed": 55.3358690738678,
+      "file": "000268.jpg"
+    },
+    {
+      "timestamp": 1796232334.894703,
+      "elapsed": 55.35253596305847,
+      "file": "000269.jpg"
+    },
+    {
+      "timestamp": 1796232334.961367,
+      "elapsed": 55.41919994354248,
+      "file": "000270.jpg"
+    },
+    {
+      "timestamp": 1796232335.011364,
+      "elapsed": 55.469197034835815,
+      "file": "000271.jpg"
+    },
+    {
+      "timestamp": 1796232335.028031,
+      "elapsed": 55.48586416244507,
+      "file": "000272.jpg"
+    },
+    {
+      "timestamp": 1796232335.061362,
+      "elapsed": 55.51919507980347,
+      "file": "000273.jpg"
+    },
+    {
+      "timestamp": 1796232335.11136,
+      "elapsed": 55.56919312477112,
+      "file": "000274.jpg"
+    },
+    {
+      "timestamp": 1796232335.128026,
+      "elapsed": 55.585859060287476,
+      "file": "000275.jpg"
+    },
+    {
+      "timestamp": 1796232335.178024,
+      "elapsed": 55.63585710525513,
+      "file": "000276.jpg"
+    },
+    {
+      "timestamp": 1796232335.19469,
+      "elapsed": 55.652523040771484,
+      "file": "000277.jpg"
+    },
+    {
+      "timestamp": 1796232335.244689,
+      "elapsed": 55.70252203941345,
+      "file": "000278.jpg"
+    },
+    {
+      "timestamp": 1796232335.261354,
+      "elapsed": 55.71918702125549,
+      "file": "000279.jpg"
+    },
+    {
+      "timestamp": 1796232335.294687,
+      "elapsed": 55.7525200843811,
+      "file": "000280.jpg"
+    },
+    {
+      "timestamp": 1796232335.36135,
+      "elapsed": 55.819183111190796,
+      "file": "000281.jpg"
+    },
+    {
+      "timestamp": 1796232335.394683,
+      "elapsed": 55.85251593589783,
+      "file": "000282.jpg"
+    },
+    {
+      "timestamp": 1796232335.44468,
+      "elapsed": 55.90251302719116,
+      "file": "000283.jpg"
+    },
+    {
+      "timestamp": 1796232335.494679,
+      "elapsed": 55.95251202583313,
+      "file": "000284.jpg"
+    },
+    {
+      "timestamp": 1796232335.544676,
+      "elapsed": 56.002509117126465,
+      "file": "000285.jpg"
+    },
+    {
+      "timestamp": 1796232335.578008,
+      "elapsed": 56.03584098815918,
+      "file": "000286.jpg"
+    },
+    {
+      "timestamp": 1796232335.61134,
+      "elapsed": 56.069173097610474,
+      "file": "000287.jpg"
+    },
+    {
+      "timestamp": 1796232335.711337,
+      "elapsed": 56.16917014122009,
+      "file": "000288.jpg"
+    },
+    {
+      "timestamp": 1796232335.778,
+      "elapsed": 56.235833168029785,
+      "file": "000289.jpg"
+    },
+    {
+      "timestamp": 1796232335.744668,
+      "elapsed": 56.20250105857849,
+      "file": "000290.jpg"
+    },
+    {
+      "timestamp": 1796232335.86133,
+      "elapsed": 56.31916308403015,
+      "file": "000291.jpg"
+    },
+    {
+      "timestamp": 1796232335.894662,
+      "elapsed": 56.352494955062866,
+      "file": "000292.jpg"
+    },
+    {
+      "timestamp": 1796232335.844664,
+      "elapsed": 56.302497148513794,
+      "file": "000293.jpg"
+    },
+    {
+      "timestamp": 1796232335.961326,
+      "elapsed": 56.419158935546875,
+      "file": "000294.jpg"
+    },
+    {
+      "timestamp": 1796232335.911328,
+      "elapsed": 56.3691611289978,
+      "file": "000295.jpg"
+    },
+    {
+      "timestamp": 1796232335.977992,
+      "elapsed": 56.43582510948181,
+      "file": "000296.jpg"
+    },
+    {
+      "timestamp": 1796232336.011325,
+      "elapsed": 56.46915793418884,
+      "file": "000297.jpg"
+    },
+    {
+      "timestamp": 1796232336.061323,
+      "elapsed": 56.519155979156494,
+      "file": "000298.jpg"
+    },
+    {
+      "timestamp": 1796232337.844584,
+      "elapsed": 58.302417039871216,
+      "file": "000299.jpg"
+    },
+    {
+      "timestamp": 1796232337.877917,
+      "elapsed": 58.335750102996826,
+      "file": "000300.jpg"
+    },
+    {
+      "timestamp": 1796232337.911248,
+      "elapsed": 58.369081020355225,
+      "file": "000301.jpg"
+    },
+    {
+      "timestamp": 1796232337.927914,
+      "elapsed": 58.38574695587158,
+      "file": "000302.jpg"
+    },
+    {
+      "timestamp": 1796232337.961246,
+      "elapsed": 58.419079065322876,
+      "file": "000303.jpg"
+    },
+    {
+      "timestamp": 1796232338.011244,
+      "elapsed": 58.46907711029053,
+      "file": "000304.jpg"
+    },
+    {
+      "timestamp": 1796232338.044577,
+      "elapsed": 58.50240993499756,
+      "file": "000305.jpg"
+    },
+    {
+      "timestamp": 1796232338.077908,
+      "elapsed": 58.535741090774536,
+      "file": "000306.jpg"
+    },
+    {
+      "timestamp": 1796232338.094574,
+      "elapsed": 58.552407026290894,
+      "file": "000307.jpg"
+    },
+    {
+      "timestamp": 1796232338.127906,
+      "elapsed": 58.58573913574219,
+      "file": "000308.jpg"
+    },
+    {
+      "timestamp": 1796232338.177904,
+      "elapsed": 58.63573694229126,
+      "file": "000309.jpg"
+    },
+    {
+      "timestamp": 1796232338.211236,
+      "elapsed": 58.669069051742554,
+      "file": "000310.jpg"
+    },
+    {
+      "timestamp": 1796232338.261235,
+      "elapsed": 58.71906805038452,
+      "file": "000311.jpg"
+    },
+    {
+      "timestamp": 1796232338.311233,
+      "elapsed": 58.76906609535217,
+      "file": "000312.jpg"
+    },
+    {
+      "timestamp": 1796232338.344565,
+      "elapsed": 58.80239796638489,
+      "file": "000313.jpg"
+    },
+    {
+      "timestamp": 1796232338.377896,
+      "elapsed": 58.835729122161865,
+      "file": "000314.jpg"
+    },
+    {
+      "timestamp": 1796232338.411229,
+      "elapsed": 58.8690619468689,
+      "file": "000315.jpg"
+    },
+    {
+      "timestamp": 1796232338.427894,
+      "elapsed": 58.88572716712952,
+      "file": "000316.jpg"
+    },
+    {
+      "timestamp": 1796232338.477893,
+      "elapsed": 58.935726165771484,
+      "file": "000317.jpg"
+    },
+    {
+      "timestamp": 1796232338.511224,
+      "elapsed": 58.96905708312988,
+      "file": "000318.jpg"
+    },
+    {
+      "timestamp": 1796232338.544556,
+      "elapsed": 59.0023889541626,
+      "file": "000319.jpg"
+    },
+    {
+      "timestamp": 1796232338.577888,
+      "elapsed": 59.03572106361389,
+      "file": "000320.jpg"
+    },
+    {
+      "timestamp": 1796232338.61122,
+      "elapsed": 59.069052934646606,
+      "file": "000321.jpg"
+    },
+    {
+      "timestamp": 1796232338.661218,
+      "elapsed": 59.11905097961426,
+      "file": "000322.jpg"
+    },
+    {
+      "timestamp": 1796232344.244328,
+      "elapsed": 64.70216107368469,
+      "file": "000323.jpg"
+    },
+    {
+      "timestamp": 1796232344.260995,
+      "elapsed": 64.71882796287537,
+      "file": "000324.jpg"
+    },
+    {
+      "timestamp": 1796232344.310992,
+      "elapsed": 64.7688250541687,
+      "file": "000325.jpg"
+    },
+    {
+      "timestamp": 1796232344.344324,
+      "elapsed": 64.80215716362,
+      "file": "000326.jpg"
+    },
+    {
+      "timestamp": 1796232344.360991,
+      "elapsed": 64.81882405281067,
+      "file": "000327.jpg"
+    },
+    {
+      "timestamp": 1796232344.410989,
+      "elapsed": 64.86882209777832,
+      "file": "000328.jpg"
+    },
+    {
+      "timestamp": 1796232344.460987,
+      "elapsed": 64.91882014274597,
+      "file": "000329.jpg"
+    },
+    {
+      "timestamp": 1796232344.510984,
+      "elapsed": 64.96881699562073,
+      "file": "000330.jpg"
+    },
+    {
+      "timestamp": 1796232344.52765,
+      "elapsed": 64.98548316955566,
+      "file": "000331.jpg"
+    },
+    {
+      "timestamp": 1796232344.560982,
+      "elapsed": 65.01881504058838,
+      "file": "000332.jpg"
+    },
+    {
+      "timestamp": 1796232344.610981,
+      "elapsed": 65.06881403923035,
+      "file": "000333.jpg"
+    },
+    {
+      "timestamp": 1796232344.627647,
+      "elapsed": 65.0854799747467,
+      "file": "000334.jpg"
+    },
+    {
+      "timestamp": 1796232344.677644,
+      "elapsed": 65.13547706604004,
+      "file": "000335.jpg"
+    },
+    {
+      "timestamp": 1796232344.744308,
+      "elapsed": 65.20214104652405,
+      "file": "000336.jpg"
+    },
+    {
+      "timestamp": 1796232344.810972,
+      "elapsed": 65.26880502700806,
+      "file": "000337.jpg"
+    },
+    {
+      "timestamp": 1796232344.86097,
+      "elapsed": 65.31880307197571,
+      "file": "000338.jpg"
+    },
+    {
+      "timestamp": 1796232344.910968,
+      "elapsed": 65.36880111694336,
+      "file": "000339.jpg"
+    },
+    {
+      "timestamp": 1796232344.994299,
+      "elapsed": 65.45213198661804,
+      "file": "000340.jpg"
+    },
+    {
+      "timestamp": 1796232345.044297,
+      "elapsed": 65.5021300315857,
+      "file": "000341.jpg"
+    },
+    {
+      "timestamp": 1796232345.110961,
+      "elapsed": 65.5687940120697,
+      "file": "000342.jpg"
+    },
+    {
+      "timestamp": 1796232345.144293,
+      "elapsed": 65.602126121521,
+      "file": "000343.jpg"
+    },
+    {
+      "timestamp": 1796232345.177624,
+      "elapsed": 65.6354570388794,
+      "file": "000344.jpg"
+    },
+    {
+      "timestamp": 1796232345.210956,
+      "elapsed": 65.66878914833069,
+      "file": "000345.jpg"
+    },
+    {
+      "timestamp": 1796232345.227622,
+      "elapsed": 65.68545508384705,
+      "file": "000346.jpg"
+    },
+    {
+      "timestamp": 1796232345.27762,
+      "elapsed": 65.7354531288147,
+      "file": "000347.jpg"
+    },
+    {
+      "timestamp": 1796232345.294286,
+      "elapsed": 65.75211906433105,
+      "file": "000348.jpg"
+    },
+    {
+      "timestamp": 1796232345.310953,
+      "elapsed": 65.76878595352173,
+      "file": "000349.jpg"
+    },
+    {
+      "timestamp": 1796232345.344284,
+      "elapsed": 65.8021171092987,
+      "file": "000350.jpg"
+    },
+    {
+      "timestamp": 1796232345.36095,
+      "elapsed": 65.81878304481506,
+      "file": "000351.jpg"
+    },
+    {
+      "timestamp": 1796232345.460946,
+      "elapsed": 65.91877913475037,
+      "file": "000352.jpg"
+    },
+    {
+      "timestamp": 1796232345.494279,
+      "elapsed": 65.9521119594574,
+      "file": "000353.jpg"
+    },
+    {
+      "timestamp": 1796232345.544277,
+      "elapsed": 66.00211000442505,
+      "file": "000354.jpg"
+    },
+    {
+      "timestamp": 1796232345.660938,
+      "elapsed": 66.11877107620239,
+      "file": "000355.jpg"
+    },
+    {
+      "timestamp": 1796232345.677605,
+      "elapsed": 66.13543796539307,
+      "file": "000356.jpg"
+    },
+    {
+      "timestamp": 1796232345.727603,
+      "elapsed": 66.18543601036072,
+      "file": "000357.jpg"
+    },
+    {
+      "timestamp": 1796232349.210797,
+      "elapsed": 69.66863012313843,
+      "file": "000358.jpg"
+    },
+    {
+      "timestamp": 1796232349.260794,
+      "elapsed": 69.71862697601318,
+      "file": "000359.jpg"
+    },
+    {
+      "timestamp": 1796232349.294126,
+      "elapsed": 69.75195908546448,
+      "file": "000360.jpg"
+    },
+    {
+      "timestamp": 1796232349.327458,
+      "elapsed": 69.78529095649719,
+      "file": "000361.jpg"
+    },
+    {
+      "timestamp": 1796232349.36079,
+      "elapsed": 69.81862306594849,
+      "file": "000362.jpg"
+    },
+    {
+      "timestamp": 1796232349.394122,
+      "elapsed": 69.8519549369812,
+      "file": "000363.jpg"
+    },
+    {
+      "timestamp": 1796232349.444121,
+      "elapsed": 69.90195393562317,
+      "file": "000364.jpg"
+    },
+    {
+      "timestamp": 1796232349.460786,
+      "elapsed": 69.91861915588379,
+      "file": "000365.jpg"
+    },
+    {
+      "timestamp": 1796232349.510784,
+      "elapsed": 69.96861696243286,
+      "file": "000366.jpg"
+    },
+    {
+      "timestamp": 1796232349.527451,
+      "elapsed": 69.98528409004211,
+      "file": "000367.jpg"
+    },
+    {
+      "timestamp": 1796232349.560782,
+      "elapsed": 70.01861500740051,
+      "file": "000368.jpg"
+    },
+    {
+      "timestamp": 1796232349.594114,
+      "elapsed": 70.0519471168518,
+      "file": "000369.jpg"
+    },
+    {
+      "timestamp": 1796232349.644113,
+      "elapsed": 70.10194611549377,
+      "file": "000370.jpg"
+    },
+    {
+      "timestamp": 1796232349.677445,
+      "elapsed": 70.13527798652649,
+      "file": "000371.jpg"
+    },
+    {
+      "timestamp": 1796232349.727442,
+      "elapsed": 70.18527507781982,
+      "file": "000372.jpg"
+    },
+    {
+      "timestamp": 1796232349.760775,
+      "elapsed": 70.21860814094543,
+      "file": "000373.jpg"
+    },
+    {
+      "timestamp": 1796232349.810773,
+      "elapsed": 70.2686059474945,
+      "file": "000374.jpg"
+    },
+    {
+      "timestamp": 1796232349.844105,
+      "elapsed": 70.3019380569458,
+      "file": "000375.jpg"
+    },
+    {
+      "timestamp": 1796232349.860771,
+      "elapsed": 70.31860399246216,
+      "file": "000376.jpg"
+    },
+    {
+      "timestamp": 1796232349.894102,
+      "elapsed": 70.35193514823914,
+      "file": "000377.jpg"
+    },
+    {
+      "timestamp": 1796232349.9441,
+      "elapsed": 70.40193295478821,
+      "file": "000378.jpg"
+    },
+    {
+      "timestamp": 1796232349.977432,
+      "elapsed": 70.4352650642395,
+      "file": "000379.jpg"
+    },
+    {
+      "timestamp": 1796232349.994098,
+      "elapsed": 70.45193099975586,
+      "file": "000380.jpg"
+    },
+    {
+      "timestamp": 1796232350.044096,
+      "elapsed": 70.50192904472351,
+      "file": "000381.jpg"
+    },
+    {
+      "timestamp": 1796232351.894022,
+      "elapsed": 72.35185503959656,
+      "file": "000382.jpg"
+    },
+    {
+      "timestamp": 1796232351.944021,
+      "elapsed": 72.40185403823853,
+      "file": "000383.jpg"
+    },
+    {
+      "timestamp": 1796232351.960686,
+      "elapsed": 72.41851902008057,
+      "file": "000384.jpg"
+    },
+    {
+      "timestamp": 1796232351.994018,
+      "elapsed": 72.45185112953186,
+      "file": "000385.jpg"
+    },
+    {
+      "timestamp": 1796232352.044017,
+      "elapsed": 72.50185012817383,
+      "file": "000386.jpg"
+    },
+    {
+      "timestamp": 1796232352.077348,
+      "elapsed": 72.53518104553223,
+      "file": "000387.jpg"
+    },
+    {
+      "timestamp": 1796232352.11068,
+      "elapsed": 72.56851315498352,
+      "file": "000388.jpg"
+    },
+    {
+      "timestamp": 1796232352.144012,
+      "elapsed": 72.60184502601624,
+      "file": "000389.jpg"
+    },
+    {
+      "timestamp": 1796232352.160678,
+      "elapsed": 72.61851096153259,
+      "file": "000390.jpg"
+    },
+    {
+      "timestamp": 1796232352.210677,
+      "elapsed": 72.66850996017456,
+      "file": "000391.jpg"
+    },
+    {
+      "timestamp": 1796232352.244008,
+      "elapsed": 72.70184111595154,
+      "file": "000392.jpg"
+    },
+    {
+      "timestamp": 1796232352.294006,
+      "elapsed": 72.75183916091919,
+      "file": "000393.jpg"
+    },
+    {
+      "timestamp": 1796232352.327338,
+      "elapsed": 72.7851710319519,
+      "file": "000394.jpg"
+    },
+    {
+      "timestamp": 1796232352.394002,
+      "elapsed": 72.85183501243591,
+      "file": "000395.jpg"
+    },
+    {
+      "timestamp": 1796232352.427334,
+      "elapsed": 72.8851671218872,
+      "file": "000396.jpg"
+    },
+    {
+      "timestamp": 1796232352.477332,
+      "elapsed": 72.93516516685486,
+      "file": "000397.jpg"
+    },
+    {
+      "timestamp": 1796232352.510664,
+      "elapsed": 72.96849703788757,
+      "file": "000398.jpg"
+    },
+    {
+      "timestamp": 1796232352.52733,
+      "elapsed": 72.98516297340393,
+      "file": "000399.jpg"
+    },
+    {
+      "timestamp": 1796232352.577329,
+      "elapsed": 73.0351619720459,
+      "file": "000400.jpg"
+    },
+    {
+      "timestamp": 1796232352.61066,
+      "elapsed": 73.06849312782288,
+      "file": "000401.jpg"
+    },
+    {
+      "timestamp": 1796232352.627326,
+      "elapsed": 73.08515906333923,
+      "file": "000402.jpg"
+    },
+    {
+      "timestamp": 1796232352.660659,
+      "elapsed": 73.11849212646484,
+      "file": "000403.jpg"
+    },
+    {
+      "timestamp": 1796232352.693991,
+      "elapsed": 73.15182399749756,
+      "file": "000404.jpg"
+    },
+    {
+      "timestamp": 1796232352.743988,
+      "elapsed": 73.2018210887909,
+      "file": "000405.jpg"
+    },
+    {
+      "timestamp": 1796232352.77732,
+      "elapsed": 73.23515295982361,
+      "file": "000406.jpg"
+    },
+    {
+      "timestamp": 1796232352.793986,
+      "elapsed": 73.25181913375854,
+      "file": "000407.jpg"
+    },
+    {
+      "timestamp": 1796232352.810652,
+      "elapsed": 73.2684850692749,
+      "file": "000408.jpg"
+    },
+    {
+      "timestamp": 1796232352.827319,
+      "elapsed": 73.28515195846558,
+      "file": "000409.jpg"
+    },
+    {
+      "timestamp": 1796232352.893983,
+      "elapsed": 73.35181593894958,
+      "file": "000410.jpg"
+    },
+    {
+      "timestamp": 1796232352.86065,
+      "elapsed": 73.31848311424255,
+      "file": "000411.jpg"
+    },
+    {
+      "timestamp": 1796232352.927315,
+      "elapsed": 73.38514804840088,
+      "file": "000412.jpg"
+    },
+    {
+      "timestamp": 1796232352.94398,
+      "elapsed": 73.40181303024292,
+      "file": "000413.jpg"
+    },
+    {
+      "timestamp": 1796232353.010645,
+      "elapsed": 73.46847796440125,
+      "file": "000414.jpg"
+    },
+    {
+      "timestamp": 1796232353.060643,
+      "elapsed": 73.5184760093689,
+      "file": "000415.jpg"
+    },
+    {
+      "timestamp": 1796232353.077309,
+      "elapsed": 73.53514194488525,
+      "file": "000416.jpg"
+    },
+    {
+      "timestamp": 1796232353.143973,
+      "elapsed": 73.60180616378784,
+      "file": "000417.jpg"
+    },
+    {
+      "timestamp": 1796232357.27714,
+      "elapsed": 77.73497295379639,
+      "file": "000418.jpg"
+    },
+    {
+      "timestamp": 1796232357.293807,
+      "elapsed": 77.75164008140564,
+      "file": "000419.jpg"
+    },
+    {
+      "timestamp": 1796232357.377136,
+      "elapsed": 77.83496904373169,
+      "file": "000420.jpg"
+    },
+    {
+      "timestamp": 1796232357.327139,
+      "elapsed": 77.78497195243835,
+      "file": "000421.jpg"
+    },
+    {
+      "timestamp": 1796232357.427134,
+      "elapsed": 77.88496708869934,
+      "file": "000422.jpg"
+    },
+    {
+      "timestamp": 1796232357.477133,
+      "elapsed": 77.93496608734131,
+      "file": "000423.jpg"
+    },
+    {
+      "timestamp": 1796232357.510464,
+      "elapsed": 77.9682970046997,
+      "file": "000424.jpg"
+    },
+    {
+      "timestamp": 1796232357.52713,
+      "elapsed": 77.98496294021606,
+      "file": "000425.jpg"
+    },
+    {
+      "timestamp": 1796232357.560462,
+      "elapsed": 78.01829504966736,
+      "file": "000426.jpg"
+    },
+    {
+      "timestamp": 1796232357.61046,
+      "elapsed": 78.06829309463501,
+      "file": "000427.jpg"
+    },
+    {
+      "timestamp": 1796232357.627127,
+      "elapsed": 78.08495998382568,
+      "file": "000428.jpg"
+    },
+    {
+      "timestamp": 1796232357.677124,
+      "elapsed": 78.13495707511902,
+      "file": "000429.jpg"
+    },
+    {
+      "timestamp": 1796232357.693791,
+      "elapsed": 78.15162396430969,
+      "file": "000430.jpg"
+    },
+    {
+      "timestamp": 1796232357.743788,
+      "elapsed": 78.20162105560303,
+      "file": "000431.jpg"
+    },
+    {
+      "timestamp": 1796232357.760455,
+      "elapsed": 78.2182879447937,
+      "file": "000432.jpg"
+    },
+    {
+      "timestamp": 1796232357.810452,
+      "elapsed": 78.26828503608704,
+      "file": "000433.jpg"
+    },
+    {
+      "timestamp": 1796232357.86045,
+      "elapsed": 78.31828308105469,
+      "file": "000434.jpg"
+    },
+    {
+      "timestamp": 1796232357.910449,
+      "elapsed": 78.36828207969666,
+      "file": "000435.jpg"
+    },
+    {
+      "timestamp": 1796232357.927115,
+      "elapsed": 78.38494801521301,
+      "file": "000436.jpg"
+    },
+    {
+      "timestamp": 1796232357.977112,
+      "elapsed": 78.43494510650635,
+      "file": "000437.jpg"
+    },
+    {
+      "timestamp": 1796232357.993778,
+      "elapsed": 78.4516110420227,
+      "file": "000438.jpg"
+    },
+    {
+      "timestamp": 1796232358.043776,
+      "elapsed": 78.50160908699036,
+      "file": "000439.jpg"
+    },
+    {
+      "timestamp": 1796232358.077109,
+      "elapsed": 78.53494215011597,
+      "file": "000440.jpg"
+    },
+    {
+      "timestamp": 1796232358.127106,
+      "elapsed": 78.58493900299072,
+      "file": "000441.jpg"
+    },
+    {
+      "timestamp": 1796232358.143772,
+      "elapsed": 78.60160493850708,
+      "file": "000442.jpg"
+    },
+    {
+      "timestamp": 1796232358.177104,
+      "elapsed": 78.63493704795837,
+      "file": "000443.jpg"
+    },
+    {
+      "timestamp": 1796232358.210436,
+      "elapsed": 78.66826915740967,
+      "file": "000444.jpg"
+    },
+    {
+      "timestamp": 1796232358.160439,
+      "elapsed": 78.61827206611633,
+      "file": "000445.jpg"
+    },
+    {
+      "timestamp": 1796232358.260434,
+      "elapsed": 78.71826696395874,
+      "file": "000446.jpg"
+    },
+    {
+      "timestamp": 1796232358.310432,
+      "elapsed": 78.76826500892639,
+      "file": "000447.jpg"
+    },
+    {
+      "timestamp": 1796232358.327099,
+      "elapsed": 78.78493213653564,
+      "file": "000448.jpg"
+    },
+    {
+      "timestamp": 1796232358.427094,
+      "elapsed": 78.88492703437805,
+      "file": "000449.jpg"
+    },
+    {
+      "timestamp": 1796232358.460426,
+      "elapsed": 78.91825914382935,
+      "file": "000450.jpg"
+    },
+    {
+      "timestamp": 1796232358.493758,
+      "elapsed": 78.95159101486206,
+      "file": "000451.jpg"
+    },
+    {
+      "timestamp": 1796232358.510425,
+      "elapsed": 78.96825814247131,
+      "file": "000452.jpg"
+    },
+    {
+      "timestamp": 1796232358.577088,
+      "elapsed": 79.034921169281,
+      "file": "000453.jpg"
+    },
+    {
+      "timestamp": 1796232358.593754,
+      "elapsed": 79.05158710479736,
+      "file": "000454.jpg"
+    },
+    {
+      "timestamp": 1796232358.61042,
+      "elapsed": 79.06825304031372,
+      "file": "000455.jpg"
+    },
+    {
+      "timestamp": 1796232361.343644,
+      "elapsed": 81.80147695541382,
+      "file": "000456.jpg"
+    },
+    {
+      "timestamp": 1796232361.393642,
+      "elapsed": 81.85147500038147,
+      "file": "000457.jpg"
+    },
+    {
+      "timestamp": 1796232361.410309,
+      "elapsed": 81.86814212799072,
+      "file": "000458.jpg"
+    },
+    {
+      "timestamp": 1796232361.460306,
+      "elapsed": 81.91813898086548,
+      "file": "000459.jpg"
+    },
+    {
+      "timestamp": 1796232361.510304,
+      "elapsed": 81.96813702583313,
+      "file": "000460.jpg"
+    },
+    {
+      "timestamp": 1796232361.560302,
+      "elapsed": 82.01813507080078,
+      "file": "000461.jpg"
+    },
+    {
+      "timestamp": 1796232361.626967,
+      "elapsed": 82.0848000049591,
+      "file": "000462.jpg"
+    },
+    {
+      "timestamp": 1796232361.676964,
+      "elapsed": 82.13479709625244,
+      "file": "000463.jpg"
+    },
+    {
+      "timestamp": 1796232361.810292,
+      "elapsed": 82.26812505722046,
+      "file": "000464.jpg"
+    },
+    {
+      "timestamp": 1796232361.843625,
+      "elapsed": 82.30145812034607,
+      "file": "000465.jpg"
+    },
+    {
+      "timestamp": 1796232361.876956,
+      "elapsed": 82.33478903770447,
+      "file": "000466.jpg"
+    },
+    {
+      "timestamp": 1796232361.893623,
+      "elapsed": 82.35145616531372,
+      "file": "000467.jpg"
+    },
+    {
+      "timestamp": 1796232361.926954,
+      "elapsed": 82.38478708267212,
+      "file": "000468.jpg"
+    },
+    {
+      "timestamp": 1796232361.976952,
+      "elapsed": 82.43478512763977,
+      "file": "000469.jpg"
+    },
+    {
+      "timestamp": 1796232362.010284,
+      "elapsed": 82.46811699867249,
+      "file": "000470.jpg"
+    },
+    {
+      "timestamp": 1796232362.076948,
+      "elapsed": 82.5347809791565,
+      "file": "000471.jpg"
+    },
+    {
+      "timestamp": 1796232362.110281,
+      "elapsed": 82.5681140422821,
+      "file": "000472.jpg"
+    },
+    {
+      "timestamp": 1796232362.160278,
+      "elapsed": 82.61811113357544,
+      "file": "000473.jpg"
+    },
+    {
+      "timestamp": 1796232362.19361,
+      "elapsed": 82.65144300460815,
+      "file": "000474.jpg"
+    },
+    {
+      "timestamp": 1796232362.226942,
+      "elapsed": 82.68477511405945,
+      "file": "000475.jpg"
+    },
+    {
+      "timestamp": 1796232362.260274,
+      "elapsed": 82.71810698509216,
+      "file": "000476.jpg"
+    },
+    {
+      "timestamp": 1796232362.27694,
+      "elapsed": 82.7347731590271,
+      "file": "000477.jpg"
+    },
+    {
+      "timestamp": 1796232362.326938,
+      "elapsed": 82.78477096557617,
+      "file": "000478.jpg"
+    },
+    {
+      "timestamp": 1796232362.360271,
+      "elapsed": 82.81810402870178,
+      "file": "000479.jpg"
+    },
+    {
+      "timestamp": 1796232362.376936,
+      "elapsed": 82.83476901054382,
+      "file": "000480.jpg"
+    },
+    {
+      "timestamp": 1796232362.426934,
+      "elapsed": 82.88476705551147,
+      "file": "000481.jpg"
+    },
+    {
+      "timestamp": 1796232362.460267,
+      "elapsed": 82.91810011863708,
+      "file": "000482.jpg"
+    },
+    {
+      "timestamp": 1796232362.526931,
+      "elapsed": 82.9847640991211,
+      "file": "000483.jpg"
+    },
+    {
+      "timestamp": 1796232362.543596,
+      "elapsed": 83.00142908096313,
+      "file": "000484.jpg"
+    },
+    {
+      "timestamp": 1796232362.61026,
+      "elapsed": 83.06809306144714,
+      "file": "000485.jpg"
+    },
+    {
+      "timestamp": 1796232362.69359,
+      "elapsed": 83.15142297744751,
+      "file": "000486.jpg"
+    },
+    {
+      "timestamp": 1796232362.776921,
+      "elapsed": 83.23475408554077,
+      "file": "000487.jpg"
+    },
+    {
+      "timestamp": 1796232364.093534,
+      "elapsed": 84.55136704444885,
+      "file": "000488.jpg"
+    },
+    {
+      "timestamp": 1796232364.126867,
+      "elapsed": 84.58470010757446,
+      "file": "000489.jpg"
+    },
+    {
+      "timestamp": 1796232364.160198,
+      "elapsed": 84.61803102493286,
+      "file": "000490.jpg"
+    },
+    {
+      "timestamp": 1796232364.176864,
+      "elapsed": 84.63469696044922,
+      "file": "000491.jpg"
+    },
+    {
+      "timestamp": 1796232364.226862,
+      "elapsed": 84.68469500541687,
+      "file": "000492.jpg"
+    },
+    {
+      "timestamp": 1796232364.310192,
+      "elapsed": 84.76802515983582,
+      "file": "000493.jpg"
+    },
+    {
+      "timestamp": 1796232364.276861,
+      "elapsed": 84.73469400405884,
+      "file": "000494.jpg"
+    },
+    {
+      "timestamp": 1796232364.376857,
+      "elapsed": 84.83469009399414,
+      "file": "000495.jpg"
+    },
+    {
+      "timestamp": 1796232364.426854,
+      "elapsed": 84.8846869468689,
+      "file": "000496.jpg"
+    },
+    {
+      "timestamp": 1796232364.476852,
+      "elapsed": 84.93468499183655,
+      "file": "000497.jpg"
+    },
+    {
+      "timestamp": 1796232364.510185,
+      "elapsed": 84.96801805496216,
+      "file": "000498.jpg"
+    },
+    {
+      "timestamp": 1796232364.543516,
+      "elapsed": 85.00134897232056,
+      "file": "000499.jpg"
+    },
+    {
+      "timestamp": 1796232364.576848,
+      "elapsed": 85.03468108177185,
+      "file": "000500.jpg"
+    },
+    {
+      "timestamp": 1796232364.610181,
+      "elapsed": 85.06801414489746,
+      "file": "000501.jpg"
+    },
+    {
+      "timestamp": 1796232364.676844,
+      "elapsed": 85.13467693328857,
+      "file": "000502.jpg"
+    },
+    {
+      "timestamp": 1796232364.710177,
+      "elapsed": 85.16800999641418,
+      "file": "000503.jpg"
+    },
+    {
+      "timestamp": 1796232364.760175,
+      "elapsed": 85.21800804138184,
+      "file": "000504.jpg"
+    },
+    {
+      "timestamp": 1796232364.810172,
+      "elapsed": 85.26800513267517,
+      "file": "000505.jpg"
+    },
+    {
+      "timestamp": 1796232364.843504,
+      "elapsed": 85.30133700370789,
+      "file": "000506.jpg"
+    },
+    {
+      "timestamp": 1796232364.893502,
+      "elapsed": 85.35133504867554,
+      "file": "000507.jpg"
+    },
+    {
+      "timestamp": 1796232364.943501,
+      "elapsed": 85.4013340473175,
+      "file": "000508.jpg"
+    },
+    {
+      "timestamp": 1796232364.926835,
+      "elapsed": 85.38466811180115,
+      "file": "000509.jpg"
+    },
+    {
+      "timestamp": 1796232365.02683,
+      "elapsed": 85.48466300964355,
+      "file": "000510.jpg"
+    },
+    {
+      "timestamp": 1796232373.076508,
+      "elapsed": 93.53434109687805,
+      "file": "000511.jpg"
+    },
+    {
+      "timestamp": 1796232373.093174,
+      "elapsed": 93.55100703239441,
+      "file": "000512.jpg"
+    },
+    {
+      "timestamp": 1796232373.143172,
+      "elapsed": 93.60100507736206,
+      "file": "000513.jpg"
+    },
+    {
+      "timestamp": 1796232373.159839,
+      "elapsed": 93.61767196655273,
+      "file": "000514.jpg"
+    },
+    {
+      "timestamp": 1796232373.209836,
+      "elapsed": 93.66766905784607,
+      "file": "000515.jpg"
+    },
+    {
+      "timestamp": 1796232373.2765,
+      "elapsed": 93.73433303833008,
+      "file": "000516.jpg"
+    },
+    {
+      "timestamp": 1796232373.309832,
+      "elapsed": 93.76766514778137,
+      "file": "000517.jpg"
+    },
+    {
+      "timestamp": 1796232373.326498,
+      "elapsed": 93.78433108329773,
+      "file": "000518.jpg"
+    },
+    {
+      "timestamp": 1796232373.376496,
+      "elapsed": 93.83432912826538,
+      "file": "000519.jpg"
+    },
+    {
+      "timestamp": 1796232373.393162,
+      "elapsed": 93.85099506378174,
+      "file": "000520.jpg"
+    },
+    {
+      "timestamp": 1796232373.44316,
+      "elapsed": 93.90099310874939,
+      "file": "000521.jpg"
+    },
+    {
+      "timestamp": 1796232373.459826,
+      "elapsed": 93.91765904426575,
+      "file": "000522.jpg"
+    },
+    {
+      "timestamp": 1796232373.493158,
+      "elapsed": 93.95099115371704,
+      "file": "000523.jpg"
+    },
+    {
+      "timestamp": 1796232373.543156,
+      "elapsed": 94.00098896026611,
+      "file": "000524.jpg"
+    },
+    {
+      "timestamp": 1796232373.559822,
+      "elapsed": 94.01765513420105,
+      "file": "000525.jpg"
+    },
+    {
+      "timestamp": 1796232373.609821,
+      "elapsed": 94.06765413284302,
+      "file": "000526.jpg"
+    },
+    {
+      "timestamp": 1796232373.626486,
+      "elapsed": 94.08431911468506,
+      "file": "000527.jpg"
+    },
+    {
+      "timestamp": 1796232373.659818,
+      "elapsed": 94.11765098571777,
+      "file": "000528.jpg"
+    },
+    {
+      "timestamp": 1796232373.69315,
+      "elapsed": 94.15098309516907,
+      "file": "000529.jpg"
+    },
+    {
+      "timestamp": 1796232373.709816,
+      "elapsed": 94.16764903068542,
+      "file": "000530.jpg"
+    },
+    {
+      "timestamp": 1796232373.759814,
+      "elapsed": 94.21764707565308,
+      "file": "000531.jpg"
+    },
+    {
+      "timestamp": 1796232373.77648,
+      "elapsed": 94.23431301116943,
+      "file": "000532.jpg"
+    },
+    {
+      "timestamp": 1796232373.826478,
+      "elapsed": 94.28431105613708,
+      "file": "000533.jpg"
+    },
+    {
+      "timestamp": 1796232373.843144,
+      "elapsed": 94.30097699165344,
+      "file": "000534.jpg"
+    },
+    {
+      "timestamp": 1796232373.876476,
+      "elapsed": 94.33430910110474,
+      "file": "000535.jpg"
+    },
+    {
+      "timestamp": 1796232373.893142,
+      "elapsed": 94.3509750366211,
+      "file": "000536.jpg"
+    },
+    {
+      "timestamp": 1796232373.909808,
+      "elapsed": 94.36764097213745,
+      "file": "000537.jpg"
+    },
+    {
+      "timestamp": 1796232373.943141,
+      "elapsed": 94.40097403526306,
+      "file": "000538.jpg"
+    },
+    {
+      "timestamp": 1796232373.976472,
+      "elapsed": 94.43430495262146,
+      "file": "000539.jpg"
+    },
+    {
+      "timestamp": 1796232373.993139,
+      "elapsed": 94.45097208023071,
+      "file": "000540.jpg"
+    },
+    {
+      "timestamp": 1796232374.076468,
+      "elapsed": 94.53430104255676,
+      "file": "000541.jpg"
+    },
+    {
+      "timestamp": 1796232374.126467,
+      "elapsed": 94.58430004119873,
+      "file": "000542.jpg"
+    },
+    {
+      "timestamp": 1796232374.209797,
+      "elapsed": 94.6676299571991,
+      "file": "000543.jpg"
+    },
+    {
+      "timestamp": 1796232374.243128,
+      "elapsed": 94.70096111297607,
+      "file": "000544.jpg"
+    },
+    {
+      "timestamp": 1796232374.259795,
+      "elapsed": 94.71762800216675,
+      "file": "000545.jpg"
+    },
+    {
+      "timestamp": 1796232374.326458,
+      "elapsed": 94.78429102897644,
+      "file": "000546.jpg"
+    },
+    {
+      "timestamp": 1796232374.343125,
+      "elapsed": 94.8009581565857,
+      "file": "000547.jpg"
+    },
+    {
+      "timestamp": 1796232374.376456,
+      "elapsed": 94.83428907394409,
+      "file": "000548.jpg"
+    },
+    {
+      "timestamp": 1796232374.909768,
+      "elapsed": 95.36760115623474,
+      "file": "000549.jpg"
+    },
+    {
+      "timestamp": 1796232374.926435,
+      "elapsed": 95.38426804542542,
+      "file": "000550.jpg"
+    },
+    {
+      "timestamp": 1796232374.976432,
+      "elapsed": 95.43426513671875,
+      "file": "000551.jpg"
+    },
+    {
+      "timestamp": 1796232375.009765,
+      "elapsed": 95.46759796142578,
+      "file": "000552.jpg"
+    },
+    {
+      "timestamp": 1796232375.02643,
+      "elapsed": 95.48426294326782,
+      "file": "000553.jpg"
+    },
+    {
+      "timestamp": 1796232375.076429,
+      "elapsed": 95.53426194190979,
+      "file": "000554.jpg"
+    },
+    {
+      "timestamp": 1796232375.10976,
+      "elapsed": 95.56759309768677,
+      "file": "000555.jpg"
+    },
+    {
+      "timestamp": 1796232375.143092,
+      "elapsed": 95.60092496871948,
+      "file": "000556.jpg"
+    },
+    {
+      "timestamp": 1796232375.176425,
+      "elapsed": 95.63425803184509,
+      "file": "000557.jpg"
+    },
+    {
+      "timestamp": 1796232375.226422,
+      "elapsed": 95.68425512313843,
+      "file": "000558.jpg"
+    },
+    {
+      "timestamp": 1796232375.27642,
+      "elapsed": 95.73425316810608,
+      "file": "000559.jpg"
+    },
+    {
+      "timestamp": 1796232375.309752,
+      "elapsed": 95.7675850391388,
+      "file": "000560.jpg"
+    },
+    {
+      "timestamp": 1796232375.326419,
+      "elapsed": 95.78425216674805,
+      "file": "000561.jpg"
+    },
+    {
+      "timestamp": 1796232375.376417,
+      "elapsed": 95.83424997329712,
+      "file": "000562.jpg"
+    },
+    {
+      "timestamp": 1796232375.409748,
+      "elapsed": 95.8675811290741,
+      "file": "000563.jpg"
+    },
+    {
+      "timestamp": 1796232375.459504,
+      "elapsed": 95.91733694076538,
+      "file": "000564.jpg"
+    },
+    {
+      "timestamp": 1796232375.476412,
+      "elapsed": 95.9342451095581,
+      "file": "000565.jpg"
+    },
+    {
+      "timestamp": 1796232375.52641,
+      "elapsed": 95.98424315452576,
+      "file": "000566.jpg"
+    },
+    {
+      "timestamp": 1796232375.559743,
+      "elapsed": 96.01757597923279,
+      "file": "000567.jpg"
+    },
+    {
+      "timestamp": 1796232375.60974,
+      "elapsed": 96.06757307052612,
+      "file": "000568.jpg"
+    },
+    {
+      "timestamp": 1796232375.659739,
+      "elapsed": 96.11757206916809,
+      "file": "000569.jpg"
+    },
+    {
+      "timestamp": 1796232375.676404,
+      "elapsed": 96.13423705101013,
+      "file": "000570.jpg"
+    },
+    {
+      "timestamp": 1796232375.726402,
+      "elapsed": 96.18423509597778,
+      "file": "000571.jpg"
+    },
+    {
+      "timestamp": 1796232375.759735,
+      "elapsed": 96.2175681591034,
+      "file": "000572.jpg"
+    },
+    {
+      "timestamp": 1796232383.44276,
+      "elapsed": 103.90059304237366,
+      "file": "000573.jpg"
+    },
+    {
+      "timestamp": 1796232383.476093,
+      "elapsed": 103.93392610549927,
+      "file": "000574.jpg"
+    },
+    {
+      "timestamp": 1796232383.509425,
+      "elapsed": 103.96725797653198,
+      "file": "000575.jpg"
+    },
+    {
+      "timestamp": 1796232383.559423,
+      "elapsed": 104.01725602149963,
+      "file": "000576.jpg"
+    },
+    {
+      "timestamp": 1796232383.592755,
+      "elapsed": 104.05058813095093,
+      "file": "000577.jpg"
+    },
+    {
+      "timestamp": 1796232383.626087,
+      "elapsed": 104.08392000198364,
+      "file": "000578.jpg"
+    },
+    {
+      "timestamp": 1796232383.676084,
+      "elapsed": 104.13391709327698,
+      "file": "000579.jpg"
+    },
+    {
+      "timestamp": 1796232383.709416,
+      "elapsed": 104.16724896430969,
+      "file": "000580.jpg"
+    },
+    {
+      "timestamp": 1796232383.742748,
+      "elapsed": 104.20058107376099,
+      "file": "000581.jpg"
+    },
+    {
+      "timestamp": 1796232383.809412,
+      "elapsed": 104.267245054245,
+      "file": "000582.jpg"
+    },
+    {
+      "timestamp": 1796232383.842745,
+      "elapsed": 104.3005781173706,
+      "file": "000583.jpg"
+    },
+    {
+      "timestamp": 1796232383.876077,
+      "elapsed": 104.33390998840332,
+      "file": "000584.jpg"
+    },
+    {
+      "timestamp": 1796232383.909408,
+      "elapsed": 104.3672411441803,
+      "file": "000585.jpg"
+    },
+    {
+      "timestamp": 1796232383.926074,
+      "elapsed": 104.38390707969666,
+      "file": "000586.jpg"
+    },
+    {
+      "timestamp": 1796232383.976073,
+      "elapsed": 104.43390607833862,
+      "file": "000587.jpg"
+    },
+    {
+      "timestamp": 1796232383.992739,
+      "elapsed": 104.45057201385498,
+      "file": "000588.jpg"
+    },
+    {
+      "timestamp": 1796232384.02607,
+      "elapsed": 104.48390316963196,
+      "file": "000589.jpg"
+    },
+    {
+      "timestamp": 1796232384.076069,
+      "elapsed": 104.53390216827393,
+      "file": "000590.jpg"
+    },
+    {
+      "timestamp": 1796232384.126067,
+      "elapsed": 104.583899974823,
+      "file": "000591.jpg"
+    },
+    {
+      "timestamp": 1796232384.176064,
+      "elapsed": 104.63389706611633,
+      "file": "000592.jpg"
+    },
+    {
+      "timestamp": 1796232384.226062,
+      "elapsed": 104.68389511108398,
+      "file": "000593.jpg"
+    },
+    {
+      "timestamp": 1796232384.242729,
+      "elapsed": 104.70056200027466,
+      "file": "000594.jpg"
+    },
+    {
+      "timestamp": 1796232384.292726,
+      "elapsed": 104.750559091568,
+      "file": "000595.jpg"
+    },
+    {
+      "timestamp": 1796232384.326058,
+      "elapsed": 104.78389096260071,
+      "file": "000596.jpg"
+    },
+    {
+      "timestamp": 1796232384.342724,
+      "elapsed": 104.80055713653564,
+      "file": "000597.jpg"
+    },
+    {
+      "timestamp": 1796232384.35939,
+      "elapsed": 104.817223072052,
+      "file": "000598.jpg"
+    },
+    {
+      "timestamp": 1796232384.44272,
+      "elapsed": 104.90055298805237,
+      "file": "000599.jpg"
+    },
+    {
+      "timestamp": 1796232384.476052,
+      "elapsed": 104.93388509750366,
+      "file": "000600.jpg"
+    },
+    {
+      "timestamp": 1796232384.492718,
+      "elapsed": 104.95055103302002,
+      "file": "000601.jpg"
+    },
+    {
+      "timestamp": 1796232384.52605,
+      "elapsed": 104.98388314247131,
+      "file": "000602.jpg"
+    },
+    {
+      "timestamp": 1796232384.592714,
+      "elapsed": 105.05054712295532,
+      "file": "000603.jpg"
+    },
+    {
+      "timestamp": 1796232384.642712,
+      "elapsed": 105.10054516792297,
+      "file": "000604.jpg"
+    },
+    {
+      "timestamp": 1796232384.709377,
+      "elapsed": 105.1672101020813,
+      "file": "000605.jpg"
+    },
+    {
+      "timestamp": 1796232384.742708,
+      "elapsed": 105.2005410194397,
+      "file": "000606.jpg"
+    },
+    {
+      "timestamp": 1796232384.759374,
+      "elapsed": 105.21720695495605,
+      "file": "000607.jpg"
+    },
+    {
+      "timestamp": 1796232384.792707,
+      "elapsed": 105.25054001808167,
+      "file": "000608.jpg"
+    },
+    {
+      "timestamp": 1796232384.826039,
+      "elapsed": 105.28387212753296,
+      "file": "000609.jpg"
+    },
+    {
+      "timestamp": 1796232384.876036,
+      "elapsed": 105.33386898040771,
+      "file": "000610.jpg"
+    },
+    {
+      "timestamp": 1796232384.909369,
+      "elapsed": 105.36720204353333,
+      "file": "000611.jpg"
+    },
+    {
+      "timestamp": 1796232384.842705,
+      "elapsed": 105.30053806304932,
+      "file": "000612.jpg"
+    },
+    {
+      "timestamp": 1796232384.926034,
+      "elapsed": 105.38386702537537,
+      "file": "000613.jpg"
+    },
+    {
+      "timestamp": 1796232384.959366,
+      "elapsed": 105.41719913482666,
+      "file": "000614.jpg"
+    },
+    {
+      "timestamp": 1796232384.992699,
+      "elapsed": 105.45053195953369,
+      "file": "000615.jpg"
+    },
+    {
+      "timestamp": 1796232385.592675,
+      "elapsed": 106.05050802230835,
+      "file": "000616.jpg"
+    },
+    {
+      "timestamp": 1796232385.676005,
+      "elapsed": 106.13383793830872,
+      "file": "000617.jpg"
+    },
+    {
+      "timestamp": 1796232385.742669,
+      "elapsed": 106.2005021572113,
+      "file": "000618.jpg"
+    },
+    {
+      "timestamp": 1796232385.776,
+      "elapsed": 106.2338330745697,
+      "file": "000619.jpg"
+    },
+    {
+      "timestamp": 1796232385.825998,
+      "elapsed": 106.28383111953735,
+      "file": "000620.jpg"
+    },
+    {
+      "timestamp": 1796232385.875997,
+      "elapsed": 106.33383011817932,
+      "file": "000621.jpg"
+    },
+    {
+      "timestamp": 1796232385.859331,
+      "elapsed": 106.31716394424438,
+      "file": "000622.jpg"
+    },
+    {
+      "timestamp": 1796232385.909328,
+      "elapsed": 106.36716103553772,
+      "file": "000623.jpg"
+    },
+    {
+      "timestamp": 1796232385.925994,
+      "elapsed": 106.38382697105408,
+      "file": "000624.jpg"
+    },
+    {
+      "timestamp": 1796232385.975992,
+      "elapsed": 106.43382501602173,
+      "file": "000625.jpg"
+    },
+    {
+      "timestamp": 1796232386.009324,
+      "elapsed": 106.46715712547302,
+      "file": "000626.jpg"
+    },
+    {
+      "timestamp": 1796232386.042656,
+      "elapsed": 106.50048899650574,
+      "file": "000627.jpg"
+    },
+    {
+      "timestamp": 1796232386.075989,
+      "elapsed": 106.53382205963135,
+      "file": "000628.jpg"
+    },
+    {
+      "timestamp": 1796232386.125986,
+      "elapsed": 106.58381915092468,
+      "file": "000629.jpg"
+    },
+    {
+      "timestamp": 1796232386.175985,
+      "elapsed": 106.63381814956665,
+      "file": "000630.jpg"
+    },
+    {
+      "timestamp": 1796232386.309312,
+      "elapsed": 106.76714515686035,
+      "file": "000631.jpg"
+    },
+    {
+      "timestamp": 1796232390.625806,
+      "elapsed": 111.08363914489746,
+      "file": "000632.jpg"
+    },
+    {
+      "timestamp": 1796232390.659138,
+      "elapsed": 111.11697101593018,
+      "file": "000633.jpg"
+    },
+    {
+      "timestamp": 1796232390.69247,
+      "elapsed": 111.15030312538147,
+      "file": "000634.jpg"
+    },
+    {
+      "timestamp": 1796232390.725802,
+      "elapsed": 111.18363499641418,
+      "file": "000635.jpg"
+    },
+    {
+      "timestamp": 1796232390.759135,
+      "elapsed": 111.2169680595398,
+      "file": "000636.jpg"
+    },
+    {
+      "timestamp": 1796232390.792466,
+      "elapsed": 111.2502989768982,
+      "file": "000637.jpg"
+    },
+    {
+      "timestamp": 1796232390.809132,
+      "elapsed": 111.26696515083313,
+      "file": "000638.jpg"
+    },
+    {
+      "timestamp": 1796232390.842464,
+      "elapsed": 111.30029702186584,
+      "file": "000639.jpg"
+    },
+    {
+      "timestamp": 1796232390.909128,
+      "elapsed": 111.36696100234985,
+      "file": "000640.jpg"
+    },
+    {
+      "timestamp": 1796232390.942461,
+      "elapsed": 111.40029406547546,
+      "file": "000641.jpg"
+    },
+    {
+      "timestamp": 1796232390.975792,
+      "elapsed": 111.43362498283386,
+      "file": "000642.jpg"
+    },
+    {
+      "timestamp": 1796232391.02579,
+      "elapsed": 111.48362302780151,
+      "file": "000643.jpg"
+    },
+    {
+      "timestamp": 1796232391.042456,
+      "elapsed": 111.50028896331787,
+      "file": "000644.jpg"
+    },
+    {
+      "timestamp": 1796232391.075788,
+      "elapsed": 111.53362107276917,
+      "file": "000645.jpg"
+    },
+    {
+      "timestamp": 1796232391.10912,
+      "elapsed": 111.56695294380188,
+      "file": "000646.jpg"
+    },
+    {
+      "timestamp": 1796232391.159118,
+      "elapsed": 111.61695098876953,
+      "file": "000647.jpg"
+    },
+    {
+      "timestamp": 1796232391.175784,
+      "elapsed": 111.63361716270447,
+      "file": "000648.jpg"
+    },
+    {
+      "timestamp": 1796232391.225782,
+      "elapsed": 111.68361496925354,
+      "file": "000649.jpg"
+    },
+    {
+      "timestamp": 1796232391.275781,
+      "elapsed": 111.73361396789551,
+      "file": "000650.jpg"
+    },
+    {
+      "timestamp": 1796232391.309112,
+      "elapsed": 111.76694512367249,
+      "file": "000651.jpg"
+    },
+    {
+      "timestamp": 1796232391.342444,
+      "elapsed": 111.8002769947052,
+      "file": "000652.jpg"
+    },
+    {
+      "timestamp": 1796232391.375776,
+      "elapsed": 111.8336091041565,
+      "file": "000653.jpg"
+    },
+    {
+      "timestamp": 1796232391.392442,
+      "elapsed": 111.85027503967285,
+      "file": "000654.jpg"
+    },
+    {
+      "timestamp": 1796232391.425774,
+      "elapsed": 111.88360714912415,
+      "file": "000655.jpg"
+    },
+    {
+      "timestamp": 1796232391.475772,
+      "elapsed": 111.93360495567322,
+      "file": "000656.jpg"
+    },
+    {
+      "timestamp": 1796232391.492438,
+      "elapsed": 111.95027112960815,
+      "file": "000657.jpg"
+    },
+    {
+      "timestamp": 1796232391.509104,
+      "elapsed": 111.96693706512451,
+      "file": "000658.jpg"
+    },
+    {
+      "timestamp": 1796232391.575768,
+      "elapsed": 112.03360104560852,
+      "file": "000659.jpg"
+    },
+    {
+      "timestamp": 1796232391.542436,
+      "elapsed": 112.00026893615723,
+      "file": "000660.jpg"
+    },
+    {
+      "timestamp": 1796232391.625766,
+      "elapsed": 112.08359909057617,
+      "file": "000661.jpg"
+    },
+    {
+      "timestamp": 1796232391.659099,
+      "elapsed": 112.11693215370178,
+      "file": "000662.jpg"
+    },
+    {
+      "timestamp": 1796232391.692431,
+      "elapsed": 112.1502640247345,
+      "file": "000663.jpg"
+    },
+    {
+      "timestamp": 1796232391.725762,
+      "elapsed": 112.1835949420929,
+      "file": "000664.jpg"
+    },
+    {
+      "timestamp": 1796232391.792427,
+      "elapsed": 112.2502601146698,
+      "file": "000665.jpg"
+    },
+    {
+      "timestamp": 1796232391.825759,
+      "elapsed": 112.28359198570251,
+      "file": "000666.jpg"
+    },
+    {
+      "timestamp": 1796232391.859091,
+      "elapsed": 112.31692409515381,
+      "file": "000667.jpg"
+    },
+    {
+      "timestamp": 1796232391.892422,
+      "elapsed": 112.3502550125122,
+      "file": "000668.jpg"
+    },
+    {
+      "timestamp": 1796232391.925754,
+      "elapsed": 112.3835871219635,
+      "file": "000669.jpg"
+    },
+    {
+      "timestamp": 1796232391.94242,
+      "elapsed": 112.40025305747986,
+      "file": "000670.jpg"
+    },
+    {
+      "timestamp": 1796232391.975752,
+      "elapsed": 112.43358516693115,
+      "file": "000671.jpg"
+    },
+    {
+      "timestamp": 1796232392.009084,
+      "elapsed": 112.46691703796387,
+      "file": "000672.jpg"
+    },
+    {
+      "timestamp": 1796232392.02575,
+      "elapsed": 112.48358297348022,
+      "file": "000673.jpg"
+    },
+    {
+      "timestamp": 1796232392.059082,
+      "elapsed": 112.51691508293152,
+      "file": "000674.jpg"
+    },
+    {
+      "timestamp": 1796232392.092415,
+      "elapsed": 112.55024814605713,
+      "file": "000675.jpg"
+    },
+    {
+      "timestamp": 1796232392.159078,
+      "elapsed": 112.61691093444824,
+      "file": "000676.jpg"
+    },
+    {
+      "timestamp": 1796232392.125746,
+      "elapsed": 112.58357906341553,
+      "file": "000677.jpg"
+    },
+    {
+      "timestamp": 1796232392.142412,
+      "elapsed": 112.60024499893188,
+      "file": "000678.jpg"
+    },
+    {
+      "timestamp": 1796232392.175744,
+      "elapsed": 112.63357710838318,
+      "file": "000679.jpg"
+    },
+    {
+      "timestamp": 1796232392.242408,
+      "elapsed": 112.70024108886719,
+      "file": "000680.jpg"
+    },
+    {
+      "timestamp": 1796232392.275741,
+      "elapsed": 112.7335741519928,
+      "file": "000681.jpg"
+    },
+    {
+      "timestamp": 1796232392.259074,
+      "elapsed": 112.71690702438354,
+      "file": "000682.jpg"
+    },
+    {
+      "timestamp": 1796232392.309072,
+      "elapsed": 112.7669050693512,
+      "file": "000683.jpg"
+    },
+    {
+      "timestamp": 1796232392.342404,
+      "elapsed": 112.80023694038391,
+      "file": "000684.jpg"
+    },
+    {
+      "timestamp": 1796232392.375737,
+      "elapsed": 112.83357000350952,
+      "file": "000685.jpg"
+    },
+    {
+      "timestamp": 1796232392.392402,
+      "elapsed": 112.85023498535156,
+      "file": "000686.jpg"
+    },
+    {
+      "timestamp": 1796232392.409068,
+      "elapsed": 112.8669011592865,
+      "file": "000687.jpg"
+    },
+    {
+      "timestamp": 1796232392.459066,
+      "elapsed": 112.91689896583557,
+      "file": "000688.jpg"
+    },
+    {
+      "timestamp": 1796232392.492399,
+      "elapsed": 112.95023202896118,
+      "file": "000689.jpg"
+    },
+    {
+      "timestamp": 1796232392.52573,
+      "elapsed": 112.98356294631958,
+      "file": "000690.jpg"
+    },
+    {
+      "timestamp": 1796232392.475732,
+      "elapsed": 112.93356513977051,
+      "file": "000691.jpg"
+    },
+    {
+      "timestamp": 1796232392.542396,
+      "elapsed": 113.00022912025452,
+      "file": "000692.jpg"
+    },
+    {
+      "timestamp": 1796232392.559063,
+      "elapsed": 113.01689600944519,
+      "file": "000693.jpg"
+    },
+    {
+      "timestamp": 1796232392.575728,
+      "elapsed": 113.03356099128723,
+      "file": "000694.jpg"
+    },
+    {
+      "timestamp": 1796232392.609061,
+      "elapsed": 113.06689405441284,
+      "file": "000695.jpg"
+    },
+    {
+      "timestamp": 1796232392.642392,
+      "elapsed": 113.10022497177124,
+      "file": "000696.jpg"
+    },
+    {
+      "timestamp": 1796232392.675725,
+      "elapsed": 113.13355803489685,
+      "file": "000697.jpg"
+    },
+    {
+      "timestamp": 1796232394.225662,
+      "elapsed": 114.68349504470825,
+      "file": "000698.jpg"
+    },
+    {
+      "timestamp": 1796232394.242329,
+      "elapsed": 114.70016193389893,
+      "file": "000699.jpg"
+    },
+    {
+      "timestamp": 1796232394.292327,
+      "elapsed": 114.75015997886658,
+      "file": "000700.jpg"
+    },
+    {
+      "timestamp": 1796232394.325658,
+      "elapsed": 114.78349113464355,
+      "file": "000701.jpg"
+    },
+    {
+      "timestamp": 1796232394.375656,
+      "elapsed": 114.83348894119263,
+      "file": "000702.jpg"
+    },
+    {
+      "timestamp": 1796232394.392322,
+      "elapsed": 114.85015511512756,
+      "file": "000703.jpg"
+    },
+    {
+      "timestamp": 1796232394.44232,
+      "elapsed": 114.90015316009521,
+      "file": "000704.jpg"
+    },
+    {
+      "timestamp": 1796232394.475652,
+      "elapsed": 114.93348503112793,
+      "file": "000705.jpg"
+    },
+    {
+      "timestamp": 1796232394.508985,
+      "elapsed": 114.96681809425354,
+      "file": "000706.jpg"
+    },
+    {
+      "timestamp": 1796232394.52565,
+      "elapsed": 114.98348307609558,
+      "file": "000707.jpg"
+    },
+    {
+      "timestamp": 1796232394.575648,
+      "elapsed": 115.03348112106323,
+      "file": "000708.jpg"
+    },
+    {
+      "timestamp": 1796232394.625647,
+      "elapsed": 115.0834801197052,
+      "file": "000709.jpg"
+    },
+    {
+      "timestamp": 1796232394.642312,
+      "elapsed": 115.10014510154724,
+      "file": "000710.jpg"
+    },
+    {
+      "timestamp": 1796232394.69231,
+      "elapsed": 115.15014314651489,
+      "file": "000711.jpg"
+    },
+    {
+      "timestamp": 1796232394.725643,
+      "elapsed": 115.18347597122192,
+      "file": "000712.jpg"
+    },
+    {
+      "timestamp": 1796232394.758974,
+      "elapsed": 115.2168071269989,
+      "file": "000713.jpg"
+    },
+    {
+      "timestamp": 1796232394.808972,
+      "elapsed": 115.26680493354797,
+      "file": "000714.jpg"
+    },
+    {
+      "timestamp": 1796232394.892303,
+      "elapsed": 115.35013604164124,
+      "file": "000715.jpg"
+    },
+    {
+      "timestamp": 1796232394.85897,
+      "elapsed": 115.31680297851562,
+      "file": "000716.jpg"
+    },
+    {
+      "timestamp": 1796232394.958966,
+      "elapsed": 115.41679906845093,
+      "file": "000717.jpg"
+    },
+    {
+      "timestamp": 1796232395.025631,
+      "elapsed": 115.48346400260925,
+      "file": "000718.jpg"
+    },
+    {
+      "timestamp": 1796232395.092294,
+      "elapsed": 115.55012702941895,
+      "file": "000719.jpg"
+    },
+    {
+      "timestamp": 1796232395.142292,
+      "elapsed": 115.6001250743866,
+      "file": "000720.jpg"
+    },
+    {
+      "timestamp": 1796232397.975512,
+      "elapsed": 118.433345079422,
+      "file": "000721.jpg"
+    },
+    {
+      "timestamp": 1796232398.008844,
+      "elapsed": 118.46667695045471,
+      "file": "000722.jpg"
+    },
+    {
+      "timestamp": 1796232398.058842,
+      "elapsed": 118.51667499542236,
+      "file": "000723.jpg"
+    },
+    {
+      "timestamp": 1796232398.125506,
+      "elapsed": 118.58333897590637,
+      "file": "000724.jpg"
+    },
+    {
+      "timestamp": 1796232398.158839,
+      "elapsed": 118.61667203903198,
+      "file": "000725.jpg"
+    },
+    {
+      "timestamp": 1796232398.19217,
+      "elapsed": 118.65000295639038,
+      "file": "000726.jpg"
+    },
+    {
+      "timestamp": 1796232398.225502,
+      "elapsed": 118.68333506584167,
+      "file": "000727.jpg"
+    },
+    {
+      "timestamp": 1796232398.242168,
+      "elapsed": 118.70000100135803,
+      "file": "000728.jpg"
+    },
+    {
+      "timestamp": 1796232398.292166,
+      "elapsed": 118.74999904632568,
+      "file": "000729.jpg"
+    },
+    {
+      "timestamp": 1796232398.325498,
+      "elapsed": 118.78333115577698,
+      "file": "000730.jpg"
+    },
+    {
+      "timestamp": 1796232398.342164,
+      "elapsed": 118.79999709129333,
+      "file": "000731.jpg"
+    },
+    {
+      "timestamp": 1796232398.375496,
+      "elapsed": 118.83332896232605,
+      "file": "000732.jpg"
+    },
+    {
+      "timestamp": 1796232398.458827,
+      "elapsed": 118.91666007041931,
+      "file": "000733.jpg"
+    },
+    {
+      "timestamp": 1796232398.425494,
+      "elapsed": 118.8833270072937,
+      "file": "000734.jpg"
+    },
+    {
+      "timestamp": 1796232398.492158,
+      "elapsed": 118.94999098777771,
+      "file": "000735.jpg"
+    },
+    {
+      "timestamp": 1796232398.52549,
+      "elapsed": 118.983323097229,
+      "file": "000736.jpg"
+    },
+    {
+      "timestamp": 1796232398.558822,
+      "elapsed": 119.01665496826172,
+      "file": "000737.jpg"
+    },
+    {
+      "timestamp": 1796232398.608821,
+      "elapsed": 119.06665396690369,
+      "file": "000738.jpg"
+    },
+    {
+      "timestamp": 1796232398.625486,
+      "elapsed": 119.08331894874573,
+      "file": "000739.jpg"
+    },
+    {
+      "timestamp": 1796232398.658818,
+      "elapsed": 119.11665105819702,
+      "file": "000740.jpg"
+    },
+    {
+      "timestamp": 1796232398.69215,
+      "elapsed": 119.14998316764832,
+      "file": "000741.jpg"
+    },
+    {
+      "timestamp": 1796232398.742148,
+      "elapsed": 119.19998097419739,
+      "file": "000742.jpg"
+    },
+    {
+      "timestamp": 1796232398.758814,
+      "elapsed": 119.21664714813232,
+      "file": "000743.jpg"
+    },
+    {
+      "timestamp": 1796232398.792146,
+      "elapsed": 119.24997901916504,
+      "file": "000744.jpg"
+    },
+    {
+      "timestamp": 1796232402.308673,
+      "elapsed": 122.76650595664978,
+      "file": "000745.jpg"
+    },
+    {
+      "timestamp": 1796232402.342005,
+      "elapsed": 122.79983806610107,
+      "file": "000746.jpg"
+    },
+    {
+      "timestamp": 1796232402.358671,
+      "elapsed": 122.81650400161743,
+      "file": "000747.jpg"
+    },
+    {
+      "timestamp": 1796232402.375336,
+      "elapsed": 122.83316898345947,
+      "file": "000748.jpg"
+    },
+    {
+      "timestamp": 1796232402.408668,
+      "elapsed": 122.86650109291077,
+      "file": "000749.jpg"
+    },
+    {
+      "timestamp": 1796232402.425334,
+      "elapsed": 122.88316702842712,
+      "file": "000750.jpg"
+    },
+    {
+      "timestamp": 1796232402.475332,
+      "elapsed": 122.93316507339478,
+      "file": "000751.jpg"
+    },
+    {
+      "timestamp": 1796232402.558662,
+      "elapsed": 123.01649498939514,
+      "file": "000752.jpg"
+    },
+    {
+      "timestamp": 1796232402.591994,
+      "elapsed": 123.04982709884644,
+      "file": "000753.jpg"
+    },
+    {
+      "timestamp": 1796232402.60866,
+      "elapsed": 123.0664930343628,
+      "file": "000754.jpg"
+    },
+    {
+      "timestamp": 1796232402.641992,
+      "elapsed": 123.09982514381409,
+      "file": "000755.jpg"
+    },
+    {
+      "timestamp": 1796232402.708657,
+      "elapsed": 123.16649007797241,
+      "file": "000756.jpg"
+    },
+    {
+      "timestamp": 1796232402.675324,
+      "elapsed": 123.1331570148468,
+      "file": "000757.jpg"
+    },
+    {
+      "timestamp": 1796232402.791987,
+      "elapsed": 123.24981999397278,
+      "file": "000758.jpg"
+    },
+    {
+      "timestamp": 1796232402.891982,
+      "elapsed": 123.34981513023376,
+      "file": "000759.jpg"
+    },
+    {
+      "timestamp": 1796232402.908648,
+      "elapsed": 123.36648106575012,
+      "file": "000760.jpg"
+    },
+    {
+      "timestamp": 1796232402.94198,
+      "elapsed": 123.39981293678284,
+      "file": "000761.jpg"
+    },
+    {
+      "timestamp": 1796232402.991979,
+      "elapsed": 123.4498119354248,
+      "file": "000762.jpg"
+    },
+    {
+      "timestamp": 1796232403.041976,
+      "elapsed": 123.49980902671814,
+      "file": "000763.jpg"
+    },
+    {
+      "timestamp": 1796232403.10864,
+      "elapsed": 123.56647300720215,
+      "file": "000764.jpg"
+    },
+    {
+      "timestamp": 1796232403.141973,
+      "elapsed": 123.59980607032776,
+      "file": "000765.jpg"
+    },
+    {
+      "timestamp": 1796232403.175304,
+      "elapsed": 123.63313698768616,
+      "file": "000766.jpg"
+    },
+    {
+      "timestamp": 1796232403.208636,
+      "elapsed": 123.66646909713745,
+      "file": "000767.jpg"
+    },
+    {
+      "timestamp": 1796232403.241968,
+      "elapsed": 123.69980096817017,
+      "file": "000768.jpg"
+    },
+    {
+      "timestamp": 1796232403.291966,
+      "elapsed": 123.74979901313782,
+      "file": "000769.jpg"
+    },
+    {
+      "timestamp": 1796232403.791947,
+      "elapsed": 124.24977993965149,
+      "file": "000770.jpg"
+    },
+    {
+      "timestamp": 1796232403.808612,
+      "elapsed": 124.26644515991211,
+      "file": "000771.jpg"
+    },
+    {
+      "timestamp": 1796232403.858611,
+      "elapsed": 124.31644415855408,
+      "file": "000772.jpg"
+    },
+    {
+      "timestamp": 1796232403.891942,
+      "elapsed": 124.34977507591248,
+      "file": "000773.jpg"
+    },
+    {
+      "timestamp": 1796232403.908608,
+      "elapsed": 124.36644101142883,
+      "file": "000774.jpg"
+    },
+    {
+      "timestamp": 1796232403.958606,
+      "elapsed": 124.41643905639648,
+      "file": "000775.jpg"
+    },
+    {
+      "timestamp": 1796232403.975272,
+      "elapsed": 124.43310499191284,
+      "file": "000776.jpg"
+    },
+    {
+      "timestamp": 1796232404.02527,
+      "elapsed": 124.4831030368805,
+      "file": "000777.jpg"
+    },
+    {
+      "timestamp": 1796232404.075269,
+      "elapsed": 124.53310203552246,
+      "file": "000778.jpg"
+    },
+    {
+      "timestamp": 1796232404.125267,
+      "elapsed": 124.58310008049011,
+      "file": "000779.jpg"
+    },
+    {
+      "timestamp": 1796232404.141932,
+      "elapsed": 124.59976506233215,
+      "file": "000780.jpg"
+    },
+    {
+      "timestamp": 1796232404.19193,
+      "elapsed": 124.6497631072998,
+      "file": "000781.jpg"
+    },
+    {
+      "timestamp": 1796232404.208596,
+      "elapsed": 124.66642904281616,
+      "file": "000782.jpg"
+    },
+    {
+      "timestamp": 1796232404.258594,
+      "elapsed": 124.71642708778381,
+      "file": "000783.jpg"
+    },
+    {
+      "timestamp": 1796232404.291926,
+      "elapsed": 124.74975895881653,
+      "file": "000784.jpg"
+    },
+    {
+      "timestamp": 1796232404.308592,
+      "elapsed": 124.76642513275146,
+      "file": "000785.jpg"
+    },
+    {
+      "timestamp": 1796232404.35859,
+      "elapsed": 124.81642293930054,
+      "file": "000786.jpg"
+    },
+    {
+      "timestamp": 1796232404.375256,
+      "elapsed": 124.83308911323547,
+      "file": "000787.jpg"
+    },
+    {
+      "timestamp": 1796232404.408589,
+      "elapsed": 124.8664219379425,
+      "file": "000788.jpg"
+    },
+    {
+      "timestamp": 1796232404.44192,
+      "elapsed": 124.89975309371948,
+      "file": "000789.jpg"
+    },
+    {
+      "timestamp": 1796232404.458586,
+      "elapsed": 124.91641902923584,
+      "file": "000790.jpg"
+    },
+    {
+      "timestamp": 1796232404.491919,
+      "elapsed": 124.94975209236145,
+      "file": "000791.jpg"
+    },
+    {
+      "timestamp": 1796232404.541916,
+      "elapsed": 124.9997489452362,
+      "file": "000792.jpg"
+    },
+    {
+      "timestamp": 1796232404.575249,
+      "elapsed": 125.03308200836182,
+      "file": "000793.jpg"
+    },
+    {
+      "timestamp": 1796232409.058403,
+      "elapsed": 129.51623606681824,
+      "file": "000794.jpg"
+    },
+    {
+      "timestamp": 1796232409.091734,
+      "elapsed": 129.54956698417664,
+      "file": "000795.jpg"
+    },
+    {
+      "timestamp": 1796232409.141733,
+      "elapsed": 129.5995659828186,
+      "file": "000796.jpg"
+    },
+    {
+      "timestamp": 1796232409.158398,
+      "elapsed": 129.61623096466064,
+      "file": "000797.jpg"
+    },
+    {
+      "timestamp": 1796232409.208396,
+      "elapsed": 129.6662290096283,
+      "file": "000798.jpg"
+    },
+    {
+      "timestamp": 1796232409.258394,
+      "elapsed": 129.71622705459595,
+      "file": "000799.jpg"
+    },
+    {
+      "timestamp": 1796232409.291727,
+      "elapsed": 129.74956011772156,
+      "file": "000800.jpg"
+    },
+    {
+      "timestamp": 1796232409.325058,
+      "elapsed": 129.78289103507996,
+      "file": "000801.jpg"
+    },
+    {
+      "timestamp": 1796232409.358391,
+      "elapsed": 129.81622409820557,
+      "file": "000802.jpg"
+    },
+    {
+      "timestamp": 1796232409.391723,
+      "elapsed": 129.84955596923828,
+      "file": "000803.jpg"
+    },
+    {
+      "timestamp": 1796232409.44172,
+      "elapsed": 129.89955306053162,
+      "file": "000804.jpg"
+    },
+    {
+      "timestamp": 1796232409.475052,
+      "elapsed": 129.9328851699829,
+      "file": "000805.jpg"
+    },
+    {
+      "timestamp": 1796232409.491719,
+      "elapsed": 129.94955205917358,
+      "file": "000806.jpg"
+    },
+    {
+      "timestamp": 1796232409.541716,
+      "elapsed": 129.99954915046692,
+      "file": "000807.jpg"
+    },
+    {
+      "timestamp": 1796232409.558382,
+      "elapsed": 130.01621508598328,
+      "file": "000808.jpg"
+    },
+    {
+      "timestamp": 1796232409.60838,
+      "elapsed": 130.06621313095093,
+      "file": "000809.jpg"
+    },
+    {
+      "timestamp": 1796232409.625047,
+      "elapsed": 130.0828800201416,
+      "file": "000810.jpg"
+    },
+    {
+      "timestamp": 1796232409.691711,
+      "elapsed": 130.1495440006256,
+      "file": "000811.jpg"
+    },
+    {
+      "timestamp": 1796232409.725042,
+      "elapsed": 130.1828751564026,
+      "file": "000812.jpg"
+    },
+    {
+      "timestamp": 1796232409.775041,
+      "elapsed": 130.23287415504456,
+      "file": "000813.jpg"
+    },
+    {
+      "timestamp": 1796232409.841705,
+      "elapsed": 130.29953813552856,
+      "file": "000814.jpg"
+    },
+    {
+      "timestamp": 1796232409.808372,
+      "elapsed": 130.26620507240295,
+      "file": "000815.jpg"
+    },
+    {
+      "timestamp": 1796232409.875036,
+      "elapsed": 130.33286905288696,
+      "file": "000816.jpg"
+    },
+    {
+      "timestamp": 1796232409.925035,
+      "elapsed": 130.38286805152893,
+      "file": "000817.jpg"
+    },
+    {
+      "timestamp": 1796232421.857891,
+      "elapsed": 142.3157241344452,
+      "file": "000818.jpg"
+    },
+    {
+      "timestamp": 1796232421.891222,
+      "elapsed": 142.3490550518036,
+      "file": "000819.jpg"
+    },
+    {
+      "timestamp": 1796232421.924555,
+      "elapsed": 142.3823881149292,
+      "file": "000820.jpg"
+    },
+    {
+      "timestamp": 1796232421.94122,
+      "elapsed": 142.39905309677124,
+      "file": "000821.jpg"
+    },
+    {
+      "timestamp": 1796232421.974552,
+      "elapsed": 142.43238496780396,
+      "file": "000822.jpg"
+    },
+    {
+      "timestamp": 1796232422.007885,
+      "elapsed": 142.46571803092957,
+      "file": "000823.jpg"
+    },
+    {
+      "timestamp": 1796232422.041216,
+      "elapsed": 142.49904894828796,
+      "file": "000824.jpg"
+    },
+    {
+      "timestamp": 1796232422.057882,
+      "elapsed": 142.5157151222229,
+      "file": "000825.jpg"
+    },
+    {
+      "timestamp": 1796232422.091214,
+      "elapsed": 142.54904699325562,
+      "file": "000826.jpg"
+    },
+    {
+      "timestamp": 1796232422.141212,
+      "elapsed": 142.59904503822327,
+      "file": "000827.jpg"
+    },
+    {
+      "timestamp": 1796232422.19121,
+      "elapsed": 142.64904308319092,
+      "file": "000828.jpg"
+    },
+    {
+      "timestamp": 1796232422.207876,
+      "elapsed": 142.66570901870728,
+      "file": "000829.jpg"
+    },
+    {
+      "timestamp": 1796232422.241208,
+      "elapsed": 142.69904112815857,
+      "file": "000830.jpg"
+    },
+    {
+      "timestamp": 1796232422.291206,
+      "elapsed": 142.74903893470764,
+      "file": "000831.jpg"
+    },
+    {
+      "timestamp": 1796232422.307872,
+      "elapsed": 142.76570510864258,
+      "file": "000832.jpg"
+    },
+    {
+      "timestamp": 1796232422.341204,
+      "elapsed": 142.7990369796753,
+      "file": "000833.jpg"
+    },
+    {
+      "timestamp": 1796232422.374536,
+      "elapsed": 142.8323690891266,
+      "file": "000834.jpg"
+    },
+    {
+      "timestamp": 1796232422.391202,
+      "elapsed": 142.84903502464294,
+      "file": "000835.jpg"
+    },
+    {
+      "timestamp": 1796232422.4412,
+      "elapsed": 142.8990330696106,
+      "file": "000836.jpg"
+    },
+    {
+      "timestamp": 1796232422.457866,
+      "elapsed": 142.91569900512695,
+      "file": "000837.jpg"
+    },
+    {
+      "timestamp": 1796232422.507865,
+      "elapsed": 142.96569800376892,
+      "file": "000838.jpg"
+    },
+    {
+      "timestamp": 1796232422.52453,
+      "elapsed": 142.98236298561096,
+      "file": "000839.jpg"
+    },
+    {
+      "timestamp": 1796232422.557862,
+      "elapsed": 143.01569509506226,
+      "file": "000840.jpg"
+    },
+    {
+      "timestamp": 1796232422.607861,
+      "elapsed": 143.06569409370422,
+      "file": "000841.jpg"
+    },
+    {
+      "timestamp": 1796232422.624526,
+      "elapsed": 143.08235907554626,
+      "file": "000842.jpg"
+    },
+    {
+      "timestamp": 1796232422.657859,
+      "elapsed": 143.11569213867188,
+      "file": "000843.jpg"
+    },
+    {
+      "timestamp": 1796232422.674524,
+      "elapsed": 143.13235712051392,
+      "file": "000844.jpg"
+    },
+    {
+      "timestamp": 1796232422.724523,
+      "elapsed": 143.18235611915588,
+      "file": "000845.jpg"
+    },
+    {
+      "timestamp": 1796232422.757854,
+      "elapsed": 143.21568703651428,
+      "file": "000846.jpg"
+    },
+    {
+      "timestamp": 1796232422.807853,
+      "elapsed": 143.26568603515625,
+      "file": "000847.jpg"
+    },
+    {
+      "timestamp": 1796232422.857851,
+      "elapsed": 143.3156840801239,
+      "file": "000848.jpg"
+    },
+    {
+      "timestamp": 1796232422.874517,
+      "elapsed": 143.33235001564026,
+      "file": "000849.jpg"
+    },
+    {
+      "timestamp": 1796232422.907848,
+      "elapsed": 143.36568093299866,
+      "file": "000850.jpg"
+    },
+    {
+      "timestamp": 1796232422.94118,
+      "elapsed": 143.39901304244995,
+      "file": "000851.jpg"
+    },
+    {
+      "timestamp": 1796232422.974512,
+      "elapsed": 143.43234515190125,
+      "file": "000852.jpg"
+    },
+    {
+      "timestamp": 1796232423.007845,
+      "elapsed": 143.46567797660828,
+      "file": "000853.jpg"
+    },
+    {
+      "timestamp": 1796232423.02451,
+      "elapsed": 143.48234295845032,
+      "file": "000854.jpg"
+    },
+    {
+      "timestamp": 1796232423.057842,
+      "elapsed": 143.5156750679016,
+      "file": "000855.jpg"
+    },
+    {
+      "timestamp": 1796232423.124506,
+      "elapsed": 143.58233904838562,
+      "file": "000856.jpg"
+    },
+    {
+      "timestamp": 1796232423.091174,
+      "elapsed": 143.54900693893433,
+      "file": "000857.jpg"
+    },
+    {
+      "timestamp": 1796232423.157839,
+      "elapsed": 143.61567211151123,
+      "file": "000858.jpg"
+    },
+    {
+      "timestamp": 1796232423.19117,
+      "elapsed": 143.64900302886963,
+      "file": "000859.jpg"
+    },
+    {
+      "timestamp": 1796232423.224502,
+      "elapsed": 143.68233513832092,
+      "file": "000860.jpg"
+    },
+    {
+      "timestamp": 1796232423.241169,
+      "elapsed": 143.6990020275116,
+      "file": "000861.jpg"
+    },
+    {
+      "timestamp": 1796232423.307832,
+      "elapsed": 143.7656650543213,
+      "file": "000862.jpg"
+    },
+    {
+      "timestamp": 1796232423.274501,
+      "elapsed": 143.7323341369629,
+      "file": "000863.jpg"
+    },
+    {
+      "timestamp": 1796232423.424494,
+      "elapsed": 143.88232707977295,
+      "file": "000864.jpg"
+    },
+    {
+      "timestamp": 1796232423.457826,
+      "elapsed": 143.91565895080566,
+      "file": "000865.jpg"
+    },
+    {
+      "timestamp": 1796232423.541157,
+      "elapsed": 143.99899005889893,
+      "file": "000866.jpg"
+    },
+    {
+      "timestamp": 1796232423.574489,
+      "elapsed": 144.03232216835022,
+      "file": "000867.jpg"
+    },
+    {
+      "timestamp": 1796232423.591155,
+      "elapsed": 144.04898810386658,
+      "file": "000868.jpg"
+    },
+    {
+      "timestamp": 1796232423.60782,
+      "elapsed": 144.06565308570862,
+      "file": "000869.jpg"
+    },
+    {
+      "timestamp": 1796232423.641152,
+      "elapsed": 144.09898495674133,
+      "file": "000870.jpg"
+    },
+    {
+      "timestamp": 1796232423.724482,
+      "elapsed": 144.18231511116028,
+      "file": "000871.jpg"
+    },
+    {
+      "timestamp": 1796232423.791146,
+      "elapsed": 144.2489790916443,
+      "file": "000872.jpg"
+    },
+    {
+      "timestamp": 1796232423.824478,
+      "elapsed": 144.282310962677,
+      "file": "000873.jpg"
+    },
+    {
+      "timestamp": 1796232423.874477,
+      "elapsed": 144.33230996131897,
+      "file": "000874.jpg"
+    },
+    {
+      "timestamp": 1796232423.924474,
+      "elapsed": 144.3823070526123,
+      "file": "000875.jpg"
+    },
+    {
+      "timestamp": 1796232423.94114,
+      "elapsed": 144.39897298812866,
+      "file": "000876.jpg"
+    },
+    {
+      "timestamp": 1796232424.057802,
+      "elapsed": 144.51563501358032,
+      "file": "000877.jpg"
+    },
+    {
+      "timestamp": 1796232424.1078,
+      "elapsed": 144.56563305854797,
+      "file": "000878.jpg"
+    },
+    {
+      "timestamp": 1796232424.141132,
+      "elapsed": 144.59896516799927,
+      "file": "000879.jpg"
+    },
+    {
+      "timestamp": 1796232424.224462,
+      "elapsed": 144.68229508399963,
+      "file": "000880.jpg"
+    },
+    {
+      "timestamp": 1796232424.174464,
+      "elapsed": 144.63229703903198,
+      "file": "000881.jpg"
+    }
+  ],
+  "browser": "159.0.8154.6",
+  "errors": [],
+  "sources": {
+    "web/dist/index.html": "01dfc6e3c88f1dcb30affcd913e2f2598140a0c73324e84fa26bbf0a3afdaed4",
+    "web/dist/assets/index-DORsvVWx.js": "212ad711445e772851e6f33ddb09a9e85068de165d5712d75ababf0729b4f56a",
+    "web/dist/assets/index-EUMTAUWX.css": "40efbd1fc780f5e160f56648fa603362942b65bf7ecb9b0a1b570d6878e18dd9",
+    "web/src/App.tsx": "e881291d405ca0f4ac42e987ab0b966d28d42c3b0b85cabc0855e8614554e5ea",
+    "web/src/styles.css": "7da31c8fb95679ac1e13fb0f5f45a2b207eea1ece76090e71e668e3af6c4d0ae",
+    "web/src/components/FailureLab.tsx": "f211ad638045ac9fda795324dfc00c164239ead2608717a744eeec4256cb22f7",
+    "web/public/traces/golden-traces.json": "b38869b2e212450c7e193da3b8b4bcab38e706d1cf1ab7a5639fb62f18e59274",
+    "web/public/traces/source.json": "6c09e7420731ebdead23b4ffeaf08630caae75dfe51731e45e858f93e97d84c5",
+    "web/public/evidence/public-testnet.json": "06e6204663a29c4399f30b85cac6b44fc6002e517fe3423a30c88fa967cdd888",
+    "web/scripts/record-narrated-demo.mjs": "b0d44f5eb3c6fe933c98080f9790d601484abe52a9b44b5ee348fdd7a1d90006",
+    "web/scripts/render-narrated-demo.py": "e7b4a5adc1c82d5e27aeff515fe2dfc698e393cb1c27dd4ed752a45317f402b4",
+    "evidence/demo/narrated/storyboard.json": "e9efd8028e72db3e6fae9366abd3eaf98f75f8504c8c222d8dc0fa010e137311",
+    "evidence/demo/narrated/narration.json": "d36d94c67f263fb208bf02a21077100d1f72b6e449eb798a10d2a8a6b6db14d3",
+    "evidence/demo/narrated/audio/overview.mp3": "5aebc9e83d6a546bb7ba12fe877bb587712c43b3aac95368042d6e4c0d5de348",
+    "evidence/demo/narrated/audio/networks.mp3": "712357824b79cf4ff3ce159c4d4ea9c9ffcde89fba726d91ed6ee9b2fb7ef170",
+    "evidence/demo/narrated/audio/local-test.mp3": "86cb11e4b844f4127ca98a145e81133c0d0a6f908cbcfc42f847fb268d8080dd",
+    "evidence/demo/narrated/audio/missing-money.mp3": "9070a3adfb0a93f648792c7e9ef02acdb24fb90c041a3c3cf992eab620bcfa66",
+    "evidence/demo/narrated/audio/partial-payment.mp3": "7f3b5139a2ef599260a20876a71587979ad4050d2f45dbc48c62cbdc9c20dc60",
+    "evidence/demo/narrated/audio/debt-cleared.mp3": "7c1d8e1aa92cd18818d3ebefce9f30daa7f0c2850fcaaac0f43b3cf9bfa1c0b8",
+    "evidence/demo/narrated/audio/request.mp3": "4667100bbcf8810bd2938bb7921d24f2c66b82d1258bf3570ed22df85c22bdce",
+    "evidence/demo/narrated/audio/trading-resumes.mp3": "55fdc73368fdf7450f3bce78ec9c2ce008bd65dd7b768ee7d6211134af5fbb84",
+    "evidence/demo/narrated/audio/public-proof.mp3": "f17504be2a5ee81a5b0b894d8e2186a71b9423c31fcb73286afa26d5fae6f5c6",
+    "evidence/demo/narrated/audio/honest-timing.mp3": "ee60b0237f5e52f1d8ce459a60a42f2b822327bbb9a52b76a624fb77046c6e3f",
+    "evidence/demo/narrated/audio/closing.mp3": "6186986f5fced374a3b46ca9b9e899867e8b117b5e16de73834d1ce1125d18e5"
+  },
+  "voice": {
+    "name": "en-GB-RyanNeural",
+    "rate": "-8%",
+    "disclosure": "AI-generated narration; generic voice, no impersonation."
+  }
+}
