@@ -16,7 +16,7 @@ Inference from these sources: an engineer composing a financial action across ch
 
 ## Current project evidence
 
-[The integrator guide](../../docs/integrator-guide.md) links the actual origin, coordinator, book, shared payload and signing fixture. The useful local sequence is a 5 MockUSD deficit → partial cover → zero debt with short margin missing → margin repair → initial Reactive open request → successful destination open. It names the authorized reporter, fixed counterparties, token/math assumptions and one-time bindings that an engineer must replace or review.
+[The integrator guide](../../../docs/integrator-guide.md) links the actual origin, coordinator, book, shared payload and signing fixture. The useful local sequence is a 5 MockUSD deficit → partial cover → zero debt with short margin missing → margin repair → initial Reactive open request → successful destination open. It names the authorized reporter, fixed counterparties, token/math assumptions and one-time bindings that an engineer must replace or review.
 
 Fresh verification at `2026-12-02T20:36:31Z`:
 

@@ -1,0 +1,25 @@
+{
+  "retrievedAt": "2026-12-02",
+  "methods": {
+    "chainlink-defensive.txt": "agent-reach web path: Jina HTTP reader",
+    "reactive-economy.txt": "agent-reach web path: Jina HTTP reader",
+    "ibc-acknowledgements.md": "agent-reach dev path: gh api contents, base64 decoded"
+  },
+  "sources": [
+    {
+      "file": "chainlink-defensive.txt",
+      "url": "https://docs.chain.link/ccip/evm/tutorials/application-developers/programmable-token-transfers-defensive",
+      "sha256": "9cf4a397686e6c43363c6d096952a37b05c072cc7581d078ef7f3b54be76da91"
+    },
+    {
+      "file": "reactive-economy.txt",
+      "url": "https://dev.reactive.network/economy",
+      "sha256": "453c0d3bcf0ee87563cd374d6a9d32632d557dbc5b437294d2c6ea1e1996d4ec"
+    },
+    {
+      "file": "ibc-acknowledgements.md",
+      "url": "https://github.com/cosmos/ibc/blob/main/spec/core/ics-004-channel-and-packet-semantics/README.md",
+      "sha256": "dfe4a0a5f3310771e4217d0456a29b1d35247a000b410986e786f88be13f3a60"
+    }
+  ]
+}
