@@ -1,319 +1,190 @@
 # AFTERHOURS
 
-**Settle the old round. Then open the next.**
+**Finish the old round. Then start the next.**
 
-AFTERHOURS is a Reactive Omni Buildathon prototype for builders of cross-chain trading books.
-Sending a close request is not proof that the book settled. The next round waits for the
-destination's acknowledgement; unpaid deficit and insufficient margin block reopening.
-This is a one-pair, fixed-session ledger with an authorized reference fixture, not a live exchange feed.
+AFTERHOURS is a prototype for trading systems that run across blockchains. It keeps the next round closed until the previous round has settled, unpaid losses are covered, and both traders have enough money for the next trade.
 
-**Current source:** immutable settlement receipts and close-bound economic-readiness recovery are local
-extensions to the deployment linked below. The November public receipts demonstrate the earlier
-close/open route; they do not demonstrate these extensions. See [current recovery](docs/recovery-mechanism.md)
-and the [completion verification record](evidence/completion/verification.md) for reproducible checks.
+[Open the demo](https://afterhours-omni.surge.sh/) · [Watch the 2:34 walkthrough](https://afterhours-omni.surge.sh/demo/) · [Inspect the transactions](#public-testnet-evidence) · [Integrator guide](docs/integrator-guide.md)
 
-## Submission quick links
+[![AFTERHOURS overview showing the close instruction, Reactive coordination, and settlement confirmation across three test networks](web/public/demo/afterhours-demo-narrated-poster.jpg)](https://afterhours-omni.surge.sh/demo/)
 
-- **Contracts:** [ReferenceSession](https://sepolia.basescan.org/address/0x6D9ea9E5a932088eceC35F24917Bb21E60c6C9e0), [SessionContinuityReactive](https://lasna.reactscan.net/address/0x47ba1994186C66E5Dc291E0078e40a658baAa875), [SessionBook](https://sepolia.uniscan.xyz/address/0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5), and [MockUSD](https://sepolia.uniscan.xyz/address/0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d).
-- **Accepted evidence:** [execution report](evidence/live/20261125/paired-cutoff/execution-report.md), [measured JSON](evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json), and [deployment manifest](config/deployments.20261123.json).
-- **Source:** [https://github.com/tommycet/afterhours-reactive-omni](https://github.com/tommycet/afterhours-reactive-omni).
-- **Live application:** [independent Surge production demo](https://afterhours-omni.surge.sh/).
-- **Narrated demo:** [watch the 2:34 walkthrough](https://afterhours-omni.surge.sh/demo/) · [1080p MP4](https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4) · [transcript](evidence/demo/narrated/transcript.md) · [recording manifest](evidence/demo/recording-manifest-narrated.json).
-- **For protocol integrators:** [who this helps, existing interfaces, adaptation points and local checks](docs/integrator-guide.md).
-- **License:** [MIT License](LICENSE).
+**Project status:** built for the Reactive Omni Buildathon, using test tokens and an authorized source of test events. The November public transactions prove the earlier close/open workflow. The current immutable-receipt and recovery-readiness extensions are covered by local contract tests; those older transactions do not prove deployment of the extensions. See [release status](docs/submission-ready-2026-12-02.md).
 
-The current frontend, watch page, video, captions and transcript were published and independently
-byte-verified on December 2. The narrated MP4 supports seeking and no longer depends on a tunnel.
-See [submission readiness](docs/submission-ready-2026-12-02.md) for the release state and remaining
-owner inputs; [the earlier judging audit](docs/judging-audit-2026-12-02.md) records the checks before
-the permanent-hosting repair. The newer recovery mechanism still has local rather than public execution evidence.
+## Why this exists
 
-| Step | Chain | Accepted transaction |
-|---:|---|---|
-| Close 4 origin | Base Sepolia | [`0x07a9…59c8`](https://sepolia.basescan.org/tx/0x07a9f5d9c5df870bef8bb1674f957da51290663dc129d3e84561897f0b5559c8) |
-| Close Reactive request | Reactive Lasna | [`0x7560…d8b5`](https://lasna.reactscan.net/tx/0x756069f7033052f750b75f665f322318f37b90794fb6d04385a37fe29d77d8b5) |
-| Close acknowledgement | Unichain Sepolia | [`0x3e85…af73`](https://sepolia.uniscan.xyz/tx/0x3e853c6cada991e24423008ca9afd3b9467ec5716161e2ff4a75ef8e213faf73) |
-| Open 5 origin | Base Sepolia | [`0x70c0…b8b8`](https://sepolia.basescan.org/tx/0x70c01d80ca1725ec7127ee31623248af45c8972a47e6186773b9d4edbec4b8b8) |
-| Open Reactive request | Reactive Lasna | [`0x3134…f2b`](https://lasna.reactscan.net/tx/0x3134d7b242f11b8aa06ea81b8a9676bb845ec22b2f97859c93fbaf7ec3e1bf2b) |
-| Open acknowledgement | Unichain Sepolia | [`0x6b54…5334`](https://sepolia.uniscan.xyz/tx/0x6b54be055ffc9391656d516b1749ae20d570be3b94c511586538234b53bf5334) |
+Sending a request to close a trade does not mean the trade has settled. Across chains, messages can arrive late, arrive twice, or arrive in a different order. Starting another round too early can carry unpaid losses forward or leave a trade without enough funds behind it.
 
-## Ten-second thesis
+AFTERHOURS turns “are we ready to continue?” into an explicit contract workflow. It is intended for protocol engineers evaluating how to coordinate a financial session across chains.
 
-At the reference session boundary, two state machines must change in order:
+## How it works
 
-1. the old session's orders stop at a committed UTC cutoff and the matched pair settles;
-2. only after the destination acknowledges that settlement may the next session's basis
-   and orders become active.
+The current source separates instructions, coordination, and the trading book:
 
-A local timestamp cannot observe an unscheduled issuer event on another chain. A conventional event-watching service can implement a durable acknowledgement journal, but must operate that coordination itself. Reactive hosts the stateful cross-chain request/acknowledgement workflow on-chain. AFTERHOURS makes the
-pair's money exact at the accepted boundary, makes replay idempotent, and refuses to open the
-next epoch behind a missing or disputed close acknowledgement.
-
-## What makes this more than a relayer
-
-The contribution is a bounded application workflow, not a new messaging primitive:
-**close → destination economic acknowledgement → zero deficit → fresh margin → next open**.
-The contracts keep the accounting identity `longClaim + shortClaim + feeClaim = accountedEscrow + outstandingDeficit`
-through settlement and recovery. Origin parent lineage is verified separately; the destination does not compare parent-digest bytes.
-
-Generic acknowledgement is established prior art. [IBC](https://github.com/cosmos/ibc/blob/main/spec/core/ics-004-channel-and-packet-semantics/README.md)
-defines application acknowledgements; [Pact](https://github.com/PhiBao/pact) and
-[Bell](https://github.com/CryptoZephyr/bell) already coordinate multi-step settlement.
-AFTERHOURS focuses on what permits the *next financial session*: settled claims, debt coverage and margin readiness.
-A durable keeper could enforce the same workflow. Reactive hosts its event-driven journal on-chain; this is not proof of latency superiority or universal novelty.
-
-The current recovery path joins three separate facts: the exact prior close acknowledgement, the
-next-open record, and an unconflicted destination readiness revision bound to that close. A historical
-positive-deficit ACK remains positive after coverage; replay cannot replace it with today's balances.
-Readiness can schedule the first open request after repair without an owner call. Both owner resume
-and generic open retry obey the same readiness gate, so premature calls cannot consume the recovery
-budget. Destination checks still decide whether the callback may execute. Generic readiness triggers
-already exist in [Tidewater](https://github.com/Jean-Regis-M/tidewater); the bounded contribution is
-their composition with immutable financial close history, exact next-session identity and request limits.
-
-### Try to break the handoff
-
-Open `#failure-lab` in the local app. Pick a recorded Solidity test, move through its actions,
-jump to a blocked action, and inspect balances before and after it:
-
-| Case | Inspectable result |
-|---|---|
-| Next open arrives too soon | Session 2 does not open before the previous close acknowledgement. |
-| Only part of the debt is paid | Covering 3 of 5 leaves 2 unpaid; full coverage alone still does not restore short margin or reopen. |
-| Not enough margin | Authorized open callbacks revert with balances unchanged until exact top-ups and retry. |
-| Two closes disagree | The journal stays disputed; replaying retries does not authorize the next session. |
-| Same close arrives twice | The old close cannot settle again or roll session 2 backward; another book rejects its envelope. |
-
-These controls replay integrity-verified `fixtures/golden-traces.json` snapshots from
-`test/integration/Interleavings.t.sol`. They do not execute a trade, invent alternative balances,
-or label local test traces as public transactions. Loading errors show no substitute successful state.
-
-
-## Architecture
-
-```text
-Base Sepolia (origin fixture)          Reactive Lasna (coordinator)              Unichain Sepolia (book)
------------------------------          ---------------------------              ---------------------
-authorized reporter submits   ---->   exact emitter/topic/instrument    ---->    verify proxy + injected coordinator
-immutable OPEN or CLOSE               joins CLOSE -> OPEN                         settle matched pair atomically
-event with complete                  derives stable transition key                freeze cutoff / tombstone half pair
-economic params                      requests destination callback                acknowledge action + balances
-                                                                                          |
-       trust boundary: one authorized reference reporter; no live market data claim       v
-                                      journal is ACKNOWLEDGED only from destination event
+```mermaid
+flowchart LR
+    Origin["Base Sepolia<br/>Publish close and open instructions"]
+    Reactive["Reactive Lasna<br/>Track settlement and request callbacks"]
+    Book["Unichain Sepolia<br/>Settle trades and check funds"]
+    Origin -->|Origin events| Reactive
+    Reactive -->|Callback requests| Book
+    Book -->|Acknowledgement and readiness events| Reactive
 ```
 
-- **Origin:** `ReferenceSession` commits one instrument identity (venue, market, issuer/wrapper,
-  underlying, settlement asset) and emits a complete open/close payload. `recoverSession` re-emits
-  a committed payload with fresh evidence identity and advances no state.
-- **Reactive:** `SessionContinuityReactive` subscribes to the exact origin fingerprint, validates
-  and deduplicates evidence, derives the payload digest and stable transition key, and requests a
-  initial callback from `react()`; bounded owner transport recovery is separate. It tracks requested, acknowledged, conflicted, and replayed facts
-  separately: a callback request is not delivery.
-- **Recovery:** the destination emits versioned `EconomicReadiness` for the exact settled close.
-  Reactive joins it with the immutable close ACK and buffered next open. Stale observations cannot
-  regress the current version; conflicting observations block recovery. An initial ready join may
-  request once; later repair does not automatically retransmit an in-flight callback.
-- **Destination:** `SessionBook` authenticates the callback proxy and Reactive-injected coordinator,
-  matches opposite orders for one fixed size, freezes admission at cutoff, settles a complete pair
-  without a user loop, tombstones an unmatched half-pair, and emits a canonical acknowledgement for
-  every delivered transition. No acknowledgement is invented at origin.
-- **Console:** a read-only React/Vite evidence console follows origin → Reactive decision → callback
-  request → destination acknowledgement, shows the accounting identity, and exposes only a fixed
-  whitelist of canonical local attack scenarios. It cannot send a transaction or read a key.
+1. **Close the round.** The Base contract publishes a close instruction. Reactive requests settlement on Unichain.
+2. **Confirm what happened.** The Unichain book settles the matched pair and emits an acknowledgement. Reactive records that result separately from its callback request.
+3. **Check whether the next round can open.** The current recovery extension combines the exact close acknowledgement, the next-open instruction, and a separate update about debt and available margin. The book checks its own balances again when the open callback arrives.
 
-## What is implemented
+Reactive does real coordination work: it keeps the event journal, joins related records, rejects conflicting evidence, and controls when a callback may be requested. Repayment and margin deposits remain explicit funding actions. A first valid readiness update can release an open request; later transport retries are bounded and require explicit recovery.
 
-- Solidity 0.8.29 / Foundry contracts: origin fixture, conserved destination book, atomic matched-pair
-  settlement, fixed-session holding fee, deficit coverage, half-pair recovery, EIP-712 orders,
-  anti-replay nonces and rollover margins, Reactive-only callback coordination, and a terminal
-  conflict/divergence policy.
-- Foundry acceptance tests: golden conservation, over/partial coverage, deficit withdrawal blocking,
-  fresh reopen margins, close/open ordering, source replay and recovery identity, wrong wrapper/asset
-  and wrong chain paths, cancelled/over-pulled half-pair recovery, duplicate-destination replay,
-  out-of-order advance rejection, and callback auth failures.
-- Canonical local event interleavings that drive the same contracts and export deterministic traces
-  (not a second JS settlement model).
-- Vite/React evidence console over immutable traces, with source test/test-function labels and a
-  raw JSON view. The canonical loader requires `traces/source.json` and verifies source identity,
-  exact byte length and SHA-256 over the response bytes before parsing any trace.
-  If Web Crypto is unavailable, loading fails closed with a typed HTTPS/loopback secure-context error.
-- Modern static public-testnet explorer: accepted close-4/open-5 proof first, five keyboard-selectable
-  sessions, exact correlated receipts/accounting, separate historical audit, public deployments and
-  claim limits. Responsive navigation, visible focus, reduced motion, complete JSON overflow handling,
-  social metadata and a local EIP-712 payload builder are included; no wallet, key, signing or submission
-  behavior is exposed.
-- A backend-less read-only local harness: fixed scenario IDs, no arbitrary shell input, no keys,
-  no signing, no testnet writes.
+The original settlement receipt stays unchanged after repayment. A separate readiness record describes the repaired state. [Read the contract-level mechanism](docs/recovery-mechanism.md).
 
-## Enforcement boundaries and review readiness
+## Try the demo
 
-- Origin records immutably commit their parent link; the evidence verifier checks the observed open-parent/close-record equality. The destination callback does **not** carry parent-digest bytes. Reactive requires the previous close acknowledgement and, when that immutable ACK records a deficit, a separate current readiness revision. Unichain independently checks ordered session/round, prior-close price, solvency, margin and cutoff.
-- Scheduled cutoffs reject late orders locally. An unscheduled external close has a delivery window before the destination learns of it; no retroactive prevention claim is made.
-- Safe is a post-run RPC observation used to accept the report, not a runtime contract finality gate. The main accepted financial example has zero PnL/fee; the historical deficit example is separate.
-- The current workspace includes the public recorded replay and a separate five-case failure lab with scenario selection, checkpoint navigation, blocked-action jumps, exact accounting and Solidity source provenance. The hosted overview includes a five-stage interactive engineering drawing; its explanation is distinct from the verified failure recordings. The earlier 163-second captioned cut includes both; the current 154-second narrated video focuses on the actual recovery controls and public proof, with synchronized continuous navigation.
-- Public source is linked above. DoraHacks Build creation and submission are intentionally left to the owner; no submission success is claimed. See `docs/judge-readiness.md` for the ranked evidence gaps and bounded answers.
+The [hosted application](https://afterhours-omni.surge.sh/) works without a wallet. Its controls inspect recorded results and send no transactions.
 
-## What is not claimed
-- Manifest verification proves bundle/manifest consistency, not publisher authenticity; coordinated
-  replacement of both files remains outside this check.
+- **Guided replay:** follow the recorded public close-and-open cycle and open the transaction links.
+- **What can go wrong:** step through early opens, partial repayment, missing margin, conflicting closes, and duplicate messages.
+- **Balances and evidence:** inspect the state before and after each action, the Solidity test that produced it, and the raw record.
 
-- Not production-ready. Public testnet deployment, the historical structural close → acknowledgement → next-open
-  sequence, and the 2026-11-25 measured safe-gated paired scheduled session-4 → session-5 loop are verified,
-  but this remains a one-pair prototype with an authorized reference fixture.
-- Not a production perpetual, margin system, liquidation engine, oracle, or bridge.
-- Not a live market-hours or tokenized-equity integration. The emitter says
-  **AUTHORIZED FIXTURE / PROTOTYPE**; ticker display is not identity.
-- Not an end-to-end one-second guarantee or latency SLA. The historical 2026-11-23 public report was
-  `STRUCTURAL_ONLY`, with null duration and budget fields. The 2026-11-25 report measured independent-chain
-  block-header observations, not a synchronized end-to-end percentile.
-- Not a finalized claim. The 2026-11-25 measured report required safe observations, but both Unichain
-  acknowledgements had `finalized.observed=false`. Destination acknowledgement is an included event, not a
-  bridge-issued finality proof. Lasna's raw deployment receipt omitted `effectiveGasPrice`; the evidence preserves `null`.
-- Not proof desirable market demand. The public evidence supports a problem area and a novel
-  composition, not adoption for this exact product.
+For a concrete local example, a round closes with **5 MockUSD unpaid**. Paying 3 leaves 2 unpaid. Paying the remaining 2 clears the debt, but the next round still waits for the short trader's missing margin. Once the funds and required records are present, Reactive can request the next open.
 
-## Local verification
+These recovery examples replay checkpoints produced by the Solidity tests. The app labels them separately from public testnet evidence and verifies their source manifest before loading them.
 
-```sh
-git clone https://github.com/tommycet/afterhours-reactive-omni.git reactive-omni-buildathon
-cd reactive-omni-buildathon
-make deps
-make test-local
-```
-
-`make deps` pins the vendored OpenZeppelin, forge-std, and Reactive Omni copies referenced by
-`remappings.txt`. `make test-local` runs `forge build`, the Foundry suite, the canonical
-event-interleaving harness, and the receipt-correlation/timing tests; it does not require a private key,
-faucet, or testnet RPC.
-
-Targeted gates:
-
-```sh
-forge test --match-path 'test/AfterhoursLifecycle.t.sol'   # one-pair end-to-end flow
-forge test --match-contract SessionBookTest               # destination auth/accounting/replay
-forge test --match-contract SessionContinuityReactiveTest # sequencing/conflict/recovery
-forge test --match-contract ReferenceSessionTest          # origin fixture
-forge test --match-contract SessionMathTest               # arithmetic conservation
-bun harness/run.ts --all --seed 0xA17E                    # canonical interleavings -> fixtures
-node --test tools/correlation.test.mjs tools/timing.test.mjs # receipt identity + timing/key parity
-bunx vitest run web/tests/trace-manifest-integrity.test.ts # exact-byte manifest acceptance/rejection
-bunx playwright test -c web/playwright.config.ts -g "tampered manifest" # alert, contrast, keyboard retry
-```
-
-UI:
-
-```sh
-bun install --frozen-lockfile
-make ui
-bun run trace-server        # local read-only scenario server
-bun run dev                 # Vite at http://127.0.0.1:5173
-```
-
-`bun run build` emits the static bundle. Public reads accept an RPC endpoint supplied by the user;
-there is no bundled private endpoint and no hosted backend. `vercel.json` runs a frozen Bun install,
-builds with `bun run build`, and publishes `web/dist`; evidence and trace JSON revalidate on request.
-The optional fixed-scenario POST API is local-only and is not part of the Vercel deployment.
+Prefer a video? The [narrated walkthrough](https://afterhours-omni.surge.sh/demo/) is **154.246 seconds**, with captions and a transcript. [Direct MP4](https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4) · [Transcript](evidence/demo/narrated/transcript.md) · [Recording manifest](evidence/demo/recording-manifest-narrated.json). Narration is AI-generated with a generic voice.
 
 ## Public testnet evidence
 
-The separate [November 30 ACK-return supplement](evidence/live/20261130/ack-return.md) retains two successful Lasna `AcknowledgementRecorded` receipts for the accepted route: close-4 at block 9206807 and open-5 at block 9207162. Both reference the exact recorded Unichain callback. Raw requests/responses and receipts are in `evidence/live/20261130/ack-return.json`. These are two return-hop receipts in addition to—not replacements for—the six forward receipts below. No new timing or finality claim is made.
+The accepted November 25, 2026 recording follows **session 4 closing into session 5 opening**. These are the six forward transactions:
 
-The current deployment manifest is `config/deployments.20261123.json`; the independently checked historical
-46-receipt summary is `evidence/live/20261123/summary.json`. The accepted 2026-11-25 session-4 → session-5
-report is [`evidence/live/20261125/paired-cutoff/execution-report.md`](evidence/live/20261125/paired-cutoff/execution-report.md),
-with measured artifact [`paired-scheduled-loop-measured.json`](evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json).
-The UI build copies the three deployment captures and the accepted `evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json` into
-`./evidence/public-testnet.json` without changing their envelope schema.
+| Stage | Network | Transaction |
+|---|---|---|
+| Close instruction | Base Sepolia | [`0x07a9…59c8`](https://sepolia.basescan.org/tx/0x07a9f5d9c5df870bef8bb1674f957da51290663dc129d3e84561897f0b5559c8) |
+| Close callback request | Reactive Lasna | [`0x7560…d8b5`](https://lasna.reactscan.net/tx/0x756069f7033052f750b75f665f322318f37b90794fb6d04385a37fe29d77d8b5) |
+| Close callback and acknowledgement | Unichain Sepolia | [`0x3e85…af73`](https://sepolia.uniscan.xyz/tx/0x3e853c6cada991e24423008ca9afd3b9467ec5716161e2ff4a75ef8e213faf73) |
+| Next-open instruction | Base Sepolia | [`0x70c0…b8b8`](https://sepolia.basescan.org/tx/0x70c01d80ca1725ec7127ee31623248af45c8972a47e6186773b9d4edbec4b8b8) |
+| Open callback request | Reactive Lasna | [`0x3134…f2b`](https://lasna.reactscan.net/tx/0x3134d7b242f11b8aa06ea81b8a9676bb845ec22b2f97859c93fbaf7ec3e1bf2b) |
+| Open callback and acknowledgement | Unichain Sepolia | [`0x6b54…5334`](https://sepolia.uniscan.xyz/tx/0x6b54be055ffc9391656d516b1749ae20d570be3b94c511586538234b53bf5334) |
 
-The browser rejects a structural artifact that supplies durations or budget verdicts. For measured
-artifacts it requires all five canonical deltas, checks each against its event block-header timestamps,
-and verifies the direct/summed loop total and inclusive budget verdict with `BigInt`. The pure
-`tools/timing.mjs` generator emits the same canonical keys as `web/src/api/publicEvidence.ts`; their
-regressions use the identical `2 + 3 + 30 + 2 + 4 = 41` timeline.
+The [execution report](evidence/live/20261125/paired-cutoff/execution-report.md) correlates the receipts, events, payload identities, and final accounting. The book finished at session 5, round 9, with zero outstanding deficit. A separate [ACK-return supplement](evidence/live/20261130/ack-return.md) retains the two Lasna transactions that recorded the returning acknowledgements. They supplement the six transactions above.
 
-| Role | Chain | Contract | Deployment transaction |
-|---|---|---|---|
-| Origin | Base Sepolia `84532` | `0x6D9ea9E5a932088eceC35F24917Bb21E60c6C9e0` | `0xb1a8a37aba72e58528e78f20b8e28cf5ac168cb56f195d90c6f3965775c31d15` |
-| Reactive | Lasna `5318007` | `0x47ba1994186C66E5Dc291E0078e40a658baAa875` | `0xd1af0ed15e40e5cbabed9c9b652e9e7743a264223d1e7cfc91fdd3ed0224074c` |
-| Destination | Unichain Sepolia `1301` | `0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5` | `0xd585926f6e81774db035ae45ac493f9ca168f8f66d71d2576393f7f4ff03618f` |
+### Timing
 
-### Accepted 2026-11-25 measured paired scheduled loop
+The full recorded cycle took **382 seconds, including 376 seconds of operator work** between the close acknowledgement and the next-open instruction. The close leg took 3 seconds; the open leg also took 3 seconds. Those segments do not establish a measured six-second full loop.
 
-The matched session-4 pair was closed at its scheduled cutoff (reason `1`), and session 5 opened only after the
-exact close acknowledgement. The measured artifact has `acceptedObservation=true`, `structuralOnly=false`,
-`requiredSafe=true`, and `requiredFinalized=false`.
+The measurement uses independent chain block-header timestamps at one-second granularity. The destination acknowledgements were observed safe, not finalized. The report's 600-second threshold was a manual-rehearsal budget. This is one observed run, without a synchronized benchmark, percentile measurement, or latency guarantee. [Measured JSON](evidence/live/20261125/paired-cutoff/paired-scheduled-loop-measured.json).
 
-| Lifecycle stage | Exact transaction |
-|---|---|
-| Scheduled close origin, session 4 | `0x07a9f5d9c5df870bef8bb1674f957da51290663dc129d3e84561897f0b5559c8` |
-| Close Reactive request | `0x756069f7033052f750b75f665f322318f37b90794fb6d04385a37fe29d77d8b5` |
-| Close destination acknowledgement | `0x3e853c6cada991e24423008ca9afd3b9467ec5716161e2ff4a75ef8e213faf73` |
-| Next-open origin, session 5 | `0x70c01d80ca1725ec7127ee31623248af45c8972a47e6186773b9d4edbec4b8b8` |
-| Next-open Reactive request | `0x3134d7b242f11b8aa06ea81b8a9676bb845ec22b2f97859c93fbaf7ec3e1bf2b` |
-| Next-open destination acknowledgement | `0x6b54be055ffc9391656d516b1749ae20d570be3b94c511586538234b53bf5334` |
+### Recorded deployment
 
-The safe gate passed for all six receipts; both Unichain acknowledgements were safe but not finalized at
-observation. The full loop was `382s`, including `376s` of operator work, and passed the explicit `600s`
-rehearsal budget. These independent-chain block-header observations do not establish a percentile, SLA, or
-one-second end-to-end claim. Final accounting was session 5 / round 9 with zero deficit.
+| Contract | Network / chain ID | Address |
+|---|---|---|
+| `ReferenceSession` | Base Sepolia / `84532` | [`0x6D9ea9E5a932088eceC35F24917Bb21E60c6C9e0`](https://sepolia.basescan.org/address/0x6D9ea9E5a932088eceC35F24917Bb21E60c6C9e0) |
+| `SessionContinuityReactive` | Reactive Lasna / `5318007` | [`0x47ba1994186C66E5Dc291E0078e40a658baAa875`](https://lasna.reactscan.net/address/0x47ba1994186C66E5Dc291E0078e40a658baAa875) |
+| `SessionBook` | Unichain Sepolia / `1301` | [`0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5`](https://sepolia.uniscan.xyz/address/0xf26F35d91B824Db5b777ba1d9B66756AE397eEe5) |
+| `MockUSD` | Unichain Sepolia / `1301` | [`0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d`](https://sepolia.uniscan.xyz/address/0xA7EBcCeC9ee7A1C59065142DF400B7f08cFf649d) |
 
-### Historical 2026-11-23 structural loop
+[Deployment manifest](config/deployments.20261123.json) · [Earlier structural-loop report](docs/public-testnet-20261123.md). These addresses identify the recorded deployment, not a deployment of the current recovery extension.
 
-| Lifecycle stage | Exact transaction |
-|---|---|
-| Scheduled close origin, session 1 | `0x03774b930b4d0deb4b156206c5fc7d3b0b1431f481f1c8bb99139f95080058da` |
-| Close Reactive request | `0x438cf4fef953591a03565e2eb85c9ad5f250ee13387b505d985f6211aec05b4b` |
-| Close destination acknowledgement | `0x483283eb885222c824010d910b6878087facd6ea4972a258e7b3fbedff4751bb` |
-| Next-open origin, session 2 | `0x379b1b80c076baa77ff1053e3247bd3c66aab42033e3c43d7cec1a72a4d4f583` |
-| Next-open Reactive request | `0x8788f93587e9f92f9777f2db795ffba1d8ad78e034206029e401fa7404a237cb` |
-| Next-open destination acknowledgement | `0xaff240124bc91f87f590bdf4beb94b5f0cb2fbcaecfa9f2519edee880dd318c7` |
+## Local verification
 
-Both historical acknowledgements have `replayed=false` and `outstandingDeficit=0`. Session 1's scheduled close
-was unpaired; session 2 later paired and used an unscheduled early close. Session 3 was active after explicit
-deficit coverage and resume at the 2026-11-23 observation. These distinctions are recorded in the summary, not
-hidden by the historical six-transaction timing pair.
+### Run the interface
 
-The historical measured close/open legs were `0s + 3s` and `0s + 3s` at one-second block-header granularity.
-The operator interval was `892s`, making the full loop `898s` and failing the historical illustrative `120s`
-budget. Independent chain headers do not establish a percentile, SLA or one-second end-to-end claim.
-The maximum observed React gas in the fresh summary is `451468`, below the `900000` cap.
-
-Reproduce the historical session-1 → session-2 receipt, event, identity, reserve and acknowledgement checks without sending a write:
+For the interface, install Git and Bun. From a new checkout:
 
 ```sh
-bun tools/measure.mjs --config config/deployments.20261123.json --chains config/chains.json \
-  --close-origin-tx 0x03774b930b4d0deb4b156206c5fc7d3b0b1431f481f1c8bb99139f95080058da \
-  --close-reactive-tx 0x438cf4fef953591a03565e2eb85c9ad5f250ee13387b505d985f6211aec05b4b \
-  --close-callback-tx 0x483283eb885222c824010d910b6878087facd6ea4972a258e7b3fbedff4751bb \
-  --open-origin-tx 0x379b1b80c076baa77ff1053e3247bd3c66aab42033e3c43d7cec1a72a4d4f583 \
-  --open-reactive-tx 0x8788f93587e9f92f9777f2db795ffba1d8ad78e034206029e401fa7404a237cb \
-  --open-callback-tx 0xaff240124bc91f87f590bdf4beb94b5f0cb2fbcaecfa9f2519edee880dd318c7 \
-  --budget-seconds 120 --output research/iteration-9/timing-observation.json \
-  --csv research/iteration-9/timing-observation.csv --overwrite
-bun run build && bun run preview
+git clone https://github.com/tommycet/afterhours-reactive-omni.git
+cd afterhours-reactive-omni
+bun install --frozen-lockfile
+bun run dev
 ```
 
-To run the optional auxiliary on a non-default loopback port and proxy Vite scenario requests to it:
+Open <http://127.0.0.1:5173>. The included recordings work without an RPC endpoint, private key, or local contract deployment. Run the app through the development server or HTTPS; its integrity checks need Web Crypto and do not support opening the HTML directly from disk.
+
+### Run contract and frontend checks
+
+Protocol checks additionally need Make, Node.js, and Foundry, with `forge` on your `PATH`. The verified environment used **Bun 1.4.5, Node.js 26.13.0, and Foundry 1.10.0**. `foundry.toml` pins Solidity **0.8.29**.
 
 ```sh
-PORT=18787 bun run trace-server
-AFTERHOURS_TRACE_URL=http://127.0.0.1:18787 bun run dev
+# Fetch the pinned OpenZeppelin, forge-std, and Reactive Omni dependencies.
+make deps
+
+# Build contracts, run Foundry tests, reproduce nine canonical scenarios,
+# and check receipt correlation and timing.
+make test-local
+
+# Check the frontend and produce web/dist.
+bun run typecheck
+bun run test
+bun run build
 ```
 
-The full funded operator procedure and recovery rules are in
-[`docs/public-operator-runbook.md`](docs/public-operator-runbook.md); the fresh deployment narrative
-and claim boundaries are in [`docs/public-testnet-20261123.md`](docs/public-testnet-20261123.md).
+Dependency installation needs network access. The local checks use fixtures and require no signing credentials, faucet funds, or public testnet RPC.
 
-## Reference
+To focus on the current recovery extension:
 
-- Reactive docs: <https://dev.reactive.network/>
-- Origins/destinations and callback proxies:
-  <https://dev.reactive.network/origins-and-destinations>
-- Callback contracts: <https://dev.reactive.network/callback-contracts>
-- Execution economy: <https://dev.reactive.network/economy>
-- Reactive Omni library: <https://github.com/Reactive-Network/reactive-lib-omni>
-- Buildathon page: <https://dorahacks.io/hackathon/reactive-omni-buildathon/build>
+```sh
+forge test --match-contract 'ReadinessRecoveryTest|ReceiptSemanticsTest|RecoveryBudgetBoundaryTest' -vv
+node --test tools/recovery-budget.test.mjs
+```
 
-The selected concept and the seven interpretation rules are in `selection/after-hours.md`.
-The compressed rationale and stress-test record are in `selection/confirmed.md`.
+For browser tests:
+
+```sh
+bun run test:e2e:install
+bun run test:e2e
+```
+
+The browser suite builds and serves the production app on port `4173`. See the [acceptance map](docs/acceptance.md) for test-to-requirement coverage. Retained verification includes **94 Solidity tests, 144 frontend tests, and 13 browser cases against the hosted app**; see the [dated release record and logs](docs/submission-ready-2026-12-02.md) for their exact scope.
+
+## Repository map
+
+| Path | What to find |
+|---|---|
+| [`src/origin/`](src/origin/) | Authorized source of open/close instructions |
+| [`src/reactive/`](src/reactive/) | Reactive event journal, sequencing, and callback requests |
+| [`src/destination/`](src/destination/) | Settlement, balances, deficit coverage, and margin checks |
+| [`test/`](test/) | Foundry unit and integration tests |
+| [`harness/`](harness/) | Canonical Solidity scenario runner |
+| [`web/`](web/) | React, TypeScript, and Vite evidence console |
+| [`tools/`](tools/) | Receipt verification, timing, trace serving, and release tools |
+| [`fixtures/`](fixtures/) and [`evidence/`](evidence/) | Local test recordings and separately retained public receipts |
+
+## Documentation
+
+| Start here when you want to… | Read |
+|---|---|
+| Adapt the workflow to another protocol | [Integrator guide](docs/integrator-guide.md) |
+| Understand immutable receipts, readiness, and retries | [Recovery mechanism](docs/recovery-mechanism.md) |
+| Inspect accounting and protocol structure | [Architecture](docs/afterhours/ARCHITECTURE.md) |
+| Map failure cases to executable tests | [Acceptance map](docs/acceptance.md) |
+| Understand acknowledgement and finality limits | [Finality boundaries](docs/finality.md) |
+| Plan a funded public run | [Operator runbook](docs/public-operator-runbook.md) |
+| Check release evidence and remaining work | [Submission readiness](docs/submission-ready-2026-12-02.md) |
+
+## Scope and limits
+
+- **One matched pair and test collateral.** This is a fixed-session prototype with an authorized reference fixture. It has no production market feed, general matching engine, or liquidation system.
+- **Confirmation and funds are separate checks.** A readiness observation does not lock collateral. A withdrawal can make a later open fail; the destination checks funds again when the callback executes.
+- **Acknowledgement is not finality.** “Safe” in the recorded report is a post-run RPC observation, not a runtime finality gate. Origin parent lineage is checked separately; the destination does not compare parent-digest bytes.
+- **Accounting balance does not mean solvency.** The invariant `longClaim + shortClaim + feeClaim = accountedEscrow + outstandingDeficit` includes unpaid debt. Reopening still requires zero deficit and sufficient margin.
+- **Current recovery remains locally evidenced.** A fresh public deployment, recovery run, and matching recovery-aware verifier remain outstanding. The older public route does not establish those newer features.
+- **No validated adoption or speed advantage.** The repository demonstrates a bounded engineering workflow. It does not establish production readiness, customer demand, or latency superiority.
+
+## Contributing
+
+For bugs, [open an issue](https://github.com/tommycet/afterhours-reactive-omni/issues) with reproduction steps, expected and actual behavior, and the relevant test or evidence record.
+
+For changes:
+
+1. Add or update a Foundry test for settlement or recovery behavior. Keep the Solidity contracts as the source of accounting results.
+2. Regenerate affected recordings with `make harness` when changing canonical scenarios; keep local fixtures distinct from public transaction evidence.
+3. Run the applicable checks above. Include interface tests for UI behavior, and describe any change to a documented claim or trust assumption.
+
+## Acknowledgements
+
+Built with [Reactive Omni](https://github.com/Reactive-Network/reactive-lib-omni), [OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-contracts), Foundry, React, TypeScript, and Vite.
+
+Acknowledgement and recovery patterns have prior art in [IBC](https://github.com/cosmos/ibc/blob/main/spec/core/ics-004-channel-and-packet-semantics/README.md), [Pact](https://github.com/PhiBao/pact), [Bell](https://github.com/CryptoZephyr/bell), and [Tidewater](https://github.com/Jean-Regis-M/tidewater). AFTERHOURS focuses on their composition with financial-session accounting, immutable close history, and bounded callback requests.
+
+## License
+
+[MIT](LICENSE).
