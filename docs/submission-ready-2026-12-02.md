@@ -1,4 +1,4 @@
-# AFTERHOURS submission readiness — December 2, 2026
+# AFTERHOURS submission readiness — December 2, finalized December 3, 2026
 
 ## Release state
 
@@ -9,7 +9,7 @@ The current frontend and approved narrated demo are permanently published. Indep
 | Application | https://afterhours-omni.surge.sh/ |
 | Narrated watch page | https://afterhours-omni.surge.sh/demo/ |
 | Direct video for DoraHacks | https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4 |
-| Public source | https://github.com/tommycet/afterhours-reactive-omni — current source update is queued for push verification in this continuation |
+| Public source | https://github.com/tommycet/afterhours-reactive-omni — reviewed commit `263878882fb61b0b7ef662c9c6254aa33a57e592` published and anonymously verified December 3 |
 | Integrator guide | [Existing interfaces, adaptation points and reproducible tests](integrator-guide.md) |
 | Build-form copy | [Prepared values and permanent video link](dorahacks-build-form.md) |
 | Organizer-form copy | [Deployment/transaction/timing answers within field limits](dorahacks-organizer-form.md) |
@@ -45,7 +45,13 @@ For the intended new recovery experiment, the old zero-deficit `measure.mjs` acc
 - The integrator-guide checks freshly passed 28 focused Solidity tests and 20 parser tests without changing the contract sources.
 - Organizer transaction and latency answers independently fit their limits at 832 and 843 characters, including line breaks.
 
-No runtime contract or frontend logic was changed in this release; publication, documentation, evidence packaging and the integrator guide were updated. The public repository update and its manifest must be independently checked before calling source publication complete.
+No runtime contract or frontend logic was changed in this release; publication, documentation, evidence packaging and the integrator guide were updated. The reviewed source commit was pushed and independently downloaded without authentication on December 3. All 599 source-manifest entries matched; see the [publication receipt](../evidence/completion/submission-ready-20261202/source-publication.json). This status record and the final review reports are subsequent release metadata.
+
+## Final independent review
+
+The same pinned Matt Pocock code-review skill was applied in two independent axes against the prior public commit. Standards: **zero outstanding findings** after restoring the cited evidence and guide link. SPEC: **zero outstanding findings** after those corrections and the video-duration correction. These reviews cover the release source and documentation; they do not certify new on-chain recovery execution.
+
+Retained reports: [Standards](../evidence/completion/submission-ready-20261202/final-standards-review.md), [SPEC](../evidence/completion/submission-ready-20261202/final-spec-review.md), and [packet checks](../evidence/completion/submission-ready-20261202/final-packet-checks.json). The permanent app, watch page and MP4 [still responded HTTP 200 on December 3](../evidence/completion/submission-ready-20261202/permanent-link-recheck.json).
 
 ## Owner's final form steps
 

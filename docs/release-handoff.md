@@ -6,7 +6,7 @@
 - Permanent MP4: https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4
 - Permanent delivery: published and independently byte-verified December 2; video ranges return HTTP 206.
 - Verification and source hashes: [completion evidence](../evidence/completion/verification.md)
-- Current judging audit: [fresh results and release gaps](judging-audit-2026-12-02.md)
+- Earlier judging audit: [fresh results and release gaps](judging-audit-2026-12-02.md)
 - Latest submission readiness: [release status and owner inputs](submission-ready-2026-12-02.md)
 - Integrator guide: [interfaces, adaptation and reproducible checks](integrator-guide.md)
 - Prepared organizer responses: [organizer answers](organizer-answers.md)
@@ -25,11 +25,12 @@ The production browser suite passed all 13 cases. Parser validation passed 20 te
 capture validation passed 11. The independent source review's two concrete findings were fixed
 and re-reviewed. Retained output records the scope of each check; this is not an external audit.
 
-The public repository contains an exported source snapshot and retained evidence. A fresh anonymous
-clone at `5b2a0d5c799669a35d7a3bf2207f02f2fb1a7f91` matched all 443 entries in `SOURCE-MANIFEST.json`.
-The two current core contracts match that earlier snapshot. Its frontend/media differ from the
-now-published permanent site; the current source update and its manifest are tracked in the latest
-submission-readiness record. Publication of any snapshot does not establish later changes. Wallets, local sessions, dependency checkouts, caches and
+The reviewed source release `263878882fb61b0b7ef662c9c6254aa33a57e592` was published on
+December 3 and independently downloaded without authentication. All 599 entries in its
+`SOURCE-MANIFEST.json` matched, including the current frontend, narrated media, integrator guide
+and cited evidence. The publication receipt and final Standards/SPEC reviews are linked in the
+latest submission-readiness record; those records are subsequent release metadata. Publication
+of the source does not establish deployment of its newer recovery mechanism. Wallets, local sessions, dependency checkouts, caches and
 unrelated research dumps are excluded. `make deps` and `bun install --frozen-lockfile` restore
 the pinned dependencies. The original development checkout and its inherited history are preserved.
 The manual self-hosted workflow is retained as `docs/ci/local-verification.yml.example`;

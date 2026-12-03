@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-03T12:02:01.739820+00:00",
+  "results": [
+    {
+      "url": "https://afterhours-omni.surge.sh/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "contentLength": "1915"
+    },
+    {
+      "url": "https://afterhours-omni.surge.sh/demo/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "contentLength": "3055"
+    },
+    {
+      "url": "https://afterhours-omni.surge.sh/demo/afterhours-demo-narrated.mp4",
+      "status": 200,
+      "contentType": "video/mp4",
+      "contentLength": "10254390"
+    }
+  ]
+}

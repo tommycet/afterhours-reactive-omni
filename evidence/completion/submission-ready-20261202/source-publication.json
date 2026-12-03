@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-12-03T12:05:46.898527+00:00",
+  "repository": "https://github.com/tommycet/afterhours-reactive-omni",
+  "commit": "263878882fb61b0b7ef662c9c6254aa33a57e592",
+  "previousPublicCommit": "5b2a0d5c799669a35d7a3bf2207f02f2fb1a7f91",
+  "remoteMainMatches": true,
+  "anonymousArchiveUrl": "https://codeload.github.com/tommycet/afterhours-reactive-omni/tar.gz/263878882fb61b0b7ef662c9c6254aa33a57e592",
+  "anonymousHttpStatus": 200,
+  "archiveBytes": 24646337,
+  "archiveSha256": "96281910b9598216182ff597214fcabfadffc41488d9da6807d6b47e29fd1ab0",
+  "manifestSha256": "788fd2622128e02f274ed35dddbd2d6ba46efef6bd6f1f5fdad3d3b5889a5324",
+  "manifestFilesVerified": 599,
+  "mismatches": [],
+  "result": "PASS",
+  "scope": "Reviewed source, permanent-demo media, integrator guide and retained evidence. Does not establish current-source public recovery deployment."
+}

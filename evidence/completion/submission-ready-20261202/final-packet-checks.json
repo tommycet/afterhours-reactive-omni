@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-03T12:02:41.017465+00:00",
+  "reviewCommit": "6e26e69b1a747f013ddc4cd79085a8ea0410e0eb",
+  "scriptSyntax": [
+    {
+      "path": "web/scripts/narrate-demo.py",
+      "syntax": "PASS"
+    },
+    {
+      "path": "web/scripts/render-narrated-demo.py",
+      "syntax": "PASS"
+    },
+    {
+      "path": "web/scripts/verify-narrated-demo.py",
+      "syntax": "PASS"
+    },
+    {
+      "path": "web/scripts/record-narrated-demo.mjs",
+      "syntax": "PASS"
+    }
+  ],
+  "relativeMarkdownLinks": {
+    "checked": 118,
+    "broken": 0
+  },
+  "organizerFieldCharacters": {
+    "deployments": 694,
+    "transactions": 832,
+    "latency": 843,
+    "hardestPart": 615
+  },
+  "limit": 960,
+  "correctedPacketCheckedAt": "2026-12-03T12:06:53.194369+00:00",
+  "correctedReviewCommit": "263878882fb61b0b7ef662c9c6254aa33a57e592"
+}
